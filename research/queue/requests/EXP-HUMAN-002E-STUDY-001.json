@@ -3,14 +3,27 @@
   "experiment_id": "EXP-HUMAN-002E-STUDY-001",
   "program": "HUMAN-002E",
   "created_at": "2026-12-29",
-  "status": "DEFERRED_NON_BLOCKING",
+  "status": "NO_GO_PAID_TRAINING",
   "blocks_human_003": false,
+  "blocks_human_004": false,
   "owner": "GPU_RL_TRACK",
   "title": "GPU-Trained Locomotion Feasibility Study (MuJoCo MJX / Isaac Lab Parity)",
   "objective": "Decoupled feasibility study testing whether PPO/AMP on exact HUMAN-001 mass (75.00 kg) and torque caps (100/220/150 Nm) recovers 25 N*s pushes after zero-shot transfer to Unity 6 WebGL.",
   "spec_path": "research/HUMAN-002E/HUMAN-002E-FEASIBILITY.md",
   "machine_spec_path": "research/HUMAN-002E/HUMAN-002E-SPEC.json",
   "preserved_baseline_run": "20261229-phase4-v5",
+  "pr10_findings": {
+    "xml_sha256": "ead92f1705fee0dd6352ec49199c54bc53118aee4849efd1cc56841bb3382aca",
+    "computed_stature_m": 1.877,
+    "reference_stature_m": 1.75,
+    "excess_mm": 127.0,
+    "root_cause": "Non-overlapping end-to-end stacking of de Leva (1996) segments (trunk 0.710 m + head_neck 0.243 m)."
+  },
+  "unblock_criteria": [
+    "Reconcile 1.877 m vs 1.750 m joint-center stack in human001.xml",
+    "Verify quiet-PD active stand parity against 20261229-phase4-v5 on local CPU MJCF",
+    "Obtain explicit owner approval before any Stage E1 spend"
+  ],
   "cloud_spend_authorized": false,
   "authorized_spend_usd": 0.0,
   "stage_e0_local_cpu_cost_usd": 0.0,

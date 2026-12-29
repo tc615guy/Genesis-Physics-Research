@@ -1,0 +1,10 @@
+{
+  "exit": 0,
+  "host_process_tree_peak_sampled_rss_sum_bytes": 97431552,
+  "poll_s": 0.05,
+  "wall_s": 58.125,
+  "same_source": true,
+  "byte_identical_traces": 16,
+  "complete_trials": 16,
+  "all_timelines_finite": true
+}

@@ -50,19 +50,19 @@
     {
       "experiment_id": "EXP-HUMAN-003-B0-001",
       "program": "HUMAN-003",
-      "title": "H3-B0 Layered Soft-Tissue Block Benchmark (Warp XPBD vs Damped Implicit FEM)",
-      "status": "BLOCKED_AWAITING_SPEND_APPROVAL",
+      "title": "H3-B0 Layered Soft-Tissue Block Benchmark (Warp Damped Implicit FEM Primary vs XPBD Diagnostic)",
+      "status": "CONDITIONAL_GO_HOLD_PENDING_CPU_FIXES",
       "owner": "RUNPOD_GPU",
       "request_path": "research/queue/requests/EXP-HUMAN-003-B0-001.json",
-      "spec_path": "research/HUMAN-003/HUMAN-003-RUNPOD-PLAN.md",
+      "spec_path": "research/HUMAN-003/HUMAN-003-B0-REVISED-EXECUTION-PLAN.md",
       "cloud_spend_authorized": false,
       "max_cost_usd": 2.0
     },
     {
       "experiment_id": "EXP-HUMAN-003-MESH-001",
       "program": "HUMAN-003",
-      "title": "Single Realistic Replicate-Generated Human Mesh (HUMAN-001/003 Conforming)",
-      "status": "BLOCKED_AWAITING_SPEND_APPROVAL",
+      "title": "Single Realistic Replicate-Generated Human Mesh (HUMAN-001/003/004 Conforming)",
+      "status": "CONDITIONAL_GO_HOLD_PENDING_RIGHTS_AND_QUOTE",
       "owner": "REPLICATE_AND_BLENDER",
       "request_path": "research/queue/requests/EXP-HUMAN-003-MESH-001.json",
       "spec_path": "research/HUMAN-003/HUMAN-003-REPLICATE-MESH-SPEC.md",
@@ -73,10 +73,21 @@
       "experiment_id": "EXP-HUMAN-002E-STUDY-001",
       "program": "HUMAN-002E",
       "title": "GPU-Trained Locomotion Feasibility Study (Non-Blocking Track)",
-      "status": "DEFERRED_NON_BLOCKING",
+      "status": "NO_GO_PAID_TRAINING",
       "owner": "GPU_RL_TRACK",
       "request_path": "research/queue/requests/EXP-HUMAN-002E-STUDY-001.json",
       "spec_path": "research/HUMAN-002E/HUMAN-002E-FEASIBILITY.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-004-INT-001",
+      "program": "HUMAN-004",
+      "title": "Multi-Region One-Way Deformable Character Integration Harness (Unity WebGL)",
+      "status": "GO_LOCAL_ZERO_SPEND",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "request_path": "research/queue/requests/EXP-HUMAN-004-INT-001.json",
+      "spec_path": "research/HUMAN-004/HUMAN-004-INTEGRATION-SPEC.json",
       "cloud_spend_authorized": false,
       "max_cost_usd": 0.0
     }
@@ -93,6 +104,13 @@
       "program": "HUMAN-002D",
       "review_path": "research/queue/reviews/PR6-INDEPENDENT-REVIEW.json",
       "verdict": "DO_NOT_PROMOTE_PHASE5_PRESERVE_PHASE4_V5"
+    },
+    {
+      "pr": 10,
+      "program": "HUMAN-003",
+      "review_path": "research/queue/reviews/PR10-INDEPENDENT-REVIEW.json",
+      "pinned_commit": "973bd500d05e2d4fd1aeda984707b280aaaf765f",
+      "verdict": "GO_CPU_AND_HUMAN004_CONDITIONAL_GO_B0_AND_MESH_NO_GO_002E_PAID"
     }
   ]
 }

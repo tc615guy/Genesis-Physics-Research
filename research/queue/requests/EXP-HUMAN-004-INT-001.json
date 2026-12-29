@@ -1,0 +1,27 @@
+{
+  "schema": "genesis.experiment_request.v1",
+  "experiment_id": "EXP-HUMAN-004-INT-001",
+  "program": "HUMAN-004",
+  "created_at": "2026-12-29",
+  "status": "GO_LOCAL_ZERO_SPEND",
+  "blocks_on_corrective_stepping": false,
+  "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+  "title": "Multi-Region One-Way Deformable Character Integration Harness (Unity WebGL)",
+  "objective": "Extend the verified 361-node SurfaceModel.cs patch to 8 canonical h3_region anchors on a procedural 16-bone proxy bound one-way to preserved 20261229-phase4-v5, ready for post-QA exterior mesh swap-in.",
+  "spec_path": "research/HUMAN-004/HUMAN-004-INTEGRATION-SPEC.json",
+  "plan_path": "research/HUMAN-004/HUMAN-004-INTEGRATION-PLAN.md",
+  "preserved_baseline_run": "20261229-phase4-v5",
+  "coupling_mode": "STRICT_ONE_WAY",
+  "cloud_spend_authorized": false,
+  "authorized_spend_usd": 0.0,
+  "max_cost_usd": 0.0,
+  "integration_gates": [
+    "INT-01-BASELINE-PRESERVATION",
+    "INT-02-ZERO-REACTION-COUPLE",
+    "INT-03-STATURE-HEIGHT",
+    "INT-04-BUDGET-CHECK",
+    "INT-05-EDITOR-WEBGL-PARITY",
+    "INT-06-RECOVERY-SET",
+    "INT-07-PRIMITIVE-COLLIDERS-ONLY"
+  ]
+}

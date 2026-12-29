@@ -1,0 +1,28 @@
+{
+  "revision": "1fe95c8b139c1e8490d06469f1c5481b461d59cd",
+  "verified_inputs": 27,
+  "previous_manifest_listed": 46,
+  "previous_manifest_mismatches": [
+    "queue/EXPERIMENT-QUEUE.json"
+  ],
+  "new_research_paths_outside_previous_manifest": 73,
+  "pr6_subset_files_in_new_main": 21,
+  "subset_manifest_same_as_pr6": true,
+  "pr6_subset_differences": {},
+  "pr6_subset_decompressed_checks": {
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Corrective_step.json.gz": true,
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Voluntary_left.json.gz": true,
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase5-v2-r1/Voluntary_left.json.gz": true
+  },
+  "pr6_baseline_original_sha256": {
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Corrective_step.json.gz": "755da7655c18a217736d73e263c5c0c371d0815b136c2b69a451b28e741614a2",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Gentle_push.json.gz": "50f738bab4d42839868c7f3243d9fd0bbcf2a9a6394cee7f272cb41f16db63fc",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Level_stance.json.gz": "80fba983b4d7114182d914011af857be388e2bb76fc7f47b1c19b03c55cab757",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Passive_transition.json.gz": "127cd4acc2c19e221b75a3fdf70b829d8da912b79bccdad420489a9ba36df2f4",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Unrecoverable_shove.json.gz": "1413d729127fa761eeef28379201ba74e0e55a93c4d1204bc2ad28705a04c491",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Voluntary_left.json.gz": "087c04d85166288477b878cae682dfb69c29b8964bef728121a8c14670a252af",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Voluntary_right.json.gz": "7a00f665a367002d58178d5b7a2ea27cb9cd1f1127d86461a945024118539c34",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/Weight_shift.json.gz": "963b11cd79caffb71a797dc6167a2649a663ea66be2c1414e3bc716aaef7d982",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/summary.json": "2237d2ec4aa6c08188fb3ab0af65d7065fce39545e199134402a2923f85bc54a"
+  }
+}

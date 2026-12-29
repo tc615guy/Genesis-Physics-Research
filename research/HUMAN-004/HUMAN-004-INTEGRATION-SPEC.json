@@ -1,0 +1,87 @@
+{
+  "schema": "genesis.human004_integration_spec.v1",
+  "program": "HUMAN-004",
+  "created_at": "2026-12-29",
+  "status": "READY_FOR_DESIGN_AND_ONE_WAY_STUB_INTEGRATION",
+  "blocks_on_corrective_stepping": false,
+  "preserved_locomotion_baseline": "20261229-phase4-v5",
+  "phase5_promoted": false,
+  "cloud_spend_authorized": false,
+  "authorized_spend_usd": 0.0,
+  "architecture": {
+    "coupling_mode": "STRICT_ONE_WAY",
+    "coupling_rule": "ArticulationBody drives skeleton pose and bone velocities; skin mesh and regional deformable patches apply ZERO reaction force/torque back into ArticulationBody until 3D GPU solver validation passes.",
+    "stature_reference_m": 1.75,
+    "mass_kg": 75.0,
+    "reconcile_xml_stature_discrepancy_note": "HUMAN-002E e0-r1 human001.xml stacks to 1.877 m (+127 mm). HUMAN-004 exterior mesh and rig must enforce a single documented SI-metre joint-center table matching 1.750 m before final binding.",
+    "canonical_bone_count": 16,
+    "canonical_rig_reference": "de Leva (1996) 16-bone hierarchy",
+    "bone_names": [
+      "pelvis",
+      "middle_trunk",
+      "upper_trunk",
+      "head_neck",
+      "upper_arm_L",
+      "forearm_L",
+      "hand_L",
+      "upper_arm_R",
+      "forearm_R",
+      "hand_R",
+      "thigh_L",
+      "shank_L",
+      "foot_L",
+      "thigh_R",
+      "shank_R",
+      "foot_R"
+    ]
+  },
+  "geometry_and_webgl_budget": {
+    "exterior_format": "glTF 2.0 binary (.glb)",
+    "coordinate_convention": "SI metres, right-handed Y-up (Unity import conversion verified), neutral symmetrical A-pose",
+    "max_triangles": 35000,
+    "uv_atlases": 1,
+    "pbr_maps": ["albedo", "normal", "roughness"],
+    "max_texture_resolution_px": 2048,
+    "max_runtime_draw_calls_character": 4,
+    "joint_flexion_edge_loops": [3, 5],
+    "collision_proxies": {
+      "type": "primitive_capsules_and_boxes_only",
+      "rule": "Never collide runtime WebGL against high-poly skinned mesh triangles; bind primitive proxies to the 16 ArticulationBody links."
+    }
+  },
+  "regional_deformation_interfaces": {
+    "baseline_engine": "SurfaceModel.cs (normal-only damped spring sheet + Maxwell viscoelastic branch, 120 Hz, 8 substeps, verified Editor vs Chrome diff <= 3.73e-9 m)",
+    "future_upgrade_path": "Reduced-order displacement textures / PCA modes trained offline on validated HUMAN-003 warp_implicit_damped_fem_snh GPU dataset",
+    "regions": [
+      { "region_id": "forearm_anterior_L", "bone": "forearm_L", "priority": 1, "preset": "layered_skin_fat_muscle" },
+      { "region_id": "thigh_anterior_L", "bone": "thigh_L", "priority": 2, "preset": "soft_thick_fat_muscle" },
+      { "region_id": "thigh_anterior_R", "bone": "thigh_R", "priority": 2, "preset": "soft_thick_fat_muscle" },
+      { "region_id": "abdomen_anterior", "bone": "middle_trunk", "priority": 3, "preset": "soft_viscoelastic" },
+      { "region_id": "calf_posterior_L", "bone": "shank_L", "priority": 4, "preset": "firm_muscle_dominated" },
+      { "region_id": "calf_posterior_R", "bone": "shank_R", "priority": 4, "preset": "firm_muscle_dominated" },
+      { "region_id": "deltoid_L", "bone": "upper_arm_L", "priority": 5, "preset": "layered_skin_fat_muscle" },
+      { "region_id": "deltoid_R", "bone": "upper_arm_R", "priority": 5, "preset": "layered_skin_fat_muscle" }
+    ],
+    "shader_interface": {
+      "shader": "Displacement.shader",
+      "max_regions_per_character_v1": 8,
+      "displacement_space": "tangent_or_surface_normal_float_texture",
+      "fallback_if_webgl_float_tex_unavailable": "CPU vertex buffer delta write (capped <= 512 active vertices per contact region)"
+    }
+  },
+  "asset_source_gate": {
+    "accepted_real_asset_present": false,
+    "placeholder_allowed_for_integration_stub": "Procedural parametric capsule/lofted 16-bone proxy with identical rig/UV/region interface (zero spend)",
+    "production_mesh_dependency": "EXP-HUMAN-003-MESH-001 (QA-01..QA-08 mandatory before swap-in)",
+    "excluded_third_party_jobs": ["uthana/create-character-v1"]
+  },
+  "automated_integration_tests": [
+    "INT-01-BASELINE-PRESERVATION: phase4-v5 joint caps (100/220/150 Nm) and mass (75.00 kg) unchanged",
+    "INT-02-ZERO-REACTION-COUPLE: ArticulationBody poses identical with deformation ON vs OFF (diff <= 1e-6 deg)",
+    "INT-03-STATURE-HEIGHT: Skinned bounding height matches target stature table within +/- 5 mm",
+    "INT-04-BUDGET-CHECK: <= 35,000 tris, 1 UV atlas, PBR <= 2048 px, <= 4 character draw calls",
+    "INT-05-EDITOR-WEBGL-PARITY: Editor vs Chrome deformation peak diff <= 1e-6 m for identical probe script",
+    "INT-06-RECOVERY-SET: End residual displacement returns within <= 0.1 mm after load release",
+    "INT-07-PRIMITIVE-COLLIDERS-ONLY: Zero MeshCollider attached to runtime ArticulationBody links"
+  ]
+}

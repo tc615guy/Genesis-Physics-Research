@@ -1,0 +1,172 @@
+{
+  "schema": "genesis.independent_review.v1",
+  "review_id": "PR10-INDEPENDENT-REVIEW",
+  "date": "2026-12-29",
+  "reviewer": "GENESIS_BRAIN_OMEGA",
+  "repository": "https://github.com/tc615guy/Genesis-Physics-Research",
+  "pull_request": 10,
+  "pinned_commit": "973bd500d05e2d4fd1aeda984707b280aaaf765f",
+  "cloud_spend_usd": 0.0,
+  "github_write_access": false,
+  "preserved_locomotion_baseline": "20261229-phase4-v5",
+  "phase5_promoted": false,
+  "acceptance_thresholds_modified": false,
+  "evidence_verification": {
+    "manifest_path": "research/evidence/HUMAN-003/20261229-integration-v1/SHA256-MANIFEST.json",
+    "manifest_total_entries": 282,
+    "files_retrieved_and_checked": 95,
+    "sha256_verified_ok": 94,
+    "sha256_mismatches": 0,
+    "unmatched_files": ["evidence/HUMAN-003/20261229-integration-v1/SHA256-MANIFEST.json"],
+    "remaining_unretrieved_manifest_entries": 188,
+    "breakdown": {
+      "integration_v1": { "retrieved": 32, "ok": 31, "mismatches": 0 },
+      "exp_human_003_b0_001_local_v1": { "retrieved": 58, "ok": 58, "mismatches": 0 },
+      "exp_human_002e_study_001_local_v1": { "retrieved": 5, "ok": 5, "mismatches": 0 }
+    }
+  },
+  "solver_audit": {
+    "source_sha256": "4c9bc90dd866112f1b7608a1a882c619c013b44fc54e42ce113f5eb3a32ef152",
+    "frozen_sha256": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417",
+    "constitutive_model_valid": true,
+    "verification_tests_script": "research/HUMAN-003/HUMAN-003-VERIFICATION-TESTS.py",
+    "verification_tests_passed": true,
+    "metrics_verified": {
+      "min_det_f": 0.440498,
+      "min_det_f_case": "warp_xpbd_snh hom [16,16,8] 120Hz",
+      "worst_energy_excess_pct": 302.81,
+      "worst_energy_excess_case": "warp_xpbd_snh hom [16,16,8] 120Hz",
+      "fem_energy_excess_pct_all_8_runs": 0.0,
+      "worst_homogeneous_work_err_pct": 71.7,
+      "worst_homogeneous_work_err_case": "warp_implicit_damped_fem_snh hom [6,6,3] 120Hz",
+      "fem_work_err_10_120_pct": 0.84,
+      "fem_work_err_10_240_pct": 0.71,
+      "fem_work_err_16_120_pct": 4.3,
+      "xpbd_work_err_16_120_pct": 66.51,
+      "worst_relaxation_err_vs_step_sls_pct": 19.21,
+      "relaxation_err_vs_finite_ramp_sls_range_pct": [1.34, 2.34],
+      "fem_mesh_delta_hom_pct": 6.88,
+      "fem_mesh_delta_lay_pct": 7.97,
+      "xpbd_mesh_delta_hom_pct": 19.18,
+      "xpbd_mesh_delta_lay_pct": 13.07,
+      "fem_240_to_480hz_hom_pct": 0.049,
+      "fem_240_to_480hz_lay_pct": 0.358,
+      "xpbd_240_to_480hz_hom_pct": 11.553,
+      "xpbd_240_to_480hz_lay_pct": 12.022
+    },
+    "root_causes": [
+      {
+        "finding": "Relaxation error 16.67%-19.21% vs 10% gate",
+        "category": "INAPPROPRIATE_REFERENCE_COMPARISON",
+        "code_location": "warp_candidate.py:241",
+        "explanation": "Compares Tr=0.25s finite-ramp hold against instantaneous-step SLS curve (+19.46% mismatch). All 4 checked traces score 1.34%-2.34% against exact finite-ramp SLS."
+      },
+      {
+        "finding": "XPBD 302.81% energy excess, 66.51% work error, minJ=0.4405, strong mesh/dt softening",
+        "category": "INCORRECT_MEASUREMENT_INSTRUMENTATION_AND_INADEQUATE_SOLVER_CONVERGENCE",
+        "code_location": "warp_candidate.py:135",
+        "explanation": "Sums -corr[2]/(im*dt^2) over 8 under-converged Jacobi iterations (omega ~ 0.17), under-reporting contact reaction ~3-4x (0.5032 N vs FEM 1.6089 N)."
+      },
+      {
+        "finding": "FEM 6x6x3 coarse work error 71.70% and medium->fine peak-force delta 6.88% hom / 7.97% lay",
+        "category": "INADEQUATE_SOLVER_CONVERGENCE_DISCRETIZATION",
+        "code_location": "mesh resolution schedule",
+        "explanation": "6x6x3 (10 mm cell) exceeds the 8 mm indenter radius and 10x10x5 (6 mm cell) under-resolves contact patch; add 20x20x10 refinement level while retaining original 6x6x3 report."
+      }
+    ],
+    "recommended_primary_solver": "warp_implicit_damped_fem_snh"
+  },
+  "unity_lab_audit": {
+    "model": "361-node (19x19) normal-only damped spring sheet + Maxwell branch, 120Hz, 8 substeps, one-way LinkMount",
+    "soft_editor_peak_mm": 4.583576,
+    "soft_chrome_peak_mm": 4.5835753,
+    "soft_max_compression_diff_m": 2.67e-9,
+    "firm_editor_peak_mm": 4.2341845,
+    "firm_chrome_peak_mm": 4.23418265,
+    "firm_max_compression_diff_m": 3.725e-9,
+    "chrome_swiftshader_zero_clock_ticks_out_of_480": [455, 457],
+    "editor_solver_ms_mean": [0.421, 0.434],
+    "hardware_webgl_fps_claim_supported": false,
+    "coupling_mode": "ONE_WAY_READ_ONLY"
+  },
+  "replicate_readiness": {
+    "blender_qa_synthetic_fixtures_passed": "15/15",
+    "real_human_asset_accepted": false,
+    "exclude_jobs": ["uthana/create-character-v1"],
+    "candidates": [
+      {
+        "model": "tencent/hunyuan-3d-3.6",
+        "type": "official_partner_api_text_or_image_to_glb",
+        "min_face_count": 40000,
+        "webgl_retopo_required": true,
+        "public_indicator_usd": 0.9,
+        "verified_live_quote": false,
+        "license_risk": "Tencent Hunyuan3D community terms exclude EU, UK, and South Korea; verify hosted Replicate API commercial/redistribution license before calling."
+      },
+      {
+        "model": "firtoz/trellis",
+        "type": "image_to_3d_open_weight_a100_80gb",
+        "rate_usd_per_s": 0.0014,
+        "estimated_cost_usd_range": [0.038, 0.043],
+        "verified_live_quote": false,
+        "license_note": "MIT code license without EU/UK/SK blanket clause; requires clean neutral A-pose input image."
+      }
+    ],
+    "blockers": [
+      "REPLICATE_API_TOKEN absent",
+      "No verified live invoice quote",
+      "Confirm pinned version hash vs official moving endpoint",
+      "Verify redistribution and territory license terms",
+      "Explicit owner spend approval required"
+    ]
+  },
+  "human_002e_stature_audit": {
+    "xml_sha256": "ead92f1705fee0dd6352ec49199c54bc53118aee4849efd1cc56841bb3382aca",
+    "computed_stature_m": 1.877,
+    "reference_stature_m": 1.75,
+    "excess_mm": 127.0,
+    "segment_stack_m": {
+      "foot_ankle_to_sole": 0.07,
+      "shank": 0.432,
+      "thigh": 0.422,
+      "pelvis": 0.252,
+      "middle_trunk": 0.216,
+      "upper_trunk": 0.242,
+      "head_neck": 0.243
+    },
+    "foot_bottom_z_m": 0.002,
+    "head_top_z_m": 1.879,
+    "root_cause": "Non-overlapping end-to-end stacking of de Leva (1996) segment lengths; trunk (0.710 m) + head_neck (0.243 m) = 0.953 m pelvis-bottom-to-vertex."
+  },
+  "decisions": {
+    "A_human_003_numerical_solver_continuation": {
+      "verdict": "GO",
+      "scope": "local_cpu_python",
+      "authorized_spend_usd": 0.0
+    },
+    "B_runpod_h3_b0_gpu_benchmark": {
+      "verdict": "CONDITIONAL_GO_HOLD_SPEND",
+      "proposed_cap_usd": 2.0,
+      "authorized_spend_usd": 0.0,
+      "hold_reason": "Apply Track A reference + reaction-force fixes locally, build/digest Docker image, confirm live RunPod quote and external 900s termination, obtain explicit owner approval."
+    },
+    "C_replicate_single_human_pilot": {
+      "verdict": "CONDITIONAL_GO_HOLD_SPEND",
+      "proposed_cap_usd": 5.0,
+      "authorized_spend_usd": 0.0,
+      "hold_reason": "Single exterior GLB only (exclude uthana); resolve token, live quote, pinned version, license/EU-UK-SK terms, and owner approval."
+    },
+    "D_human_004_visual_mechanical_integration": {
+      "verdict": "GO",
+      "scope": "design_and_one_way_stub_integration",
+      "authorized_spend_usd": 0.0,
+      "preserve_baseline": "20261229-phase4-v5"
+    },
+    "E_human_002e_locomotion_training": {
+      "verdict": "NO_GO",
+      "scope": "paid_training_blocked",
+      "authorized_spend_usd": 0.0,
+      "unblock_criteria": "Reconcile 1.877 m vs 1.750 m stature stack and verify active quiet-stand parity vs 20261229-phase4-v5 locally."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "revision": "1fe95c8b139c1e8490d06469f1c5481b461d59cd",
+  "research": {
+    "research/EXPERIMENT-EXCHANGE.md": "2158487ef6af2742917584947f97ebdca991300edf946fffefddc05afdea8d8e",
+    "research/HUMAN-001/HUMAN-001-SPEC.v0.2.json": "8919e2fca0f788550fa260d3974aba9d091db6fe8baaa25037a44a4cc0be7a73",
+    "research/HUMAN-001/human001_blender_qa.py": "c8d3206bf976cba7eed4774a52d22f350dc99edd9d32d3c236e38b79a5f91b2c",
+    "research/HUMAN-001/replicate_single_human_job.py": "51129de43271fbb135578746296c98503edadf122b07eb58aed1c78c966c2ba0",
+    "research/HUMAN-002E/HUMAN-002E-FEASIBILITY.md": "e1956ab45dc6103eecc4b8c4817993aa9d34f3a1f4e95d9322b79cba7bcf885a",
+    "research/HUMAN-002E/HUMAN-002E-SPEC.json": "e5d3d6c63db8e37b2af6d85c317659148a45946139e2af5f9bf54d6f4dd84c96",
+    "research/HUMAN-003/HUMAN-003-ARCHITECTURE.md": "e86a0be4816ae271fc17357ecf3c5e46ac2571916a33e9226682d3d70000c6df",
+    "research/HUMAN-003/HUMAN-003-REPLICATE-MESH-SPEC.md": "1d6b8eb8a9b8236a33322091e001b84bcc9155994cf73ad5f312d130b8d38697",
+    "research/HUMAN-003/HUMAN-003-RUNPOD-PLAN.md": "e5a49765bbd115ba2619623fab65876a422af23f3e9427bfec57f67cc242a138",
+    "research/HUMAN-003/HUMAN-003-SPEC.json": "517222a6c4f1c9b6f060894b02bcf462bfa4498528afeee9012cf5e02810cbca",
+    "research/HUMAN-003/requirements-h3-b0.txt": "68874772beabaf39c21418e65254b6c291c7fdaac7a19d6e59ac201a3199d851",
+    "research/HUMAN-003/runpod_h3_b0_deformable_bench.py": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417",
+    "research/HUMAN-003/validate_human003.py": "1a72f4739941b75f8a6e62dc2de977ee5fd41280bd5fecf73dba5fab142dc1be",
+    "research/MANIFEST-SHA256.json": "65738df4bf1ad21f7c4c25ab0c93839341c7ce53baab6b5b3743abb6e4a652ed",
+    "research/queue/EXPERIMENT-QUEUE.json": "62356fd006c548da29a18d072b457196d93b6c0b4ada90dcb198ddf5ece4898d",
+    "research/queue/QUEUE-PROTOCOL.md": "230d1def3736e9e7254cd4780247eaf32e8616fd713e9b41bcb81043442931b1",
+    "research/queue/requests/EXP-HUMAN-002C-001.json": "b1c6dbd2d3e68ba05e0318514d9e0ad61d0b2fe5c5c6f49c39e820a8c3867116",
+    "research/queue/requests/EXP-HUMAN-002E-STUDY-001.json": "b942c13f719d2f9b11c2f3860fb67a4925d17955c576508fdd9fb87cf8efec3f",
+    "research/queue/requests/EXP-HUMAN-003-B0-001.json": "8b6a49a8ae8294208c5519b3e3f4a8b05a37546873d750da6a5f506ccbde8ec7",
+    "research/queue/requests/EXP-HUMAN-003-MESH-001.json": "f694e84f419a2058cc230e4beaa4c5b7b47be551204ebb2aa8d299b152154b6f",
+    "research/queue/results/README.md": "c1f4b64ee8dbb18e2eeacdcc30abd162bb2cbfa0ab4e0891939e2c5dd75dcea6",
+    "research/queue/reviews/PR4-INDEPENDENT-REVIEW.json": "56686af220d00739a0dac5e814fd5df9362fe4a1d2796b5558f72d4dc14080b5",
+    "research/queue/reviews/PR4-INDEPENDENT-REVIEW.md": "0cdcfa02b8fa6dbf5de0442ef2ff1855bafe9f9bc44695581441227313519700",
+    "research/queue/reviews/PR4-REVIEW-CHECKLIST.md": "d02a39b56ec77691746385ef287e588b8d9731f52b6e88c45440f07653b83c2d",
+    "research/queue/reviews/PR6-INDEPENDENT-REVIEW.json": "3ea235d4ac3667497d0ae44baadfee1386348b8aee43a3bc53bb69ac3fdefea3",
+    "research/queue/reviews/PR6-INDEPENDENT-REVIEW.md": "9863fa434a6464d8fdc402945495622cfa8873237d10aaebe2366b133c1cbad4",
+    "research/queue/reviews/README.md": "ada60fac3ddc7b6905eb469c928bf488d1dd03c0a6fb42e5d098e8fc5e564d46"
+  },
+  "pr6_head": "85fed111f22e46c19b6991fbe2930e424405589f",
+  "leading_experimental_baseline": {
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5/summary.json": "2237d2ec4aa6c08188fb3ab0af65d7065fce39545e199134402a2923f85bc54a",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/SHA256-MANIFEST.json": "be0bfb48d58930b5611b7ee270826c14b9907c2fbd3f7b3dbbd35871cea79d43",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Snapshots/20261229-phase4-v5/Human002DBalance.cs": "8e14f9e72ac6d3275927e6a49cefd4804047e42900cf9e2cbae072084c2eebe9",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Snapshots/20261229-phase4-v5/Human002DExecute.cs": "f1faa68a2a51ecdfa06894edd4f5d17747353d39536d81e71cbd2742270bb634",
+    "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Snapshots/20261229-phase4-v5/Human002DPhases.cs": "f3c4c7506262113b07f40a4011abe3bf9e7896c64a2ed69f4237f34a490b71df"
+  },
+  "promote_phase5": false
+}
