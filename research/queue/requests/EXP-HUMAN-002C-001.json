@@ -1,0 +1,47 @@
+{
+  "schema": "genesis.experiment_request.v1",
+  "experiment_id": "EXP-HUMAN-002C-001",
+  "title": "HUMAN-002C Instrumented 25 N*s Corrective-Step Diagnosis (3 Repeats)",
+  "status": "REQUESTED",
+  "issued_by": "GENESIS_BRAIN_OMEGA",
+  "assigned_to": "LOCAL_RAGDOLLS_UNITY_AGENT",
+  "created_at": "2026-12-29",
+  "authorize_cloud_spend": false,
+  "max_cost_usd": 0.0,
+  "controller_modifications_allowed": false,
+  "objective": "Capture complete 120 Hz read-only diagnostic traces across 3 independent repeats of the existing 25 N*s corrective-step scenario in Unity 6000.7.1f1 Editor to determine exact failure phase (A, B, C, D, E, or INCONCLUSIVE).",
+  "reference_artifacts": [
+    "research/HUMAN-002C/Human002CTraceRecorder.cs",
+    "research/HUMAN-002C/analyze_human002c_trace.py",
+    "research/HUMAN-002C/HUMAN-002C-PROTOCOL.md",
+    "research/HUMAN-002C/HUMAN-002C-BLOCKED-AUDIT.md"
+  ],
+  "baseline_to_preserve": {
+    "archived_editor_min_pelvis_m": 0.1224,
+    "archived_editor_max_clearance_m": 0.1095,
+    "archived_attempts": 1,
+    "archived_landings": 0,
+    "tolerance_min_pelvis_m": 0.015,
+    "tolerance_max_clearance_m": 0.010
+  },
+  "required_outputs_dir": "research/queue/results/EXP-HUMAN-002C-001/",
+  "required_output_files": [
+    "result.json",
+    "human002c_run1.json",
+    "human002c_run1.csv",
+    "human002c_run2.json",
+    "human002c_run2.csv",
+    "human002c_run3.json",
+    "human002c_run3.csv",
+    "HUMAN002C-GENESIS-RESULTS.md",
+    "Human002Balance.snapshot.cs"
+  ],
+  "post_run_analyzer_command": "python3 research/HUMAN-002C/analyze_human002c_trace.py --inputs human002c_run1.json human002c_run2.json human002c_run3.json --write-report HUMAN002C-GENESIS-RESULTS.md",
+  "rules": [
+    "Preserve HUMAN-001 and HUMAN-002 historical files unchanged.",
+    "Do not modify controller gains, stiffness, damping, forceLimits, timestep (1/120 s), solver iterations (24/12), or thresholds.",
+    "Call probe.BeginFixedStep() at end of FixedUpdate after recording so OnCollision* impulses match the immediately preceding step.",
+    "Report INCONCLUSIVE if runs disagree or diverge outside baseline equivalence tolerance.",
+    "Do not commit API keys, secrets, or proprietary assets."
+  ]
+}

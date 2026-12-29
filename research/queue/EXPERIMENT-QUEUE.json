@@ -1,0 +1,51 @@
+{
+  "schema": "genesis.experiment_queue_index.v1",
+  "repository": "Genesis Physics Research",
+  "updated_at": "2026-12-29",
+  "github_sync_status": "PENDING_USER_GITHUB_CONNECTION",
+  "total_credits_spent_usd": 0.0,
+  "experiments": [
+    {
+      "experiment_id": "EXP-HUMAN-002C-001",
+      "program": "HUMAN-002C",
+      "title": "Instrumented 25 N*s Corrective-Step Diagnosis (3 Repeats, Unity Editor)",
+      "status": "REQUESTED",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "request_path": "research/queue/requests/EXP-HUMAN-002C-001.json",
+      "expected_results_dir": "research/queue/results/EXP-HUMAN-002C-001/",
+      "review_output_path": "research/queue/reviews/EXP-HUMAN-002C-001.review.json",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-001-WEBGL-001",
+      "program": "HUMAN-001",
+      "title": "Zero-Asset 14-Link ArticulationBody WebGL Baseline (Chrome/Firefox/Safari)",
+      "status": "PREPARED_NOT_CLAIMED",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "spec_path": "research/HUMAN-001/HUMAN-001-UNITY-BUILD-RUN.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-001-B0-001",
+      "program": "HUMAN-001",
+      "title": "RunPod Benchmark B0 (Warp 3D Forearm Patch, 3 Grid Densities)",
+      "status": "BLOCKED_AWAITING_SPEND_APPROVAL",
+      "owner": "RUNPOD_GPU",
+      "spec_path": "research/HUMAN-001/HUMAN-001-RUNPOD-B0-LAUNCH-v0.3.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 2.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-001-REP-001",
+      "program": "HUMAN-001",
+      "title": "Replicate Single-Human Pilot + Mandatory Blender QA Gate",
+      "status": "BLOCKED_AWAITING_SPEND_APPROVAL",
+      "owner": "REPLICATE_AND_BLENDER",
+      "spec_path": "research/HUMAN-001/HUMAN-001-REPLICATE-SINGLE-HUMAN-v0.3.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 5.0
+    }
+  ]
+}

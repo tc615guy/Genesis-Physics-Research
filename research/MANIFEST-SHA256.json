@@ -1,0 +1,239 @@
+{
+  "schema": "genesis.research_manifest.v1",
+  "repository": "Genesis Physics Research",
+  "root": "research/",
+  "secret_scan_hits": 0,
+  "file_count": 46,
+  "files": [
+    {
+      "path": "HUMAN-001/HUMAN-001-DEPENDENCIES.json",
+      "bytes": 6565,
+      "sha256": "bd68d8ee3ebcf987bde6fdc7888399700c93ad0455c381eb4f06408a8526a1f7"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-DEPENDENCIES.v0.2.json",
+      "bytes": 6220,
+      "sha256": "8b0c668f5d2bf9f372c570fe69b3b8f7416a26b5774cdaf4bcdcb47426acc27c"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-EVIDENCE-LEDGER.json",
+      "bytes": 8569,
+      "sha256": "9b817a6b3f5beded387956b83c55d39b683a1bca04251aa454a5a6149d6a3240"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-EXECUTIVE-REPORT.md",
+      "bytes": 7797,
+      "sha256": "12680934fb1aeaceae674685c4969e8f18af4babe08154cd793926e9c3382d5c"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-EXPERIMENTS.json",
+      "bytes": 10857,
+      "sha256": "31de17cd6e906f4a4a74907c2d578676322d7c37dd28ecb78b294e47b2e5c463"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-PARAMETERS.csv",
+      "bytes": 8195,
+      "sha256": "084a6f14af3c01369131a77b90b4e201862ce28bef728b70bfc674dc1077b17f"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-PARAMETERS.v0.2.csv",
+      "bytes": 11519,
+      "sha256": "fc936d0e510d4919f51eff4059725c61ff11d17c8b21516379a2e2c91c381ab2"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-PHASE2-REPORT.md",
+      "bytes": 4906,
+      "sha256": "cc939ac1401f9c5b526028ad96382e070193e19f93aeede39ce3a0606e72669e"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-PHASE3-DASHBOARD.json",
+      "bytes": 6242,
+      "sha256": "5b7eaa18f5114aed41602a661cd88e6953fa62dfedf334ed98d20c282321d274"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-PHASE3-DASHBOARD.md",
+      "bytes": 5790,
+      "sha256": "2981e04cfdf1b097cefac8918ef0952e07e02af6d8241b38eb6e4c4f1d8c8248"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-REPLICATE-PLAN.md",
+      "bytes": 4616,
+      "sha256": "11fb3c1cbe2c4c7101c8272d724173582d4c6b08af7d64e1bd4b6244d5358fb0"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-REPLICATE-SINGLE-HUMAN-v0.3.md",
+      "bytes": 3789,
+      "sha256": "a16eba9c8767a70e551bc2b9bf061eb688687d61a1420ca549dc02863322d8ff"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-RESEARCH.md",
+      "bytes": 8734,
+      "sha256": "c629d2f67aec6586d6a01d509b881146ca5c8f93b9390f65a55b2ab067c05373"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-RUNPOD-B0-LAUNCH-v0.3.md",
+      "bytes": 4231,
+      "sha256": "cf5e7206b0c11ca9eeb45cda622c2c5106bb4a7aa9b25f4b36b425ab2b825f6d"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-RUNPOD-B0-SPEC.md",
+      "bytes": 2801,
+      "sha256": "6bb8de4189bffd36e651753ec80c8259e33830843a1397deb322603a8f3d5660"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-RUNPOD-PLAN.md",
+      "bytes": 5476,
+      "sha256": "ebf215c99d56e460f420b065a065f6dd9a152db20bf314765cf19293f3733d98"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-SPEC.json",
+      "bytes": 10913,
+      "sha256": "e5897cc64717d5b2b850b26fed5e2faa0a270807fcc1fb591c3b9bbfd68fcf84"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-SPEC.v0.2.json",
+      "bytes": 15314,
+      "sha256": "8919e2fca0f788550fa260d3974aba9d091db6fe8baaa25037a44a4cc0be7a73"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-UNITY-BUILD-RUN.md",
+      "bytes": 6607,
+      "sha256": "cdfde429f8db234d77260896167990166f86434b93adc0029456739b13330d35"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-UNITY-INTEGRATION.md",
+      "bytes": 4575,
+      "sha256": "dd2057bafb7cb1b22e99f9b89942011299ae45e9cc802d7ca3a1800b66c15673"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-UNITY-WEBGL-AUDIT.md",
+      "bytes": 5295,
+      "sha256": "c0c73fae1d3412c7ba0e835b854b825e437ba8a7fb78acc27b09fa4ece28dd85"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-VALIDATION-v0.2.py",
+      "bytes": 14780,
+      "sha256": "47e9ba6374f75f6e5e6cfa4a40e2c3f37231dbcaf7eb8fc5d45e9cf15e3afe09"
+    },
+    {
+      "path": "HUMAN-001/HUMAN-001-VALIDATION.py",
+      "bytes": 24557,
+      "sha256": "d9d2be150ba94743ec49a3879e62269aee6ef1db714b3473b14d1a4db0b3a2db"
+    },
+    {
+      "path": "HUMAN-001/Human001WebGLBenchmark.cs",
+      "bytes": 20719,
+      "sha256": "df2fd6ffa17f14d9913d1473793e6c25b158aa658353f2ca9483463c8d1d15f4"
+    },
+    {
+      "path": "HUMAN-001/Human001WebGLBuild.cs",
+      "bytes": 3970,
+      "sha256": "fd9116fc50cb0bac8e20ceaf56d18e58db87e762c0f1a3d9f20e833097d4e110"
+    },
+    {
+      "path": "HUMAN-001/human001_blender_qa.py",
+      "bytes": 8399,
+      "sha256": "c8d3206bf976cba7eed4774a52d22f350dc99edd9d32d3c236e38b79a5f91b2c"
+    },
+    {
+      "path": "HUMAN-001/replicate_single_human_job.py",
+      "bytes": 6022,
+      "sha256": "51129de43271fbb135578746296c98503edadf122b07eb58aed1c78c966c2ba0"
+    },
+    {
+      "path": "HUMAN-001/requirements-b0.txt",
+      "bytes": 119,
+      "sha256": "5e648ff499e72626588f6b8c9f9efb92415c0d8748767a785551ea34346fa093"
+    },
+    {
+      "path": "HUMAN-001/runpod_b0_warp_fem.py",
+      "bytes": 7341,
+      "sha256": "e21e954d8d80d81b0bba7cc1814d794cbc9e67f7c66a7a18042385ee52d4c125"
+    },
+    {
+      "path": "HUMAN-001/validate_b0_report.py",
+      "bytes": 3978,
+      "sha256": "057ef1c47b6f9956ff2452605b55a8f5c2b5cf42f3913eeddfe9ea0354152e2f"
+    },
+    {
+      "path": "HUMAN-001/validate_webgl_telemetry.py",
+      "bytes": 5572,
+      "sha256": "c580496e797f146082f9535b93e1a9dca07b2878115b1b66136d9de44be91d98"
+    },
+    {
+      "path": "HUMAN-002/HUMAN-002-HANDOFF-REVIEW.json",
+      "bytes": 10288,
+      "sha256": "f4856bc8fa2b2bf976b2df9737debab64396bea8cc63fe8c2feb630c55bfb1af"
+    },
+    {
+      "path": "HUMAN-002/HUMAN-002-HANDOFF-REVIEW.md",
+      "bytes": 4013,
+      "sha256": "ecd85a4213fd047a0624ad8919aec07ca0a785cbd6ba88a9b44904f27ebb1160"
+    },
+    {
+      "path": "HUMAN-002/HUMAN-002-STATUS.json",
+      "bytes": 2328,
+      "sha256": "593363e676d0d5448962ac88b0a879ea07f750ee535b367b55155a45e08487f6"
+    },
+    {
+      "path": "HUMAN-002/HUMAN-002-STEPPING-DIAGNOSIS.md",
+      "bytes": 3980,
+      "sha256": "e71871b4abe3de90b8f5afbe9cadb9866dd87e838e9a5b9b234bb20a6805b800"
+    },
+    {
+      "path": "HUMAN-002C/HUMAN-002C-BLOCKED-AUDIT.md",
+      "bytes": 3181,
+      "sha256": "e397f2b36a1a3757817b637f78154a31e8fbefddd97d399133b73aa921b1eb62"
+    },
+    {
+      "path": "HUMAN-002C/HUMAN-002C-PROTOCOL.md",
+      "bytes": 3374,
+      "sha256": "806c93cb812df784b103ad687e60ad64d957ff5e8ec987fa13925153dd388cfb"
+    },
+    {
+      "path": "HUMAN-002C/Human002CTraceRecorder.cs",
+      "bytes": 13322,
+      "sha256": "5de82ca6cbdffdb56a20461ef137130616b420db20d7605d54b385b6740939ce"
+    },
+    {
+      "path": "HUMAN-002C/analyze_human002c_trace.py",
+      "bytes": 15765,
+      "sha256": "6684fdb35c00adb9b5464bed07604867dc07a63306fd20aa59163b18e365df94"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1841,
+      "sha256": "e2d51cccf6cfd9056c6d85933e373d7134b48ef99bb22f9e95f52a7cc7645289"
+    },
+    {
+      "path": "queue/EXPERIMENT-QUEUE.json",
+      "bytes": 1994,
+      "sha256": "92c3e1db821601902e37680ad172a707aba2348e2cd57693bf3ea3a9827939ed"
+    },
+    {
+      "path": "queue/QUEUE-PROTOCOL.md",
+      "bytes": 1442,
+      "sha256": "230d1def3736e9e7254cd4780247eaf32e8616fd713e9b41bcb81043442931b1"
+    },
+    {
+      "path": "queue/requests/EXP-HUMAN-002C-001.json",
+      "bytes": 2223,
+      "sha256": "b1c6dbd2d3e68ba05e0318514d9e0ad61d0b2fe5c5c6f49c39e820a8c3867116"
+    },
+    {
+      "path": "queue/results/README.md",
+      "bytes": 322,
+      "sha256": "c1f4b64ee8dbb18e2eeacdcc30abd162bb2cbfa0ab4e0891939e2c5dd75dcea6"
+    },
+    {
+      "path": "queue/reviews/README.md",
+      "bytes": 316,
+      "sha256": "ada60fac3ddc7b6905eb469c928bf488d1dd03c0a6fb42e5d098e8fc5e564d46"
+    },
+    {
+      "path": "verify_research_manifest.py",
+      "bytes": 4086,
+      "sha256": "541dbb0380d182771adf14c8714d25d60c9bb97cbc25e44a0f1170e2c51145b5"
+    }
+  ]
+}
