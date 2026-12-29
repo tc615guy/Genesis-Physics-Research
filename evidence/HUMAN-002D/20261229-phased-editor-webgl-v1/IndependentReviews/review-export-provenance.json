@@ -1,0 +1,16 @@
+[
+  {
+    "commit": "8537591",
+    "path": "research/queue/reviews/PR4-INDEPENDENT-REVIEW.md",
+    "sha256": "0cdcfa02b8fa6dbf5de0442ef2ff1855bafe9f9bc44695581441227313519700",
+    "bytes": 17383,
+    "note": "Exact Git blob bytes; prior CRLF-converted export preserved separately, not represented as original."
+  },
+  {
+    "commit": "8537591",
+    "path": "research/queue/reviews/PR4-INDEPENDENT-REVIEW.json",
+    "sha256": "56686af220d00739a0dac5e814fd5df9362fe4a1d2796b5558f72d4dc14080b5",
+    "bytes": 4319,
+    "note": "Exact Git blob bytes; prior CRLF-converted export preserved separately, not represented as original."
+  }
+]

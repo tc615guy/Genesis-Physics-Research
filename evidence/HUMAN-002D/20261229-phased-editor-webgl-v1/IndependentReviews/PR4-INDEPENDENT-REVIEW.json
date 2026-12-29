@@ -1,0 +1,87 @@
+{
+  "review_id": "PR4-INDEPENDENT-REVIEW-20261229",
+  "date": "2026-12-29",
+  "pr_url": "https://github.com/tc615guy/Genesis-Physics-Research/pull/4",
+  "evidence_commit": "c4f64f46f819b3e12f992f0737ed79131f867073",
+  "evidence_path": "evidence/HUMAN-002C/20261229-editor-three-repeats-v1",
+  "posted_to_github": false,
+  "local_only_reason": "No git repository, gh CLI, or GitHub push credentials in this container.",
+  "existing_results_preserved": true,
+  "cloud_spend_usd": 0.0,
+  "integrity": {
+    "manifest_verified": "33/33",
+    "missing": 0,
+    "mismatches": 0,
+    "repeats_byte_identical": true,
+    "baseline_match_all": true,
+    "trace_json_sha256": "6f07660de2008d3a340566d1440b2e7caf063b72499d77c57d863002bb1d42ce",
+    "trace_csv_sha256": "b43e86c9b17b986d90749c971b12c079c43ba57b2cf35a88bb70501ab9c10ee5",
+    "controller_summary_sha256": "b128290a688b3eb43f22dfb5fa25d89aeff1c1c056f95ae59329ddf1bff6d17a",
+    "instrumentation_diff_lines_changed": 3
+  },
+  "verdict": {
+    "reported_phase": "A_BEFORE_SWING_LIFTOFF",
+    "survives_scrutiny": false,
+    "revised_classification": "MIXED_TOE_PIVOT_UNLOADING_SELF_COLLISION_AND_SPECULATIVE_CONTACT",
+    "torque_saturation_primary_cause": false,
+    "critical_window_saturation_240_335": {
+      "foot_R:0": 5,
+      "head_neck:0": 1
+    }
+  },
+  "key_measurements": {
+    "unity_version": "6000.7.1f1",
+    "platform": "WindowsEditor",
+    "fixed_delta_time_s": 0.008333333767950535,
+    "default_contact_offset_m": 0.01,
+    "runtime_global_solver_iterations": [12, 4],
+    "asset_solver_iterations": [16, 8],
+    "per_body_solver_iterations": [24, 12],
+    "foot_box_size_m": [0.10, 0.070, 0.250],
+    "impulse_conservation_pct_diff_240_331": -0.10,
+    "step_trigger_frame": 241,
+    "step_trigger_time_s": 2.0167,
+    "step_target_xyz_m": [-0.00138, 0.03498, 0.16400],
+    "step_target_right_edge_overlap_rf_m": 0.00386,
+    "toe_pivot_frame": 280,
+    "toe_pivot_reported_clearance_m": 0.083,
+    "toe_pivot_true_min_y_m": 0.0000,
+    "toe_pivot_left_imp_y_ns": 7.10,
+    "toe_pivot_peak_left_imp_y_ns_f281": 8.41,
+    "zero_left_imp_y_frames": [285, 286, 287, 288, 289, 290, 291, 292, 293],
+    "first_true_clearance_gt_1mm_frame": 288,
+    "peak_true_8corner_min_y_m": 0.0166,
+    "peak_true_8corner_min_y_frame": 296,
+    "peak_true_8corner_min_y_time_s": 2.4750,
+    "self_collision_gap_x_f293_m": -0.0002,
+    "self_collision_gap_x_f294_m": -0.0017,
+    "self_collision_matching_lat_imp_f294_ns": 4.14,
+    "fall_frame": 332,
+    "fall_time_s": 2.7750,
+    "fall_pelvis_y_m": 1.1393,
+    "fall_pelvis_tilt_deg": 25.06,
+    "step_ended_event_count": 480,
+    "final_xcom_z_at_timeout_m": 0.483
+  },
+  "checklist_scores": {
+    "1_ground_vs_self_contact": "FAIL",
+    "2_actual_sole_clearance": "FAIL",
+    "3_dynamic_foot_placement_targets": "FAIL",
+    "4_weight_transfer_onto_supporting_leg": "FAIL",
+    "5_contact_aware_landing_and_stabilization": "FAIL_NOT_REACHED"
+  },
+  "remaining_uncertainties": [
+    "Human002CFootProbe does not export per-subcontact collider identity, normal, or impulse to partition lCnt=12 into exact floor vs foot_R points.",
+    "Possible minor shank_R to foot_L contact was not checked independently.",
+    "Single platform (WindowsEditor); WebGL not rerun.",
+    "Source of global solverIterations override (DynamicsManager.asset 16/8 vs runtime trace header 12/4) not isolated.",
+    "Human002CObservation.cs line 25 emitted STEP_ENDED 480 times (observational only; does not affect physics)."
+  ],
+  "recommended_fix_order_no_blind_gain_increases": [
+    "Filter foot probes and Human002Sole to floor-only, normal.y > 0.65, separation <= 0 / impulse.y > eps; log 4-corner sole min-Y; reset observedSwing = -1.",
+    "Enforce lateral foot clearance (|stepTarget.x - stanceFoot.x| >= 0.14 m) and/or ignore foot_L-foot_R collision; select swing side from load/feasibility rather than capturePoint.x noise.",
+    "Separate swing ankle orientation control (~0 deg level) from stance ankle torque drive.",
+    "Add pre-liftoff CoM weight transfer onto stance foot and continuously re-plan rate-limited, leg-length-clamped stepTarget from instantaneous XCoM.",
+    "Trigger SWING -> WEIGHT_ACCEPTANCE on verified ground-only touchdown after true sole-clearance liftoff with compliant damped acceptance."
+  ]
+}

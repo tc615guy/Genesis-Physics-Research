@@ -1,0 +1,10 @@
+--- archived/Assets/Scripts/RagdollsBootstrap.cs
++++ current/Assets/Scripts/RagdollsBootstrap.cs
+@@ -14,6 +14,7 @@
+         if (Object.FindAnyObjectByType<Human001WebGLBenchmark>() != null) return;
+         if (Object.FindAnyObjectByType<Human001ArticulationDiagnostic>() != null) return;
+         if (Object.FindAnyObjectByType<Human002Balance>() != null) return;
++        if (Object.FindAnyObjectByType<Human002DBalance>() != null) return;
+         if (Object.FindAnyObjectByType<RagdollsBootstrap>() != null) return;
+         GameObject go = new GameObject("RagdollManager");
+         go.AddComponent<RagdollsBootstrap>();

@@ -1,0 +1,27 @@
+{
+  "Assets/HUMAN-001/Runtime/Human001WebGLBenchmark.cs": {
+    "expected_sha256": "ca68f0deba7bd212bbd720b6d83e16b815d75deac87800592b58128c5c808997",
+    "observed_sha256": "ca68f0deba7bd212bbd720b6d83e16b815d75deac87800592b58128c5c808997",
+    "unchanged": true
+  },
+  "Tools/HUMAN-001/Reports/editor-telemetry.json": {
+    "expected_sha256": "cb86b0ad104b80f7b286ec946f9c64699cb067bd403545ed00c2b07ce08bba19",
+    "observed_sha256": "cb86b0ad104b80f7b286ec946f9c64699cb067bd403545ed00c2b07ce08bba19",
+    "unchanged": true
+  },
+  "Assets/HUMAN-001/Runtime/Human002Balance.cs": {
+    "pr4_git_sha256": "7ec758515594a4dab2efbb3478608cb8071c6280f9c35b00575eac0c22013e21",
+    "observed_sha256": "7ec758515594a4dab2efbb3478608cb8071c6280f9c35b00575eac0c22013e21",
+    "unchanged": true
+  },
+  "Assets/HUMAN-002C/Human002CObservation.cs": {
+    "pr4_git_sha256": "b86fa9b71fe5ab60e138560243e79aedb57107d5959cb497532fd83ac913629b",
+    "observed_sha256": "b86fa9b71fe5ab60e138560243e79aedb57107d5959cb497532fd83ac913629b",
+    "unchanged": true
+  },
+  "Assets/HUMAN-002C/Human002CTraceRecorder.cs": {
+    "pr4_git_sha256": "3fa04946bcb71ea959c8ecbe3be42b1dd879aa31b8534d272995f4510a220c95",
+    "observed_sha256": "3fa04946bcb71ea959c8ecbe3be42b1dd879aa31b8534d272995f4510a220c95",
+    "unchanged": true
+  }
+}
