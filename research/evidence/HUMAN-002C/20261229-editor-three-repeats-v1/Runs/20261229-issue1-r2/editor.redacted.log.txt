@@ -1,0 +1,396 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 11144)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 47164)
+VBCSCompiler prewarm took 43.96 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.1f1-618ebe43abe6' branch; Version is '6000.7.1f1 (d6f3d73be958) revision 14087127'; Using compiler version '195136248'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 32042 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-joshl" at "2026-12-29T11:19:47.0011543Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-29T11:19:47Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 35756, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.4.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-joshl" (connect: 0.00s, validation: 0.00s, handshake: 0.14s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-joshl-notifications" at "2026-12-29T11:19:47.1419207Z"
+[REDACTED workstation/licensing metadata]
+[Licensing::Client] Successfully resolved entitlement details
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.15s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity
+-executeMethod
+Human002CExecute.Run
+-h2cRunId
+20261229-issue1-r2
+-logFile
+Tools/HUMAN-002C/Runs/20261229-issue1-r2.log
+Successfully changed project path to: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity
+C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [13980]  Target information:
+
+Player connection [13980]  * "[IP] [REDACTED_IP] [Port] 55504 [Flags] 2 [Guid] 2133822363 [EditorId] 2133822363 [Version] 1048832 [Id] WindowsEditor(7,JL18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13980]  * "[IP] [REDACTED_IP] [Port] 55504 [Flags] 2 [Guid] 2133822363 [EditorId] 2133822363 [Version] 1048832 [Id] WindowsEditor(7,JL18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13980] Host joined multi-casting on [[REDACTED_IP]:54997]...
+Player connection [13980] Host joined alternative multi-casting on [[REDACTED_IP]:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-44832" after 0.5 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unityUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.1f1 (d6f3d73be958)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=[REDACTED_IP]:56832
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003599 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-ragdolls.lol
+Package Manager log level set to [2]
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.619 seconds
+Domain Reload Profiling: 2964ms
+	BeginReloadAssembly (254ms)
+		CreateAndSetChildDomain (18ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (138ms)
+	LoadAllAssembliesAndSetupDomain (915ms)
+		LoadAssemblies (232ms)
+		TypeCache.Refresh (512ms)
+			TypeCache.ScanAssembly (485ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1621ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (321ms)
+			ProcessInitializeOnLoadAttributes (192ms)
+			ProcessInitializeOnLoadMethodAttributes (412ms)
+	Serialization: 75ms
+		Read: 75ms, 3643432 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 8 packages:
+  Built-in packages:
+    com.unity.ugui@2.7.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.ugui@9bb0eab91bef)
+    com.unity.modules.animation@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.audio@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.imgui@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.imageconversion@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.physics@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.ui@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.ui)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s400ms
+[227/252    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.33 seconds), 1 items updated, 252 evaluated
+AssetDatabase: script compilation time: 1.381023s
+Total cache size 14611485
+Total cache size after purge 14611485, took 00:00:00.0478694
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.008 seconds
+Domain Reload Profiling: 2277ms
+	BeginReloadAssembly (532ms)
+		DisableScriptedObjects (36ms)
+		CreateAndSetChildDomain (108ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (35ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (580ms)
+		LoadAssemblies (220ms)
+		TypeCache.Refresh (23ms)
+			TypeCache.ScanAssembly (14ms)
+		AnalyzeDomain (18ms)
+			BuildScriptInfoCaches (9ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1010ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (204ms)
+			ProcessInitializeOnLoadAttributes (99ms)
+			ProcessInitializeOnLoadMethodAttributes (73ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (52ms)
+	Serialization: 185ms
+		Read: 86ms, 134964 bytes
+		Write: 98ms, 152543 bytes
+Starting new worker id: 0 with log in C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=f6d613eca3c7e14498c6fea139f02e7f): Total: 4.053 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1295 ms
+		Asset DB Callback time: managed=33 ms, native=13 ms
+		Scripting: domain reloads=1, domain reload time=1323 ms, compile time=1386 ms, other=0 ms
+		Serialization: total=191.236 ms / 347.3 KB (read=92.102 ms / 175.6 KB, write=99.133 ms / 171.7 KB)
+		Project Asset Count: scripts=96, non-scripts=71
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.052ms
+	InvokePackagesCallback: 17.633ms
+	ApplyChangesToAssetFolders: 0.943ms
+	Scan: 51.274ms
+	Collect global state as custom dependencies: 15.643ms
+	CategorizeScriptCompilationAssets: 1.460ms
+	ProcessAssetsWithTransientArtifactChanges: 16.617ms
+	CategorizeAssets: 2.505ms
+	CompileScripts: 1385.814ms
+	ImportOutOfDateAssets: 1041.635ms (1012.943ms without children)
+		UnloadImportedAssets: 2.564ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.075ms
+		ImportSchedulerStart: 26.043ms
+	PostProcessAllAssets: 33.519ms
+		MonoPostProcessAllAssets: 33.412ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.545ms
+			SyncVS.PostprocessSyncProject 2.225ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.498ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.831ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.517ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.446ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.352ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.219ms
+	UnloadStreamsBegin: 2.752ms
+	Untracked: 1470.279ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 3.310ms
+Initializing Unity extensions:
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 306 unused Assets / (0.5 MB). Loaded Objects now: 1092.
+Memory consumption went from 237.9 MB to 237.3 MB.
+Total: 11.756900 ms (FindLiveObjects: 0.220600 ms CreateObjectMapping: 0.019900 ms MarkObjects: 10.748100 ms  DeleteObjects: 0.645900 ms)
+
+Serialization during EditorStartup: 296.52 ms / 11957.7 KB (read 197.39 ms / 11786.0 KB, write 99.13 ms / 171.7 KB)
+	DomainReload: 261.16 ms / 3838.8 KB (read 162.47 ms / 3689.8 KB, write 98.69 ms / 149.0 KB)
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (Unknown). Loaded Objects now: 1094.
+Memory consumption went from 237.5 MB to 237.6 MB.
+Total: 10.563400 ms (FindLiveObjects: 0.184000 ms CreateObjectMapping: 0.010300 ms MarkObjects: 10.275200 ms  DeleteObjects: 0.007700 ms)
+
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+[Project] Loading completed in 9.441 seconds
+	Project init time: 				8.566 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.484 seconds
+		Asset Database init time: 		0.581 seconds
+		Global illumination init time: 	0.005 seconds
+		Assemblies load time: 			3.060 seconds
+		Unity extensions init time: 	0.003 seconds
+		Asset Database refresh time: 	4.053 seconds
+	Scene opening time: 			0.258 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1798543196381,"processId":44832,"projectLoad":9.4412222,"projectInit":8.5661052,"templateInit":0.0,"packageManagerInit":0.4842246,"assetDatabaseInit":0.5811672,"globalIlluminationInit":0.0053609,"assembliesLoad":3.0598291,"unityExtensionsInit":0.0029568,"assetDatabaseRefresh":4.0529843,"sceneOpening":0.2583842}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1798543196381,"processId":44832,"editorVersion":"6000.7.1f1 (d6f3d73be958)","branch":"6000.7/respin/6000.7.1f1-618ebe43abe6","buildType":"Release","platform":"Windows"}
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.866 ms
+	Integration:            67.279 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       35.522 ms
+	Total Operation Time:   104.670 ms
+Serialization during EnterPlayMode: 9.53 ms / 5.0 KB (read 0.52 ms / 3.9 KB, write 9.01 ms / 1.0 KB)
+[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Created GICache directory at C:/Users/LOCAL_USER/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.033s, timestamps: [9.642 - 9.675]
+Worker ready: AssetImportWorkerHW0 0
+[HUMAN-002C TRACE SAVED] frames=841 events=489 json=Tools/HUMAN-002C/Runs/20261229-issue1-r2\human002c_step_trace.json csv=Tools/HUMAN-002C/Runs/20261229-issue1-r2\human002c_step_trace.csv
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Human002CTraceRecorder:FinalizeAndWrite (string,string) (at Assets/HUMAN-002C/Human002CTraceRecorder.cs:295)
+Human002Balance:H2CObserve () (at Assets/HUMAN-002C/Human002CObservation.cs:33)
+Human002Balance:FixedUpdate () (at Assets/HUMAN-001/Runtime/Human002Balance.cs:104)
+
+(Filename: Assets/HUMAN-002C/Human002CTraceRecorder.cs Line: 295)
+
+MonoPathRemapper: Attempts to remap: 86136; Successful remaps: 632
+Serialized file version minimum: 0, current 26
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-joshl-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-joshl channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1798543227165,"processId":44832,"allocatedMemory":10876636,"memoryLabels":[{"Default":183471},{"Permanent":15524},{"NewDelete":69711},{"Thread":4197984},{"Manager":34045},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":82690},{"Material":132},{"GfxDevice":56368},{"Animation":984},{"Audio":1400},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":440056},{"Input":47064},{"JobScheduler":264},{"TextLib":344},{"Mono":48},{"ScriptingNativeRuntime":1110000},{"BaseObject":57296},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":4680},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":438735},{"StaticString":3808},{"Utility":2674902},{"Curl":2696},{"PoolAlloc":2104},{"AI":80},{"TypeTree":459023},{"ScriptManager":12384},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8280},{"CloudService":7584},{"WebRequest":7069},{"VR":53746},{"SceneManager":640},{"Video":64},{"LazyScriptCache":32},{"Tilemap":16},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":72},{"CoreStats":15784},{"Identifiers":7776},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":93298},{"VersionControl":8},{"Undo":939},{"AssetDatabase":284558},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":43008},{"Upm":1912},{"UpmDiagnostics":8},{"AssetPackage":120},{"AssetCompliance":160},{"DrivenProperties":72},{"HubClient":784},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3493},{"Windowing":456},{"Licensing":12901},{"AssetReference":32},{"IPCStream":32}]}

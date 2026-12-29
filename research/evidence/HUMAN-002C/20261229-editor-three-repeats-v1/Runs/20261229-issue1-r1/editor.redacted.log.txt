@@ -1,0 +1,538 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 47544)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 49900)
+VBCSCompiler prewarm took 46.55 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.1f1-618ebe43abe6' branch; Version is '6000.7.1f1 (d6f3d73be958) revision 14087127'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-joshl" at "2026-12-29T11:17:45.1156377Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 32042 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-29T11:17:45Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 35756, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.4.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-joshl" (connect: 0.00s, validation: 0.00s, handshake: 0.17s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-joshl-notifications" at "2026-12-29T11:17:45.2900013Z"
+[REDACTED workstation/licensing metadata]
+[Licensing::Client] Successfully resolved entitlement details
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.19s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity
+-executeMethod
+Human002CExecute.Run
+-h2cRunId
+20261229-issue1-r1
+-logFile
+Tools/HUMAN-002C/Runs/20261229-issue1-r1.log
+Successfully changed project path to: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity
+C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [48084]  Target information:
+
+Player connection [48084]  * "[IP] [REDACTED_IP] [Port] 55504 [Flags] 2 [Guid] 3764903472 [EditorId] 3764903472 [Version] 1048832 [Id] WindowsEditor(7,JL18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [48084]  * "[IP] [REDACTED_IP] [Port] 55504 [Flags] 2 [Guid] 3764903472 [EditorId] 3764903472 [Version] 1048832 [Id] WindowsEditor(7,JL18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [48084] Host joined multi-casting on [[REDACTED_IP]:54997]...
+Player connection [48084] Host joined alternative multi-casting on [[REDACTED_IP]:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-47792" after 0.5 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: be7bb2757890727ff4e2d2a9b65b4f3c
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unityUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.1f1 (d6f3d73be958)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=[REDACTED_IP]:56792
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004045 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-ragdolls.lol
+Package Manager log level set to [2]
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.240 seconds
+Domain Reload Profiling: 3629ms
+	BeginReloadAssembly (270ms)
+		CreateAndSetChildDomain (4ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (35ms)
+	initialDomainReloadingComplete (147ms)
+	LoadAllAssembliesAndSetupDomain (924ms)
+		LoadAssemblies (260ms)
+		TypeCache.Refresh (517ms)
+			TypeCache.ScanAssembly (490ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (2242ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (345ms)
+			ProcessInitializeOnLoadAttributes (194ms)
+			ProcessInitializeOnLoadMethodAttributes (960ms)
+	Serialization: 126ms
+		Read: 126ms, 3643432 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[REDACTED workstation/licensing metadata]
+[REDACTED workstation/licensing metadata]
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 8 packages:
+  Built-in packages:
+    com.unity.ugui@2.7.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.ugui@9bb0eab91bef)
+    com.unity.modules.animation@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.audio@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.imgui@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.imageconversion@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.physics@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.ui@1.0.0 (location: C:/Users/LOCAL_USER\Desktop\ragdolls-lol-unity\Library\PackageCache\com.unity.modules.ui)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+AcceleratorClientConnectionCallback - disconnected - :0
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 1s781ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/2000b0aE-inputdata.json
+[225/252    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (1.70 seconds), 2 items updated, 224 evaluatedStarting: C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/2000b0aE.dag.json" "Library/Bee/2000b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+
+WorkingDir: C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity
+ExitCode: 0 Duration: 0s779ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\2000b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity
+ExitCode: 0 Duration: 2s644ms
+Finished compiling graph: 255 nodes, 1881 flattened edges (1749 ToBuild, 16 ToUse), maximum node priority 135
+[204/252    0s] WriteText Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.rsp
+[205/252    0s] WriteText Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.rsp
+[225/252    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[244/252    1s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CellPhysicsExperiments.cs(7,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: failedAcceptanceChecks.
+
+Assets\Scripts\CellPhysicsExperiments.cs(9,16): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\OrganPhysicsExperiments.cs(7,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: failures.
+
+Assets\Scripts\OrganPhysicsExperiments.cs(9,16): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\PhoneGravityController.cs(15,14): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Instance.
+
+Assets\Scripts\PhoneGravityController.cs(17,42): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\WorldRoomManager.cs(8,14): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Instance.
+
+Assets\Scripts\WorldRoomManager.cs(10,36): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\ActiveRagdollRig.cs(10,14): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Instance.
+
+Assets\Scripts\ActiveRagdollRig.cs(12,36): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+[245/252    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 131 defines and 260 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[246/252    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[247/252    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[248/252    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\HUMAN-001\Editor\Human001WebGLBuild.cs(48,9): warning CS0618: 'PlayerSettings.SetManagedStrippingLevel(BuildTargetGroup, ManagedStrippingLevel)' is obsolete: 'Use SetManagedStrippingLevel(NamedBuildTarget buildTarget, ManagedStrippingLevel level) instead'
+
+Assets\HUMAN-001\Editor\Human001EditorExecution.cs(6,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: started.
+
+Assets\HUMAN-001\Editor\Human001EditorExecution.cs(8,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\HUMAN-001\Editor\Human001DiagnosticBuild.cs(6,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: started.
+
+Assets\HUMAN-001\Editor\Human001DiagnosticBuild.cs(8,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\HUMAN-002C\Editor\Human002CExecute.cs(5,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: started.
+
+Assets\HUMAN-002C\Editor\Human002CExecute.cs(7,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\HUMAN-001\Editor\Human002Build.cs(6,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: started.
+
+Assets\HUMAN-001\Editor\Human002Build.cs(8,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+[249/252    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 129 defines and 309 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[250/252    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[251/252    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (2.58 seconds), 11 items updated, 252 evaluated
+Assets\Scripts\CellPhysicsExperiments.cs(7,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: failedAcceptanceChecks.
+Assets\Scripts\CellPhysicsExperiments.cs(9,16): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\OrganPhysicsExperiments.cs(7,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: failures.
+Assets\Scripts\OrganPhysicsExperiments.cs(9,16): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\PhoneGravityController.cs(15,14): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Instance.
+Assets\Scripts\PhoneGravityController.cs(17,42): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\WorldRoomManager.cs(8,14): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Instance.
+Assets\Scripts\WorldRoomManager.cs(10,36): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\ActiveRagdollRig.cs(10,14): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Instance.
+Assets\Scripts\ActiveRagdollRig.cs(12,36): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\HUMAN-001\Editor\Human001WebGLBuild.cs(48,9): warning CS0618: 'PlayerSettings.SetManagedStrippingLevel(BuildTargetGroup, ManagedStrippingLevel)' is obsolete: 'Use SetManagedStrippingLevel(NamedBuildTarget buildTarget, ManagedStrippingLevel level) instead'
+Assets\HUMAN-001\Editor\Human001EditorExecution.cs(6,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: started.
+Assets\HUMAN-001\Editor\Human001EditorExecution.cs(8,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\HUMAN-001\Editor\Human001DiagnosticBuild.cs(6,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: started.
+Assets\HUMAN-001\Editor\Human001DiagnosticBuild.cs(8,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\HUMAN-002C\Editor\Human002CExecute.cs(5,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: started.
+Assets\HUMAN-002C\Editor\Human002CExecute.cs(7,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\HUMAN-001\Editor\Human002Build.cs(6,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: started.
+Assets\HUMAN-001\Editor\Human002Build.cs(8,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+AssetDatabase: script compilation time: 6.247735s
+Total cache size 14611485
+Total cache size after purge 14611485, took 00:00:00.0587702
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: '8c5734c4e7db8b4db331926b50391f02') in 0.028 seconds [static dependencies only]. Details - ImportResultOutputID=7ecf74e7ab12366893a691f380c0935e DependenciesID=684721c55ea7fa1c963c25b6519dba55 StaticDependenciesID=98ddc5c1f2325112db0e76990b3c1c0c 
+Importing 'GUID: f5a488372d9f93f4fbc56c156e5f9dcc - Path: Assets/HUMAN-002C' with importer (DefaultImporter)
+Imported 'GUID: f5a488372d9f93f4fbc56c156e5f9dcc' -> (Import Result ID: 'c5473ca9fb4911cab0f60884207a55d1') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=eed8432b7795c6cf4e484d8d847d6c9f DependenciesID=45d586a1c73ca85b6c797e07390fee0c StaticDependenciesID=3ddac4ac935714544cf5736f711840df 
+Importing 'GUID: d0fafaee80f48964aad917f34a68abb9 - Path: Assets/HUMAN-002C/Editor' with importer (DefaultImporter)
+Imported 'GUID: d0fafaee80f48964aad917f34a68abb9' -> (Import Result ID: '76732b47bebf67022113863de6789f2a') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=0a24605d68e782eeedea2e28b1c86a64 DependenciesID=3419d48696f85baaab9ed69fa5ccb3aa StaticDependenciesID=6e9d91ad1a1ba815f2607fcd006ff85e 
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.052 seconds
+Domain Reload Profiling: 2266ms
+	BeginReloadAssembly (485ms)
+		DisableScriptedObjects (37ms)
+		CreateAndSetChildDomain (99ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (92ms)
+	LoadAllAssembliesAndSetupDomain (591ms)
+		LoadAssemblies (203ms)
+		TypeCache.Refresh (32ms)
+			TypeCache.ScanAssembly (20ms)
+		AnalyzeDomain (17ms)
+			BuildScriptInfoCaches (11ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1054ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (203ms)
+			ProcessInitializeOnLoadAttributes (75ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (66ms)
+	Serialization: 203ms
+		Read: 124ms, 659747 bytes
+		Write: 78ms, 152869 bytes
+Starting new worker id: 0 with log in C:/Users/LOCAL_USER/Desktop/ragdolls-lol-unity/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=d1de882fd8b675640b5a640645f45ead): Total: 9.159 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=3 (actual=3, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=1473 ms
+		Asset DB Callback time: managed=117 ms, native=33 ms
+		Scripting: domain reloads=1, domain reload time=1275 ms, compile time=6252 ms, other=0 ms
+		Serialization: total=213.172 ms / 927.8 KB (read=133.363 ms / 709.1 KB, write=79.809 ms / 218.7 KB)
+		Project Asset Count: scripts=96, non-scripts=71
+		Asset File Changes: new=5, changed=7, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.066ms
+	InvokePackagesCallback: 17.373ms
+	ApplyChangesToAssetFolders: 0.826ms
+	Scan: 123.079ms
+	Collect global state as custom dependencies: 14.440ms
+	OnSourceAssetsModified: 1.166ms
+	CategorizeScriptCompilationAssets: 1.402ms
+	ProcessAssetsWithTransientArtifactChanges: 15.941ms
+	CategorizeAssets: 3.873ms
+	CompileScripts: 6252.475ms
+	ImportOutOfDateAssets: 1131.914ms (1057.749ms without children)
+		ImportManagerImport: 45.022ms (5.757ms without children)
+		UnloadImportedAssets: 2.515ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.116ms
+		ImportSchedulerStart: 26.499ms
+	PostProcessAllAssets: 145.222ms
+		VCAutoAddAssetPostprocess 1.788ms
+		VersionControlSettings.HiddenFilePostprocess 0.331ms
+		XRBuildSystem.XRAssetImported 0.280ms
+		PostProcessCallbackCreateDeferredMaterials 0.073ms
+		MonoPostProcessAllAssets: 115.569ms
+			AssetPostprocessor.OnPostprocessAllAssets 36.527ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 25.460ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 12.808ms
+			AssetChangedListener.OnPostprocessAllAssets 3.601ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 3.094ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 2.313ms
+			SyncVS.PostprocessSyncProject 2.184ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.114ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.812ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.912ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.902ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.777ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.714ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.690ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.682ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.616ms
+			AssetEvents.OnPostprocessAllAssets 0.602ms
+			Postprocessor.OnPostprocessAllAssets 0.530ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.501ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.501ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.490ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.416ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.319ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.285ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.221ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.194ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.187ms
+	PostAssetChangesProfiler: 2.463ms
+	UnloadStreamsBegin: 2.522ms
+	PersistCurrentRevisions: 0.152ms
+	Untracked: 1430.466ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 2.769ms
+Initializing Unity extensions:
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 306 unused Assets / (0.5 MB). Loaded Objects now: 1094.
+Memory consumption went from 239.5 MB to 239.0 MB.
+Total: 11.282200 ms (FindLiveObjects: 0.193700 ms CreateObjectMapping: 0.015500 ms MarkObjects: 10.524000 ms  DeleteObjects: 0.468600 ms)
+
+Serialization during EditorStartup: 412.60 ms / 12025.7 KB (read 332.79 ms / 11806.9 KB, write 79.81 ms / 218.7 KB)
+	DomainReload: 330.02 ms / 4351.6 KB (read 251.37 ms / 4202.3 KB, write 78.65 ms / 149.3 KB)
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (Unknown). Loaded Objects now: 1094.
+Memory consumption went from 238.6 MB to 238.7 MB.
+Total: 9.438800 ms (FindLiveObjects: 0.171000 ms CreateObjectMapping: 0.010300 ms MarkObjects: 9.154400 ms  DeleteObjects: 0.008900 ms)
+
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+[Project] Loading completed in 15.449 seconds
+	Project init time: 				14.542 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.466 seconds
+		Asset Database init time: 		0.791 seconds
+		Global illumination init time: 	0.007 seconds
+		Assemblies load time: 			3.723 seconds
+		Unity extensions init time: 	0.002 seconds
+		Asset Database refresh time: 	9.160 seconds
+	Scene opening time: 			0.211 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1798543080498,"processId":47792,"projectLoad":15.4485124,"projectInit":14.5416016,"templateInit":0.0,"packageManagerInit":0.4660758,"assetDatabaseInit":0.790814,"globalIlluminationInit":0.007253,"assembliesLoad":3.7232355,"unityExtensionsInit":0.0021827,"assetDatabaseRefresh":9.160337,"sceneOpening":0.2112053}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1798543080498,"processId":47792,"editorVersion":"6000.7.1f1 (d6f3d73be958)","branch":"6000.7/respin/6000.7.1f1-618ebe43abe6","buildType":"Release","platform":"Windows"}
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.956 ms
+	Integration:            48.268 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.030 ms
+	Total Operation Time:   50.258 ms
+Serialization during EnterPlayMode: 14.03 ms / 5.0 KB (read 2.26 ms / 3.9 KB, write 11.78 ms / 1.0 KB)
+[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Created GICache directory at C:/Users/LOCAL_USER/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.035s, timestamps: [15.601 - 15.636]
+Worker ready: AssetImportWorkerHW0 0
+[HUMAN-002C TRACE SAVED] frames=841 events=489 json=Tools/HUMAN-002C/Runs/20261229-issue1-r1\human002c_step_trace.json csv=Tools/HUMAN-002C/Runs/20261229-issue1-r1\human002c_step_trace.csv
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Human002CTraceRecorder:FinalizeAndWrite (string,string) (at Assets/HUMAN-002C/Human002CTraceRecorder.cs:295)
+Human002Balance:H2CObserve () (at Assets/HUMAN-002C/Human002CObservation.cs:33)
+Human002Balance:FixedUpdate () (at Assets/HUMAN-001/Runtime/Human002Balance.cs:104)
+
+(Filename: Assets/HUMAN-002C/Human002CTraceRecorder.cs Line: 295)
+
+MonoPathRemapper: Attempts to remap: 80187; Successful remaps: 632
+Serialized file version minimum: 0, current 26
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-joshl-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-joshl channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 000000000000A510, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000009D10, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000A510, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000009D10, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3460
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1798543111208,"processId":47792,"allocatedMemory":11182456,"memoryLabels":[{"Default":183471},{"Permanent":15524},{"NewDelete":69711},{"Thread":4197984},{"Manager":34045},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":82690},{"Material":132},{"GfxDevice":56368},{"Animation":984},{"Audio":1400},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":441093},{"Input":47064},{"JobScheduler":264},{"TextLib":344},{"Mono":48},{"ScriptingNativeRuntime":1110000},{"BaseObject":57296},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":4680},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":729048},{"StaticString":3808},{"Utility":2674902},{"Curl":2696},{"PoolAlloc":2104},{"AI":80},{"TypeTree":461311},{"ScriptManager":12384},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8280},{"CloudService":7584},{"WebRequest":7027},{"VR":53746},{"SceneManager":640},{"Video":64},{"LazyScriptCache":32},{"Tilemap":16},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":72},{"CoreStats":15784},{"Identifiers":7776},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":105426},{"VersionControl":8},{"Undo":939},{"AssetDatabase":284654},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":43008},{"Upm":1912},{"UpmDiagnostics":8},{"AssetPackage":120},{"AssetCompliance":160},{"DrivenProperties":72},{"HubClient":784},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3493},{"Windowing":456},{"Licensing":12901},{"AssetReference":32},{"IPCStream":32}]}
