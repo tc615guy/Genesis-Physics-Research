@@ -1,0 +1,3 @@
+# RunPod Benchmark B0 dependencies (DO NOT INSTALL OR RUN until Blender QA Gate passes)
+warp-lang>=1.4.0
+numpy>=1.26.0

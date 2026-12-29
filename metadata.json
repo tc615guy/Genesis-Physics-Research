@@ -1,0 +1,6 @@
+{
+  "name": "GENESIS BRAIN",
+  "description": "Autonomous scientific discovery engine organized around six interconnected cognitive modules: Reasoning, Memory, Curiosity, Experiment, Critic, and Executive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

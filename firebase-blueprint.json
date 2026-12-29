@@ -1,0 +1,387 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private researcher profile stored under the user's own UID.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "email", "createdAt", "updatedAt"]
+    },
+    "Investigation": {
+      "title": "Investigation",
+      "description": "Complete scientific investigation produced by the 7-step GENESIS BRAIN research cycle.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "maxLength": 240 },
+        "question": { "type": "string", "maxLength": 4000 },
+        "domains": { "type": "array" },
+        "status": { "type": "string", "enum": ["observing", "hypothesizing", "criticizing", "experimenting", "verifying", "completed"] },
+        "classification": { "type": "string", "enum": ["untested", "verified", "refuted", "inconclusive"] },
+        "evidenceLabel": {
+          "type": "string",
+          "enum": [
+            "SPECULATIVE_HYPOTHESIS", "MATHEMATICALLY_CONSISTENT_CANDIDATE", "EXPERIMENTALLY_SUPPORTED",
+            "INDEPENDENTLY_REPRODUCED", "CONDITIONALLY_PROVEN", "FORMALLY_VERIFIED",
+            "FALSIFIED", "INCONCLUSIVE", "BLOCKED_BY_MISSING_EVIDENCE",
+            "VERIFIED_EMPIRICAL_RESULT", "FORMALLY_PROVEN_RESULT", "SYNTHETIC_SIMULATION_RESULT",
+            "UNVERIFIED_HYPOTHESIS", "INVALID_EXPERIMENT", "BLOCKED", "VALIDLY_FALSIFIED", "KNOWN_PRIOR_ART",
+            "VERIFIED_EMPIRICAL", "REPRODUCED_EMPIRICAL", "MATHEMATICAL_PROOF",
+            "SYNTHETIC_SIMULATION", "EXTERNAL_REPORTED", "MODEL_INFERENCE"
+          ]
+        },
+        "labMode": { "type": "string", "enum": ["general", "financial_discovery"] },
+        "observationSummary": { "type": "string", "maxLength": 4000 },
+        "observationBreakdown": { "type": "object" },
+        "citations": { "type": "array" },
+        "semanticRetrieval": { "type": "object" },
+        "datasetProvenance": { "type": "array" },
+        "preservedHypothesis": { "type": "object" },
+        "hypothesis": { "type": "object" },
+        "mathIntegrity": { "type": "object" },
+        "criticReport": { "type": "object" },
+        "capabilityReport": { "type": "object" },
+        "frozenSpec": { "type": "object" },
+        "integrityReport": { "type": "object" },
+        "recoveryAttempts": { "type": "array" },
+        "externalBridgeImports": { "type": "array" },
+        "originalityReport": { "type": "object" },
+        "agentResolution": { "type": "object" },
+        "financialAudit": { "type": "object" },
+        "confidenceBreakdown": { "type": "object" },
+        "formalProofWorkspace": { "type": "object" },
+        "dependencyGraph": { "type": "object" },
+        "discoveryDashboard": { "type": "object" },
+        "externalSyncImports": { "type": "array" },
+        "verdictHistory": { "type": "array" },
+        "verification": { "type": "object" },
+        "followUpQuestions": { "type": "array" },
+        "experimentIds": { "type": "array" },
+        "strategyId": { "type": "string", "maxLength": 128 },
+        "origin": { "type": "string", "enum": ["laboratory", "artificial_dreaming", "autonomous_curiosity", "benchmark", "manual", "external_sync"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id", "ownerId", "title", "question", "domains", "status", "classification",
+        "observationSummary", "citations", "hypothesis", "criticReport",
+        "verification", "followUpQuestions", "experimentIds", "createdAt", "updatedAt"
+      ]
+    },
+    "ExperimentRun": {
+      "title": "ExperimentRun",
+      "description": "Isolated Python 3 sandbox execution artifact with explicit resource limits and raw stdout/stderr.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "investigationId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "maxLength": 240 },
+        "language": { "type": "string", "enum": ["python3"] },
+        "code": { "type": "string", "maxLength": 20000 },
+        "resourceLimits": { "type": "object" },
+        "exitCode": { "type": "integer" },
+        "timedOut": { "type": "boolean" },
+        "durationMs": { "type": "number" },
+        "stdout": { "type": "string", "maxLength": 16000 },
+        "stderr": { "type": "string", "maxLength": 8000 },
+        "parsedMetrics": { "type": "object" },
+        "status": { "type": "string", "enum": ["passed", "failed", "timeout", "blocked"] },
+        "evidenceLabel": {
+          "type": "string",
+          "enum": [
+            "SPECULATIVE_HYPOTHESIS", "MATHEMATICALLY_CONSISTENT_CANDIDATE", "EXPERIMENTALLY_SUPPORTED",
+            "INDEPENDENTLY_REPRODUCED", "CONDITIONALLY_PROVEN", "FORMALLY_VERIFIED",
+            "FALSIFIED", "INCONCLUSIVE", "BLOCKED_BY_MISSING_EVIDENCE",
+            "VERIFIED_EMPIRICAL_RESULT", "FORMALLY_PROVEN_RESULT", "SYNTHETIC_SIMULATION_RESULT",
+            "UNVERIFIED_HYPOTHESIS", "INVALID_EXPERIMENT", "BLOCKED", "VALIDLY_FALSIFIED", "KNOWN_PRIOR_ART",
+            "VERIFIED_EMPIRICAL", "REPRODUCED_EMPIRICAL", "MATHEMATICAL_PROOF",
+            "SYNTHETIC_SIMULATION", "EXTERNAL_REPORTED", "MODEL_INFERENCE"
+          ]
+        },
+        "integrityReport": { "type": "object" },
+        "frozenSpec": { "type": "object" },
+        "datasetProvenance": { "type": "object" },
+        "externalEnvironment": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id", "ownerId", "investigationId", "title", "language", "code",
+        "resourceLimits", "exitCode", "timedOut", "durationMs",
+        "stdout", "stderr", "parsedMetrics", "status", "createdAt"
+      ]
+    },
+    "ResearchPriority": {
+      "title": "ResearchPriority",
+      "description": "Executive Engine priority queue item scored on novelty, testability, impact, and computational cost.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "maxLength": 240 },
+        "question": { "type": "string", "maxLength": 4000 },
+        "domains": { "type": "array" },
+        "noveltyScore": { "type": "number" },
+        "testabilityScore": { "type": "number" },
+        "impactScore": { "type": "number" },
+        "computationalCostScore": { "type": "number" },
+        "scientificSignificance": { "type": "number" },
+        "testability": { "type": "number" },
+        "evidenceQuality": { "type": "number" },
+        "practicalUtility": { "type": "number" },
+        "unresolvedResearchGaps": { "type": "number" },
+        "verificationCost": { "type": "number" },
+        "compositePriority": { "type": "number" },
+        "rationale": { "type": "string", "maxLength": 1500 },
+        "status": { "type": "string", "enum": ["queued", "running", "completed", "dismissed"] },
+        "sourceInvestigationId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id", "ownerId", "title", "question", "domains", "noveltyScore",
+        "testabilityScore", "impactScore", "computationalCostScore",
+        "compositePriority", "rationale", "status", "createdAt", "updatedAt"
+      ]
+    },
+    "UsageSummary": {
+      "title": "UsageSummary",
+      "description": "Cumulative API, literature query, and sandbox execution counter per researcher.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "geminiCalls": { "type": "integer" },
+        "literatureQueries": { "type": "integer" },
+        "pythonExecutions": { "type": "integer" },
+        "investigationsCompleted": { "type": "integer" },
+        "verifiedDiscoveries": { "type": "integer" },
+        "refutedHypotheses": { "type": "integer" },
+        "estimatedTokens": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId", "geminiCalls", "literatureQueries", "pythonExecutions",
+        "investigationsCompleted", "verifiedDiscoveries", "refutedHypotheses",
+        "estimatedTokens", "updatedAt"
+      ]
+    },
+    "ResearchStrategy": {
+      "title": "ResearchStrategy",
+      "description": "Metacognition and Cognitive Evolution strategy record with empirical evaluation metrics.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "maxLength": 160 },
+        "description": { "type": "string", "maxLength": 800 },
+        "promptDirective": { "type": "string", "maxLength": 1500 },
+        "criticWeight": { "type": "number" },
+        "crossDomainWeight": { "type": "number" },
+        "origin": { "type": "string", "enum": ["baseline", "evolved"] },
+        "status": { "type": "string", "enum": ["active", "candidate", "adopted", "retired"] },
+        "trials": { "type": "integer" },
+        "verifiedCount": { "type": "integer" },
+        "refutedCount": { "type": "integer" },
+        "failedCount": { "type": "integer" },
+        "avgAccuracy": { "type": "number" },
+        "avgTokens": { "type": "number" },
+        "fitnessScore": { "type": "number" },
+        "parentStrategyId": { "type": "string", "maxLength": 128 },
+        "evidenceNote": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id", "ownerId", "name", "description", "promptDirective",
+        "criticWeight", "crossDomainWeight", "origin", "status",
+        "trials", "verifiedCount", "refutedCount", "failedCount",
+        "avgAccuracy", "avgTokens", "fitnessScore", "evidenceNote",
+        "createdAt", "updatedAt"
+      ]
+    },
+    "AssociationLink": {
+      "title": "AssociationLink",
+      "description": "Associative Intelligence link across scientific principles, equations, results, contradictions, and failures.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sourceLabel": { "type": "string", "maxLength": 240 },
+        "sourceKind": { "type": "string", "enum": ["principle", "equation", "result", "contradiction", "failed_hypothesis", "unanswered_question", "method"] },
+        "sourceDomain": { "type": "string", "maxLength": 120 },
+        "targetLabel": { "type": "string", "maxLength": 240 },
+        "targetKind": { "type": "string", "enum": ["principle", "equation", "result", "contradiction", "failed_hypothesis", "unanswered_question", "method"] },
+        "targetDomain": { "type": "string", "maxLength": 120 },
+        "relationship": { "type": "string", "maxLength": 160 },
+        "rationale": { "type": "string", "maxLength": 1200 },
+        "noveltyEstimate": { "type": "number" },
+        "verificationStatus": { "type": "string", "enum": ["untested_link", "verified_link", "refuted_link"] },
+        "supportingIds": { "type": "array" },
+        "discoveredAutonomously": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id", "ownerId", "sourceLabel", "sourceKind", "sourceDomain",
+        "targetLabel", "targetKind", "targetDomain", "relationship",
+        "rationale", "noveltyEstimate", "verificationStatus",
+        "supportingIds", "discoveredAutonomously", "createdAt"
+      ]
+    },
+    "DreamHypothesis": {
+      "title": "DreamHypothesis",
+      "description": "Hypothesis synthesized during Artificial Dreaming (strictly untagged as discovery until tested).",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "maxLength": 240 },
+        "statement": { "type": "string", "maxLength": 1500 },
+        "mathematicalForm": { "type": "string", "maxLength": 800 },
+        "invertedAssumption": { "type": "string", "maxLength": 800 },
+        "sourceDomains": { "type": "array" },
+        "structuralAnalogy": { "type": "string", "maxLength": 1200 },
+        "falsificationTest": { "type": "string", "maxLength": 1000 },
+        "classification": { "type": "string", "enum": ["untested", "promoted_to_lab", "verified", "refuted"] },
+        "sourceInvestigationIds": { "type": "array" },
+        "linkedInvestigationId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id", "ownerId", "title", "statement", "mathematicalForm",
+        "invertedAssumption", "sourceDomains", "structuralAnalogy",
+        "falsificationTest", "classification", "sourceInvestigationIds", "createdAt"
+      ]
+    },
+    "BenchmarkRun": {
+      "title": "BenchmarkRun",
+      "description": "Controlled 3-way empirical comparison: Gemini Alone vs Gemini+Research vs GENESIS BRAIN.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "taskId": { "type": "string", "maxLength": 128 },
+        "taskTitle": { "type": "string", "maxLength": 240 },
+        "domain": { "type": "string", "maxLength": 120 },
+        "prompt": { "type": "string", "maxLength": 1200 },
+        "winner": { "type": "string", "enum": ["A_gemini_alone", "B_gemini_plus_research", "C_genesis_brain", "tie", "none"] },
+        "amplificationDelta": { "type": "number" },
+        "summary": { "type": "string", "maxLength": 2000 },
+        "results": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id", "ownerId", "taskId", "taskTitle", "domain", "prompt",
+        "winner", "amplificationDelta", "summary", "results", "createdAt"
+      ]
+    },
+    "AutonomyState": {
+      "title": "AutonomyState",
+      "description": "Autonomous research cycle limits, checkpointing, pause/resume state, and zero-paid-usage lock.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "status": { "type": "string", "enum": ["idle", "running", "paused", "completed", "budget_stopped"] },
+        "maxCycles": { "type": "integer" },
+        "completedCycles": { "type": "integer" },
+        "maxApiCallsPerRun": { "type": "integer" },
+        "apiCallsUsedInRun": { "type": "integer" },
+        "maxSandboxRunsPerRun": { "type": "integer" },
+        "sandboxRunsUsedInRun": { "type": "integer" },
+        "allowPaidServices": { "type": "boolean" },
+        "activePriorityId": { "type": "string", "maxLength": 128 },
+        "checkpointStage": { "type": "string", "maxLength": 40 },
+        "checkpointPayloadJson": { "type": "string", "maxLength": 16000 },
+        "lastMessage": { "type": "string", "maxLength": 500 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId", "status", "maxCycles", "completedCycles",
+        "maxApiCallsPerRun", "apiCallsUsedInRun", "maxSandboxRunsPerRun",
+        "sandboxRunsUsedInRun", "allowPaidServices", "lastMessage", "updatedAt"
+      ]
+    },
+    "FormalProofWorkspace": {
+      "title": "FormalProofWorkspace",
+      "description": "Formal Proof Laboratory workspace with Lean 4 specifications, SymPy scripts, proof artifacts, and external verification receipts.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "investigationId": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "maxLength": 240 },
+        "overallStatus": { "type": "string", "enum": ["ai_sketch", "rejected_placeholder", "externally_verified"] },
+        "lean4Spec": { "type": "string", "maxLength": 30000 },
+        "lakefileLean": { "type": "string", "maxLength": 4000 },
+        "leanToolchain": { "type": "string", "maxLength": 120 },
+        "sympyScript": { "type": "string", "maxLength": 20000 },
+        "artifacts": { "type": "array" },
+        "placeholderCount": { "type": "integer" },
+        "unapprovedAxiomCount": { "type": "integer" },
+        "unresolvedObligationCount": { "type": "integer" },
+        "aiSketchDisclaimer": { "type": "string", "maxLength": 1000 },
+        "externalLeanReceipt": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id", "ownerId", "title", "overallStatus", "lean4Spec",
+        "lakefileLean", "leanToolchain", "sympyScript", "artifacts",
+        "placeholderCount", "unapprovedAxiomCount", "unresolvedObligationCount",
+        "aiSketchDisclaimer", "createdAt", "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private researcher profile document keyed by Firebase Auth UID."
+    },
+    "/users/{userId}/investigations/{investigationId}": {
+      "schema": { "$ref": "#/entities/Investigation" },
+      "description": "Scientific investigations persisted by the Memory Engine."
+    },
+    "/users/{userId}/experiments/{experimentId}": {
+      "schema": { "$ref": "#/entities/ExperimentRun" },
+      "description": "Isolated Python experiment execution records linked to investigations."
+    },
+    "/users/{userId}/priorities/{priorityId}": {
+      "schema": { "$ref": "#/entities/ResearchPriority" },
+      "description": "Executive Engine prioritized investigation queue."
+    },
+    "/users/{userId}/usage/{statId}": {
+      "schema": { "$ref": "#/entities/UsageSummary" },
+      "description": "Visible usage counter metrics stored at statId='summary'."
+    },
+    "/users/{userId}/strategies/{strategyId}": {
+      "schema": { "$ref": "#/entities/ResearchStrategy" },
+      "description": "Metacognition and Cognitive Evolution competing research strategies."
+    },
+    "/users/{userId}/associations/{associationId}": {
+      "schema": { "$ref": "#/entities/AssociationLink" },
+      "description": "Persistent cross-disciplinary associative links and contradictions."
+    },
+    "/users/{userId}/dreams/{dreamId}": {
+      "schema": { "$ref": "#/entities/DreamHypothesis" },
+      "description": "Artificial Dreaming candidate hypotheses prior to verification."
+    },
+    "/users/{userId}/benchmarks/{benchmarkId}": {
+      "schema": { "$ref": "#/entities/BenchmarkRun" },
+      "description": "Empirical 3-way Intelligence Benchmark evaluation logs."
+    },
+    "/users/{userId}/autonomy/{docId}": {
+      "schema": { "$ref": "#/entities/AutonomyState" },
+      "description": "Autonomous research cycle limits and checkpointing stored at docId='state'."
+    },
+    "/users/{userId}/proofs/{proofId}": {
+      "schema": { "$ref": "#/entities/FormalProofWorkspace" },
+      "description": "Formal Proof Laboratory Lean 4 / SymPy workspaces and verification receipts."
+    }
+  }
+}

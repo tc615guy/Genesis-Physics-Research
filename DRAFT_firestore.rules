@@ -1,0 +1,621 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net: deny all access by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedOwner(userId) {
+      return isSignedIn()
+        && request.auth.token.email_verified == true
+        && request.auth.uid == userId;
+    }
+
+    function isValidStringList(arr, maxLen) {
+      return arr is list
+        && arr.size() <= maxLen
+        && (arr.size() == 0 || (arr[0] is string && arr[0].size() <= 300));
+    }
+
+    function isValidMapList(arr, maxLen) {
+      return arr is list
+        && arr.size() <= maxLen
+        && (arr.size() == 0 || arr[0] is map);
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid == request.auth.uid && data.uid == userId
+        && data.displayName is string && data.displayName.size() <= 120
+        && data.email is string && data.email.size() <= 254
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidEvidenceLabel(label) {
+      return label is string && label in [
+        'SPECULATIVE_HYPOTHESIS', 'MATHEMATICALLY_CONSISTENT_CANDIDATE', 'EXPERIMENTALLY_SUPPORTED',
+        'INDEPENDENTLY_REPRODUCED', 'CONDITIONALLY_PROVEN', 'FORMALLY_VERIFIED',
+        'FALSIFIED', 'INCONCLUSIVE', 'BLOCKED_BY_MISSING_EVIDENCE',
+        'VERIFIED_EMPIRICAL_RESULT', 'FORMALLY_PROVEN_RESULT', 'SYNTHETIC_SIMULATION_RESULT',
+        'UNVERIFIED_HYPOTHESIS', 'INVALID_EXPERIMENT', 'BLOCKED', 'VALIDLY_FALSIFIED', 'KNOWN_PRIOR_ART',
+        'VERIFIED_EMPIRICAL', 'REPRODUCED_EMPIRICAL', 'MATHEMATICAL_PROOF',
+        'SYNTHETIC_SIMULATION', 'EXTERNAL_REPORTED', 'MODEL_INFERENCE'
+      ];
+    }
+
+    function isValidInvestigation(data, userId, investigationId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'title', 'question', 'domains', 'status', 'classification',
+          'observationSummary', 'citations', 'hypothesis', 'criticReport',
+          'verification', 'followUpQuestions', 'experimentIds', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'title', 'question', 'domains', 'status', 'classification',
+          'evidenceLabel', 'labMode', 'observationSummary', 'observationBreakdown',
+          'citations', 'semanticRetrieval', 'datasetProvenance', 'preservedHypothesis',
+          'hypothesis', 'mathIntegrity', 'criticReport', 'capabilityReport', 'frozenSpec',
+          'integrityReport', 'recoveryAttempts', 'externalBridgeImports',
+          'originalityReport', 'agentResolution', 'financialAudit',
+          'confidenceBreakdown', 'formalProofWorkspace', 'dependencyGraph',
+          'discoveryDashboard', 'externalSyncImports', 'verdictHistory',
+          'verification', 'followUpQuestions', 'experimentIds', 'strategyId', 'origin',
+          'createdAt', 'updatedAt'
+        ])
+        && data.id is string && data.id == investigationId
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 240
+        && data.question is string && data.question.size() >= 1 && data.question.size() <= 4000
+        && isValidStringList(data.domains, 10)
+        && data.status is string && data.status in ['observing', 'hypothesizing', 'criticizing', 'experimenting', 'verifying', 'completed']
+        && data.classification is string && data.classification in ['untested', 'verified', 'refuted', 'inconclusive']
+        && (!('evidenceLabel' in data) || isValidEvidenceLabel(data.evidenceLabel))
+        && (!('labMode' in data) || (data.labMode is string && data.labMode in ['general', 'financial_discovery']))
+        && data.observationSummary is string && data.observationSummary.size() <= 4000
+        && (!('observationBreakdown' in data) || data.observationBreakdown is map)
+        && isValidMapList(data.citations, 12)
+        && (!('semanticRetrieval' in data) || data.semanticRetrieval is map)
+        && (!('datasetProvenance' in data) || isValidMapList(data.datasetProvenance, 6))
+        && (!('preservedHypothesis' in data) || data.preservedHypothesis is map)
+        && data.hypothesis is map
+        && (!('mathIntegrity' in data) || data.mathIntegrity is map)
+        && data.criticReport is map
+        && (!('capabilityReport' in data) || data.capabilityReport is map)
+        && (!('frozenSpec' in data) || data.frozenSpec is map)
+        && (!('integrityReport' in data) || data.integrityReport is map)
+        && (!('recoveryAttempts' in data) || isValidMapList(data.recoveryAttempts, 6))
+        && (!('externalBridgeImports' in data) || isValidMapList(data.externalBridgeImports, 10))
+        && (!('originalityReport' in data) || data.originalityReport is map)
+        && (!('agentResolution' in data) || data.agentResolution is map)
+        && (!('financialAudit' in data) || data.financialAudit is map)
+        && (!('confidenceBreakdown' in data) || data.confidenceBreakdown is map)
+        && (!('formalProofWorkspace' in data) || data.formalProofWorkspace is map)
+        && (!('dependencyGraph' in data) || data.dependencyGraph is map)
+        && (!('discoveryDashboard' in data) || data.discoveryDashboard is map)
+        && (!('externalSyncImports' in data) || isValidMapList(data.externalSyncImports, 12))
+        && (!('verdictHistory' in data) || isValidMapList(data.verdictHistory, 25))
+        && data.verification is map
+        && isValidStringList(data.followUpQuestions, 6)
+        && isValidStringList(data.experimentIds, 10)
+        && (!('strategyId' in data) || (data.strategyId is string && data.strategyId.size() <= 128))
+        && (!('origin' in data) || (data.origin is string && data.origin in ['laboratory', 'artificial_dreaming', 'autonomous_curiosity', 'benchmark', 'manual', 'external_sync']))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidExperimentRun(data, userId, experimentId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'investigationId', 'title', 'language', 'code',
+          'resourceLimits', 'exitCode', 'timedOut', 'durationMs',
+          'stdout', 'stderr', 'parsedMetrics', 'status', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'investigationId', 'title', 'language', 'code',
+          'resourceLimits', 'exitCode', 'timedOut', 'durationMs',
+          'stdout', 'stderr', 'parsedMetrics', 'status', 'evidenceLabel',
+          'integrityReport', 'frozenSpec', 'datasetProvenance', 'externalEnvironment', 'createdAt'
+        ])
+        && data.id is string && data.id == experimentId
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && data.investigationId is string && isValidId(data.investigationId)
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 240
+        && data.language is string && data.language == 'python3'
+        && data.code is string && data.code.size() >= 1 && data.code.size() <= 20000
+        && data.resourceLimits is map
+        && data.exitCode is int
+        && data.timedOut is bool
+        && (data.durationMs is int || data.durationMs is float) && data.durationMs >= 0
+        && data.stdout is string && data.stdout.size() <= 16000
+        && data.stderr is string && data.stderr.size() <= 8000
+        && data.parsedMetrics is map
+        && data.status is string && data.status in ['passed', 'failed', 'timeout', 'blocked']
+        && (!('evidenceLabel' in data) || isValidEvidenceLabel(data.evidenceLabel))
+        && (!('integrityReport' in data) || data.integrityReport is map)
+        && (!('frozenSpec' in data) || data.frozenSpec is map)
+        && (!('datasetProvenance' in data) || data.datasetProvenance is map)
+        && (!('externalEnvironment' in data) || data.externalEnvironment is map)
+        && data.createdAt is timestamp;
+    }
+
+    function isValidPriority(data, userId, priorityId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'title', 'question', 'domains',
+          'noveltyScore', 'testabilityScore', 'impactScore',
+          'computationalCostScore', 'compositePriority', 'rationale',
+          'status', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'title', 'question', 'domains',
+          'noveltyScore', 'testabilityScore', 'impactScore',
+          'computationalCostScore', 'scientificSignificance', 'testability',
+          'evidenceQuality', 'practicalUtility', 'unresolvedResearchGaps',
+          'verificationCost', 'compositePriority', 'rationale',
+          'status', 'sourceInvestigationId', 'createdAt', 'updatedAt'
+        ])
+        && data.id is string && data.id == priorityId
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 240
+        && data.question is string && data.question.size() >= 1 && data.question.size() <= 4000
+        && isValidStringList(data.domains, 10)
+        && (data.noveltyScore is int || data.noveltyScore is float) && data.noveltyScore >= 0 && data.noveltyScore <= 100
+        && (data.testabilityScore is int || data.testabilityScore is float) && data.testabilityScore >= 0 && data.testabilityScore <= 100
+        && (data.impactScore is int || data.impactScore is float) && data.impactScore >= 0 && data.impactScore <= 100
+        && (data.computationalCostScore is int || data.computationalCostScore is float) && data.computationalCostScore >= 0 && data.computationalCostScore <= 100
+        && (!('scientificSignificance' in data) || ((data.scientificSignificance is int || data.scientificSignificance is float) && data.scientificSignificance >= 0 && data.scientificSignificance <= 100))
+        && (!('testability' in data) || ((data.testability is int || data.testability is float) && data.testability >= 0 && data.testability <= 100))
+        && (!('evidenceQuality' in data) || ((data.evidenceQuality is int || data.evidenceQuality is float) && data.evidenceQuality >= 0 && data.evidenceQuality <= 100))
+        && (!('practicalUtility' in data) || ((data.practicalUtility is int || data.practicalUtility is float) && data.practicalUtility >= 0 && data.practicalUtility <= 100))
+        && (!('unresolvedResearchGaps' in data) || ((data.unresolvedResearchGaps is int || data.unresolvedResearchGaps is float) && data.unresolvedResearchGaps >= 0 && data.unresolvedResearchGaps <= 100))
+        && (!('verificationCost' in data) || ((data.verificationCost is int || data.verificationCost is float) && data.verificationCost >= 0 && data.verificationCost <= 100))
+        && (data.compositePriority is int || data.compositePriority is float) && data.compositePriority >= 0 && data.compositePriority <= 100
+        && data.rationale is string && data.rationale.size() <= 1500
+        && data.status is string && data.status in ['queued', 'running', 'completed', 'dismissed']
+        && (!('sourceInvestigationId' in data) || (data.sourceInvestigationId is string && data.sourceInvestigationId.size() <= 128))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUsageSummary(data, userId) {
+      return data.keys().hasAll([
+          'ownerId', 'geminiCalls', 'literatureQueries', 'pythonExecutions',
+          'investigationsCompleted', 'verifiedDiscoveries', 'refutedHypotheses',
+          'estimatedTokens', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'geminiCalls', 'literatureQueries', 'pythonExecutions',
+          'investigationsCompleted', 'verifiedDiscoveries', 'refutedHypotheses',
+          'estimatedTokens', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && data.geminiCalls is int && data.geminiCalls >= 0
+        && data.literatureQueries is int && data.literatureQueries >= 0
+        && data.pythonExecutions is int && data.pythonExecutions >= 0
+        && data.investigationsCompleted is int && data.investigationsCompleted >= 0
+        && data.verifiedDiscoveries is int && data.verifiedDiscoveries >= 0
+        && data.refutedHypotheses is int && data.refutedHypotheses >= 0
+        && data.estimatedTokens is int && data.estimatedTokens >= 0
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStrategy(data, userId, strategyId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'name', 'description', 'promptDirective',
+          'criticWeight', 'crossDomainWeight', 'origin', 'status',
+          'trials', 'verifiedCount', 'refutedCount', 'failedCount',
+          'avgAccuracy', 'avgTokens', 'fitnessScore', 'evidenceNote',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'name', 'description', 'promptDirective',
+          'criticWeight', 'crossDomainWeight', 'origin', 'status',
+          'trials', 'verifiedCount', 'refutedCount', 'failedCount',
+          'avgAccuracy', 'avgTokens', 'fitnessScore', 'parentStrategyId',
+          'evidenceNote', 'createdAt', 'updatedAt'
+        ])
+        && data.id is string && data.id == strategyId
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 160
+        && data.description is string && data.description.size() <= 800
+        && data.promptDirective is string && data.promptDirective.size() >= 1 && data.promptDirective.size() <= 1500
+        && (data.criticWeight is int || data.criticWeight is float) && data.criticWeight >= 0 && data.criticWeight <= 100
+        && (data.crossDomainWeight is int || data.crossDomainWeight is float) && data.crossDomainWeight >= 0 && data.crossDomainWeight <= 100
+        && data.origin is string && data.origin in ['baseline', 'evolved']
+        && data.status is string && data.status in ['active', 'candidate', 'adopted', 'retired']
+        && data.trials is int && data.trials >= 0
+        && data.verifiedCount is int && data.verifiedCount >= 0
+        && data.refutedCount is int && data.refutedCount >= 0
+        && data.failedCount is int && data.failedCount >= 0
+        && (data.avgAccuracy is int || data.avgAccuracy is float) && data.avgAccuracy >= 0 && data.avgAccuracy <= 100
+        && (data.avgTokens is int || data.avgTokens is float) && data.avgTokens >= 0
+        && (data.fitnessScore is int || data.fitnessScore is float) && data.fitnessScore >= 0 && data.fitnessScore <= 100
+        && (!('parentStrategyId' in data) || (data.parentStrategyId is string && data.parentStrategyId.size() <= 128))
+        && data.evidenceNote is string && data.evidenceNote.size() <= 1000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAssociation(data, userId, associationId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'sourceLabel', 'sourceKind', 'sourceDomain',
+          'targetLabel', 'targetKind', 'targetDomain', 'relationship',
+          'rationale', 'noveltyEstimate', 'verificationStatus',
+          'supportingIds', 'discoveredAutonomously', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'sourceLabel', 'sourceKind', 'sourceDomain',
+          'targetLabel', 'targetKind', 'targetDomain', 'relationship',
+          'rationale', 'noveltyEstimate', 'verificationStatus',
+          'supportingIds', 'discoveredAutonomously', 'createdAt'
+        ])
+        && data.id is string && data.id == associationId
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && data.sourceLabel is string && data.sourceLabel.size() >= 1 && data.sourceLabel.size() <= 240
+        && data.sourceKind is string && data.sourceKind in ['principle', 'equation', 'result', 'contradiction', 'failed_hypothesis', 'unanswered_question', 'method']
+        && data.sourceDomain is string && data.sourceDomain.size() <= 120
+        && data.targetLabel is string && data.targetLabel.size() >= 1 && data.targetLabel.size() <= 240
+        && data.targetKind is string && data.targetKind in ['principle', 'equation', 'result', 'contradiction', 'failed_hypothesis', 'unanswered_question', 'method']
+        && data.targetDomain is string && data.targetDomain.size() <= 120
+        && data.relationship is string && data.relationship.size() >= 1 && data.relationship.size() <= 160
+        && data.rationale is string && data.rationale.size() <= 1200
+        && (data.noveltyEstimate is int || data.noveltyEstimate is float) && data.noveltyEstimate >= 0 && data.noveltyEstimate <= 100
+        && data.verificationStatus is string && data.verificationStatus in ['untested_link', 'verified_link', 'refuted_link']
+        && isValidStringList(data.supportingIds, 10)
+        && data.discoveredAutonomously is bool
+        && data.createdAt is timestamp;
+    }
+
+    function isValidDream(data, userId, dreamId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'title', 'statement', 'mathematicalForm',
+          'invertedAssumption', 'sourceDomains', 'structuralAnalogy',
+          'falsificationTest', 'classification', 'sourceInvestigationIds', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'title', 'statement', 'mathematicalForm',
+          'invertedAssumption', 'sourceDomains', 'structuralAnalogy',
+          'falsificationTest', 'classification', 'sourceInvestigationIds',
+          'linkedInvestigationId', 'createdAt'
+        ])
+        && data.id is string && data.id == dreamId
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 240
+        && data.statement is string && data.statement.size() >= 1 && data.statement.size() <= 1500
+        && data.mathematicalForm is string && data.mathematicalForm.size() <= 800
+        && data.invertedAssumption is string && data.invertedAssumption.size() <= 800
+        && isValidStringList(data.sourceDomains, 6)
+        && data.structuralAnalogy is string && data.structuralAnalogy.size() <= 1200
+        && data.falsificationTest is string && data.falsificationTest.size() <= 1000
+        && data.classification is string && data.classification in ['untested', 'promoted_to_lab', 'verified', 'refuted']
+        && isValidStringList(data.sourceInvestigationIds, 10)
+        && (!('linkedInvestigationId' in data) || (data.linkedInvestigationId is string && data.linkedInvestigationId.size() <= 128))
+        && data.createdAt is timestamp;
+    }
+
+    function isValidBenchmarkRun(data, userId, benchmarkId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'taskId', 'taskTitle', 'domain', 'prompt',
+          'winner', 'amplificationDelta', 'summary', 'results', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'taskId', 'taskTitle', 'domain', 'prompt',
+          'winner', 'amplificationDelta', 'summary', 'results', 'createdAt'
+        ])
+        && data.id is string && data.id == benchmarkId
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && data.taskId is string && data.taskId.size() >= 1 && data.taskId.size() <= 128
+        && data.taskTitle is string && data.taskTitle.size() >= 1 && data.taskTitle.size() <= 240
+        && data.domain is string && data.domain.size() <= 120
+        && data.prompt is string && data.prompt.size() >= 1 && data.prompt.size() <= 1200
+        && data.winner is string && data.winner in ['A_gemini_alone', 'B_gemini_plus_research', 'C_genesis_brain', 'tie', 'none']
+        && (data.amplificationDelta is int || data.amplificationDelta is float) && data.amplificationDelta >= -100 && data.amplificationDelta <= 100
+        && data.summary is string && data.summary.size() <= 2000
+        && isValidMapList(data.results, 4)
+        && data.createdAt is timestamp;
+    }
+
+    function isValidAutonomyState(data, userId) {
+      return data.keys().hasAll([
+          'ownerId', 'status', 'maxCycles', 'completedCycles',
+          'maxApiCallsPerRun', 'apiCallsUsedInRun', 'maxSandboxRunsPerRun',
+          'sandboxRunsUsedInRun', 'allowPaidServices', 'lastMessage', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'status', 'maxCycles', 'completedCycles',
+          'maxApiCallsPerRun', 'apiCallsUsedInRun', 'maxSandboxRunsPerRun',
+          'sandboxRunsUsedInRun', 'allowPaidServices', 'activePriorityId',
+          'checkpointStage', 'checkpointPayloadJson', 'lastMessage', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && data.status is string && data.status in ['idle', 'running', 'paused', 'completed', 'budget_stopped']
+        && data.maxCycles is int && data.maxCycles >= 1 && data.maxCycles <= 5
+        && data.completedCycles is int && data.completedCycles >= 0 && data.completedCycles <= 5
+        && data.maxApiCallsPerRun is int && data.maxApiCallsPerRun >= 1 && data.maxApiCallsPerRun <= 30
+        && data.apiCallsUsedInRun is int && data.apiCallsUsedInRun >= 0
+        && data.maxSandboxRunsPerRun is int && data.maxSandboxRunsPerRun >= 1 && data.maxSandboxRunsPerRun <= 12
+        && data.sandboxRunsUsedInRun is int && data.sandboxRunsUsedInRun >= 0
+        && data.allowPaidServices is bool && data.allowPaidServices == false
+        && (!('activePriorityId' in data) || (data.activePriorityId is string && data.activePriorityId.size() <= 128))
+        && (!('checkpointStage' in data) || (data.checkpointStage is string && data.checkpointStage.size() <= 40))
+        && (!('checkpointPayloadJson' in data) || (data.checkpointPayloadJson is string && data.checkpointPayloadJson.size() <= 16000))
+        && data.lastMessage is string && data.lastMessage.size() <= 500
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidProofWorkspace(data, userId, proofId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'title', 'overallStatus', 'lean4Spec',
+          'lakefileLean', 'leanToolchain', 'sympyScript', 'artifacts',
+          'placeholderCount', 'unapprovedAxiomCount', 'unresolvedObligationCount',
+          'aiSketchDisclaimer', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'investigationId', 'title', 'overallStatus', 'lean4Spec',
+          'lakefileLean', 'leanToolchain', 'sympyScript', 'artifacts',
+          'placeholderCount', 'unapprovedAxiomCount', 'unresolvedObligationCount',
+          'aiSketchDisclaimer', 'externalLeanReceipt', 'createdAt', 'updatedAt'
+        ])
+        && data.id is string && data.id == proofId
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId == userId
+        && (!('investigationId' in data) || (data.investigationId is string && data.investigationId.size() <= 128))
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 240
+        && data.overallStatus is string && data.overallStatus in ['ai_sketch', 'rejected_placeholder', 'externally_verified']
+        && data.lean4Spec is string && data.lean4Spec.size() <= 30000
+        && data.lakefileLean is string && data.lakefileLean.size() <= 4000
+        && data.leanToolchain is string && data.leanToolchain.size() <= 120
+        && data.sympyScript is string && data.sympyScript.size() <= 20000
+        && isValidMapList(data.artifacts, 40)
+        && data.placeholderCount is int && data.placeholderCount >= 0
+        && data.unapprovedAxiomCount is int && data.unapprovedAxiomCount >= 0
+        && data.unresolvedObligationCount is int && data.unresolvedObligationCount >= 0
+        && data.aiSketchDisclaimer is string && data.aiSketchDisclaimer.size() <= 1000
+        && (!('externalLeanReceipt' in data) || data.externalLeanReceipt is map)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isVerifiedOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId)
+        && isVerifiedOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isVerifiedOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'updatedAt']);
+      allow delete: if false;
+
+      match /investigations/{investigationId} {
+        allow get: if isValidId(userId) && isValidId(investigationId) && isVerifiedOwner(userId);
+        allow list: if isValidId(userId) && isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(investigationId)
+          && isVerifiedOwner(userId)
+          && isValidInvestigation(incoming(), userId, investigationId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(investigationId)
+          && isVerifiedOwner(userId)
+          && isValidInvestigation(incoming(), userId, investigationId)
+          && existing().status != 'completed'
+          && incoming().id == existing().id
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'status', 'classification', 'observationSummary', 'citations',
+            'hypothesis', 'criticReport', 'verification', 'followUpQuestions',
+            'experimentIds', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(investigationId) && isVerifiedOwner(userId);
+      }
+
+      match /experiments/{experimentId} {
+        allow get: if isValidId(userId) && isValidId(experimentId) && isVerifiedOwner(userId);
+        allow list: if isValidId(userId) && isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(experimentId)
+          && isVerifiedOwner(userId)
+          && isValidExperimentRun(incoming(), userId, experimentId)
+          && incoming().createdAt == request.time;
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(experimentId) && isVerifiedOwner(userId);
+      }
+
+      match /priorities/{priorityId} {
+        allow get: if isValidId(userId) && isValidId(priorityId) && isVerifiedOwner(userId);
+        allow list: if isValidId(userId) && isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(priorityId)
+          && isVerifiedOwner(userId)
+          && isValidPriority(incoming(), userId, priorityId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(priorityId)
+          && isVerifiedOwner(userId)
+          && isValidPriority(incoming(), userId, priorityId)
+          && incoming().id == existing().id
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && (
+            (existing().status == 'queued' && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])) ||
+            (existing().status == 'running' && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])) ||
+            (incoming().diff(existing()).affectedKeys().hasOnly(['noveltyScore', 'testabilityScore', 'impactScore', 'computationalCostScore', 'compositePriority', 'rationale', 'updatedAt']))
+          );
+        allow delete: if isValidId(userId) && isValidId(priorityId) && isVerifiedOwner(userId);
+      }
+
+      match /usage/{statId} {
+        allow get: if isValidId(userId) && statId == 'summary' && isVerifiedOwner(userId);
+        allow list: if false;
+        allow create: if isValidId(userId)
+          && statId == 'summary'
+          && isVerifiedOwner(userId)
+          && isValidUsageSummary(incoming(), userId)
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId)
+          && statId == 'summary'
+          && isVerifiedOwner(userId)
+          && isValidUsageSummary(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'geminiCalls', 'literatureQueries', 'pythonExecutions',
+            'investigationsCompleted', 'verifiedDiscoveries', 'refutedHypotheses',
+            'estimatedTokens', 'updatedAt'
+          ]);
+        allow delete: if false;
+      }
+
+      match /strategies/{strategyId} {
+        allow get: if isValidId(userId) && isValidId(strategyId) && isVerifiedOwner(userId);
+        allow list: if isValidId(userId) && isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(strategyId)
+          && isVerifiedOwner(userId)
+          && isValidStrategy(incoming(), userId, strategyId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(strategyId)
+          && isVerifiedOwner(userId)
+          && isValidStrategy(incoming(), userId, strategyId)
+          && incoming().id == existing().id
+          && incoming().ownerId == existing().ownerId
+          && incoming().origin == existing().origin
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'status', 'trials', 'verifiedCount', 'refutedCount', 'failedCount',
+            'avgAccuracy', 'avgTokens', 'fitnessScore', 'evidenceNote', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(strategyId) && isVerifiedOwner(userId);
+      }
+
+      match /associations/{associationId} {
+        allow get: if isValidId(userId) && isValidId(associationId) && isVerifiedOwner(userId);
+        allow list: if isValidId(userId) && isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(associationId)
+          && isVerifiedOwner(userId)
+          && isValidAssociation(incoming(), userId, associationId)
+          && incoming().createdAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(associationId)
+          && isVerifiedOwner(userId)
+          && isValidAssociation(incoming(), userId, associationId)
+          && incoming().id == existing().id
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().diff(existing()).affectedKeys().hasOnly(['verificationStatus', 'supportingIds']);
+        allow delete: if isValidId(userId) && isValidId(associationId) && isVerifiedOwner(userId);
+      }
+
+      match /dreams/{dreamId} {
+        allow get: if isValidId(userId) && isValidId(dreamId) && isVerifiedOwner(userId);
+        allow list: if isValidId(userId) && isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(dreamId)
+          && isVerifiedOwner(userId)
+          && isValidDream(incoming(), userId, dreamId)
+          && incoming().classification == 'untested'
+          && incoming().createdAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(dreamId)
+          && isVerifiedOwner(userId)
+          && isValidDream(incoming(), userId, dreamId)
+          && incoming().id == existing().id
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().diff(existing()).affectedKeys().hasOnly(['classification', 'linkedInvestigationId']);
+        allow delete: if isValidId(userId) && isValidId(dreamId) && isVerifiedOwner(userId);
+      }
+
+      match /benchmarks/{benchmarkId} {
+        allow get: if isValidId(userId) && isValidId(benchmarkId) && isVerifiedOwner(userId);
+        allow list: if isValidId(userId) && isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(benchmarkId)
+          && isVerifiedOwner(userId)
+          && isValidBenchmarkRun(incoming(), userId, benchmarkId)
+          && incoming().createdAt == request.time;
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(benchmarkId) && isVerifiedOwner(userId);
+      }
+
+      match /autonomy/{docId} {
+        allow get: if isValidId(userId) && docId == 'state' && isVerifiedOwner(userId);
+        allow list: if false;
+        allow create: if isValidId(userId)
+          && docId == 'state'
+          && isVerifiedOwner(userId)
+          && isValidAutonomyState(incoming(), userId)
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId)
+          && docId == 'state'
+          && isVerifiedOwner(userId)
+          && isValidAutonomyState(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'status', 'maxCycles', 'completedCycles', 'maxApiCallsPerRun',
+            'apiCallsUsedInRun', 'maxSandboxRunsPerRun', 'sandboxRunsUsedInRun',
+            'allowPaidServices', 'activePriorityId', 'checkpointStage',
+            'checkpointPayloadJson', 'lastMessage', 'updatedAt'
+          ]);
+        allow delete: if false;
+      }
+
+      match /proofs/{proofId} {
+        allow get: if isValidId(userId) && isValidId(proofId) && isVerifiedOwner(userId);
+        allow list: if isValidId(userId) && isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(proofId)
+          && isVerifiedOwner(userId)
+          && isValidProofWorkspace(incoming(), userId, proofId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(proofId)
+          && isVerifiedOwner(userId)
+          && isValidProofWorkspace(incoming(), userId, proofId)
+          && incoming().id == existing().id
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'overallStatus', 'lean4Spec', 'sympyScript', 'artifacts',
+            'placeholderCount', 'unapprovedAxiomCount', 'unresolvedObligationCount',
+            'externalLeanReceipt', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(proofId) && isVerifiedOwner(userId);
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "schema": "ragdolls.evidence_ledger.v0_1",
+  "program": "PROJECT HUMAN-001",
+  "version": "0.1.0",
+  "last_updated": "2026-12-28",
+  "scoring_policy": "Five independent ratings ONLY. Never collapse into a single unexplained percentage or overall confidence score.",
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "statement": "Adult male body segment inertia parameters follow de Leva (1996) Table 4, referenced to ISB joint rotation centers.",
+      "source": "de Leva (1996) J. Biomech. 29(9):1223-1230, DOI:10.1016/0021-9290(95)00178-6",
+      "evidence_type": "secondary_summary_of_peer_reviewed_human_study",
+      "model_version": "0.1.0",
+      "assumptions": ["Young adult male proportions generalize to initial 75 kg / 1.75 m archetype"],
+      "verification_method": "Python check ANTH-001 & INERT-001",
+      "experimental_result": "INERT-001 PASS (all principal inertias positive & satisfy triangle inequality). ANTH-001 WARNING_UNRESOLVED: summary sums to 99.56% (0.44% residual).",
+      "known_failure_modes": ["Neck/trunk boundary discrepancy between summaries", "Does not generalize to female/pediatric/obese morphologies"],
+      "dependencies": ["DEP-COORD", "DEP-ANTH"],
+      "last_validation_date": "2026-12-28",
+      "ratings": {
+        "numerical_correctness": "partial_warning_0.44pct_residual",
+        "physical_validity": "strong",
+        "biological_validity": "moderate_single_archetype",
+        "realtime_performance": "optimal_precomputed_constants",
+        "evidence_quality": "moderate_needs_primary_pdf"
+      }
+    },
+    {
+      "claim_id": "CLM-002",
+      "statement": "Adult male parenchymal organ reference masses total 5.07 kg (brain 1.45, heart 0.33, lungs 1.00, liver 1.80, kidneys 0.31, spleen 0.18 kg) and must be subtracted from parent segment shells.",
+      "source": "ICRP Publication 89 (2002) Table 2.8, PMID:14506981",
+      "evidence_type": "reference_radiological_standard",
+      "model_version": "0.1.0",
+      "assumptions": ["Excludes major intra-organ blood and CSF volumes"],
+      "verification_method": "Python check ORGAN-001",
+      "experimental_result": "PASS: Brain = 27.86% of head mass; thoracoabdominal organs = 11.22% of trunk mass.",
+      "known_failure_modes": ["Double-counting mass if not subtracted from outer rigid segment shell"],
+      "dependencies": ["DEP-ORGAN-MASS"],
+      "last_validation_date": "2026-12-28",
+      "ratings": {
+        "numerical_correctness": "strong",
+        "physical_validity": "strong_mass_conservation",
+        "biological_validity": "strong_for_parenchymal_mean",
+        "realtime_performance": "optimal",
+        "evidence_quality": "high"
+      }
+    },
+    {
+      "claim_id": "CLM-003",
+      "statement": "Apparent in vivo human skin Young's modulus spans 5 kPa to 100 kPa depending on site, age, hydration, and indentation depth.",
+      "source": "Pailler-Mattei et al. (2008) DOI:10.1016/j.medengphy.2007.06.011; Boyer et al. (2007) DOI:10.1109/IEMBS.2007.4353360",
+      "evidence_type": "human_in_vivo_indentation_summary",
+      "model_version": "0.1.0",
+      "assumptions": ["Isotropic linear apparent modulus for shallow indentation check only"],
+      "verification_method": "Python check EXP001-HERTZ & EXP001-VISCO",
+      "experimental_result": "PASS: Hertzian 5 mm poke (R=8 mm, nu=0.48) yields 0.274 N to 5.479 N; work integral error 3.1e-7.",
+      "known_failure_modes": ["Linear elastic model fails at large strains; mixes dermis/fat/muscle"],
+      "dependencies": ["DEP-SKIN-MAT"],
+      "last_validation_date": "2026-12-28",
+      "ratings": {
+        "numerical_correctness": "strong",
+        "physical_validity": "moderate_small_strain_only",
+        "biological_validity": "moderate_wide_20x_range",
+        "realtime_performance": "optimal_for_proxy",
+        "evidence_quality": "moderate_needs_layer_separation"
+      }
+    },
+    {
+      "claim_id": "CLM-004",
+      "statement": "For standing bipedal balance (75 kg, l=0.96 m, x0=0.02 m, u_max=0.12 m), ankle-only tipping threshold is ~23.97 N*s (119.85 N avg over 200 ms).",
+      "source": "Hof et al. (2005) J. Biomech. 38(1):1-8, DOI:10.1016/j.jbiomech.2004.03.025",
+      "evidence_type": "analytical_biomechanical_model",
+      "model_version": "0.1.0",
+      "assumptions": ["Linearized inverted pendulum, no stepping or hip counter-torque"],
+      "verification_method": "Python check EXP002-XCOM",
+      "experimental_result": "PASS: MoS(J_crit) = 0 exactly; omega_0 = 3.196 rad/s.",
+      "known_failure_modes": ["Underestimates real human recovery threshold when hip/arm/stepping strategies engage"],
+      "dependencies": ["DEP-ANTH", "DEP-MUSCLE"],
+      "last_validation_date": "2026-12-28",
+      "ratings": {
+        "numerical_correctness": "strong",
+        "physical_validity": "strong_for_inverted_pendulum",
+        "biological_validity": "moderate_ankle_strategy_only",
+        "realtime_performance": "optimal_closed_form",
+        "evidence_quality": "high_for_model_definition"
+      }
+    },
+    {
+      "claim_id": "CLM-005",
+      "statement": "Explicit Euler and even semi-implicit Euler explode on stiff joint/contact constraints when dt * omega_n > 2; CCD is required at 10 m/s impacts.",
+      "source": "Deterministic numerical verification (HUMAN-001-VALIDATION.py)",
+      "evidence_type": "numerical_counterexample",
+      "model_version": "0.1.0",
+      "assumptions": ["1D stiff spring k=50 kN/m, m=1 kg; 10 m/s strike velocity"],
+      "verification_method": "Python checks CE-001-EXPLODE & CE-004-TUNNELING",
+      "experimental_result": "PASS (counterexample verified): at 30 Hz, explicit Euler reached -2.98e15 m and semi-implicit reached 3.81e32 m in 20 steps; single-step travel is 333.3 mm (30 Hz) and 41.7 mm (240 Hz).",
+      "known_failure_modes": ["Instant ragdoll explosions or torso tunneling in naive Unity physics configs"],
+      "dependencies": ["DEP-SOLVER-NUM"],
+      "last_validation_date": "2026-12-28",
+      "ratings": {
+        "numerical_correctness": "strong_proven_counterexample",
+        "physical_validity": "strong",
+        "biological_validity": "not_applicable_numerical_guard",
+        "realtime_performance": "drives_xpbd_substep_design",
+        "evidence_quality": "high"
+      }
+    },
+    {
+      "claim_id": "CLM-006",
+      "statement": "Explicit 1D FTCS Pennes bioheat stepping becomes unstable above dt = 15.22 s on a 2 mm soft-tissue mesh.",
+      "source": "Pennes (1948) DOI:10.1152/jappl.1948.1.2.93; IT'IS v5.0 context DOI:10.13099/VIP21000-05-0",
+      "evidence_type": "analytical_stability_analysis",
+      "model_version": "0.1.0",
+      "assumptions": ["rho=1090 kg/m^3, c=3421 J/(kg*K), k=0.49 W/(m*K), omega_b=0.0005 /s, dx=2 mm"],
+      "verification_method": "Python check THERM-001",
+      "experimental_result": "PASS: lhs=0.0329 at dt=1 s (stable), lhs=0.9856 at dt=30 s (unstable > 0.5).",
+      "known_failure_modes": ["Pennes model neglects directional discrete blood vessels (Wissler 1998 caveat)"],
+      "dependencies": ["DEP-BIOHEAT"],
+      "last_validation_date": "2026-12-28",
+      "ratings": {
+        "numerical_correctness": "strong",
+        "physical_validity": "moderate_lumped_perfusion",
+        "biological_validity": "low_to_moderate_uncalibrated_blood_flow",
+        "realtime_performance": "optimal_with_implicit_1hz",
+        "evidence_quality": "moderate"
+      }
+    },
+    {
+      "claim_id": "CLM-007",
+      "statement": "PMHS thoracic impact corridors (Kroell 1971/1974) directly match living human chest stiffness without adjustment.",
+      "source": "Kent et al. thoracic biomechanics literature; Kroell et al. SAE 710851 / 741187",
+      "evidence_type": "contradictory_evidence_warning",
+      "model_version": "0.1.0",
+      "assumptions": ["REJECTED assumption — flagged as unresolved gap"],
+      "verification_method": "Literature contradiction check",
+      "experimental_result": "UNRESOLVED: Active intercostal/abdominal muscle tone and living turgor alter stiffness relative to cadavers.",
+      "known_failure_modes": ["Overestimating deflection or misstating injury severity on living human avatar"],
+      "dependencies": ["DEP-PMHS-TONE", "DEP-EXP-003"],
+      "last_validation_date": "2026-12-28",
+      "ratings": {
+        "numerical_correctness": "not_applicable",
+        "physical_validity": "weak_without_tone_correction",
+        "biological_validity": "unresolved_gap",
+        "realtime_performance": "not_applicable",
+        "evidence_quality": "moderate_gap_documented"
+      }
+    }
+  ]
+}

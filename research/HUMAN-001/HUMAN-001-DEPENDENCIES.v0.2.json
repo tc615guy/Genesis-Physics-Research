@@ -1,0 +1,54 @@
+{
+  "schema": "ragdolls.dependency_graph.v0_2",
+  "program": "PROJECT HUMAN-001",
+  "version": "0.2.0",
+  "supersedes": "HUMAN-001-DEPENDENCIES.json (v0.1.0 preserved untouched)",
+  "created_at": "2026-12-28",
+  "invalidation_rule": "If any upstream node marked status='unresolved', 'partial', or 'warning' changes values beyond tolerance, all downstream dependent experiments, RunPod datasets, and Unity surrogates are automatically flagged INVALIDATED_STALE.",
+  "nodes": [
+    { "id": "DEP-COORD", "kind": "definition", "title": "ISB Right-Handed Coordinate Frame & SI Units", "status": "verified", "owner": "HUMAN-001-SPEC.v0.2.json" },
+    { "id": "DEP-ANTH", "kind": "parameter_table", "title": "de Leva (1996) Table 4 Male Mass/CoM/Inertia Table", "status": "verified_exact_100pct", "reason": "3-part trunk split (15.96 + 16.33 + 11.17 = 43.46%) brings total body mass to exactly 100.00% with zero arbitrary normalization. Axis-mapping warning documented." },
+    { "id": "DEP-BONE-ALIGN", "kind": "asset_gate", "title": "Blender Skeleton & Anatomical Reference Alignment (1.75 m)", "status": "qa_script_ready_awaiting_mesh", "reason": "human001_blender_qa.py finalized; awaiting actual curated reference .blend mesh input to execute gate." },
+    { "id": "DEP-JOINT-MECH", "kind": "parameter_table", "title": "Joint ROM, Passive Stiffness & Damping (9 Joint Groups)", "status": "partial_upper_spine_retrieved_lower_coeffs_pending", "reason": "Upper-limb & spine near-neutral ranges retrieved; Riener & Edrich (1999) lower-limb Table 1 numeric coefficients still TBD_from_primary_table; shoulder/cervical damping pending." },
+    { "id": "DEP-MUSCLE", "kind": "model", "title": "Hill-type Muscle Activation & XCoM Balance Controller", "status": "conditional", "reason": "Governing equations verified (EXP002-XCOM); reflex delays & gains unresolved." },
+    { "id": "DEP-SKIN-MAT", "kind": "parameter_table", "title": "Layered Skin/Fat/Muscle Hyperelastic + SLS Constants", "status": "unresolved", "reason": "Apparent E range retrieved (5-100 kPa); separated Ogden/Mooney-Rivlin constants require RunPod W1 inverse fit." },
+    { "id": "DEP-ORGAN-MASS", "kind": "parameter_table", "title": "ICRP 89 Adult Male Organ Masses & Shell Subtraction", "status": "verified", "reason": "Brain fits in head_neck (27.9%), heart+lungs fit in upper_trunk (11.1%), liver+kidneys+spleen fit in middle_trunk (18.7%)." },
+    { "id": "DEP-ORGAN-TETHER", "kind": "parameter_table", "title": "Organ Ligament & Fascia Attachment Stiffness", "status": "unresolved", "reason": "Critical blocker for physically coupled Live Anatomy internal motion (does NOT block Replicate visual shell or RunPod B0 forearm patch)." },
+    { "id": "DEP-PMHS-TONE", "kind": "scientific_gap", "title": "PMHS vs Living Human Muscle Tone Scaling", "status": "unresolved", "reason": "Kroell (1971/1974) corridors are cadaveric; living thorax stiffness differs." },
+    { "id": "DEP-SOLVER-NUM", "kind": "verification", "title": "Integrator Stability & CCD Requirements", "status": "verified", "reason": "CE-001 and CE-004 confirmed explicit Euler instability for stiff joints and 30-240 Hz tunneling at 10 m/s; joint damping stability added in v0.2." },
+    { "id": "DEP-UNITY-WEBGL", "kind": "runtime_gate", "title": "Unity WebGL ArticulationBody Runtime Benchmark", "status": "script_ready_untested_in_browser", "reason": "Human001WebGLBenchmark.cs v0.2.1 ready (zero-asset). Must compile & execute in Chrome/Firefox/Safari before any WebGL claim." },
+    { "id": "DEP-BIOHEAT", "kind": "model", "title": "Implicit Pennes/Stolwijk Thermal Compartment Solver", "status": "conditional", "reason": "Explicit FTCS limit computed (15.22 s at 2 mm); implicit solver required." },
+    { "id": "DEP-RUNPOD-B0", "kind": "gpu_experiment", "title": "RunPod Benchmark B0 (Warp 3D Forearm Patch)", "status": "prepared_not_launched", "reason": "runpod_b0_warp_fem.py & requirements-b0.txt prepared with dry-run & NaN abort. Awaiting manual launch approval & $1-$2 cap." },
+    { "id": "DEP-SURROGATE", "kind": "model", "title": "Real-Time Unity Soft-Tissue Surrogate (LUT/ROM/Neural)", "status": "blocked", "reason": "Blocked by DEP-SKIN-MAT, DEP-BONE-ALIGN, DEP-UNITY-WEBGL, and DEP-RUNPOD-B0." },
+    { "id": "DEP-REPLICATE-MESH", "kind": "asset_gate", "title": "Replicate Visual Body + Retopology + Skin Weights", "status": "conditional_go_pilot", "reason": "Small pilot ($3-$5 cap) unblocked by organ tethers or lower-limb coeffs, provided output passes human001_blender_qa.py before RunPod full-body meshing." }
+  ],
+  "edges": [
+    { "from": "DEP-COORD", "to": "DEP-BONE-ALIGN", "relation": "requires" },
+    { "from": "DEP-ANTH", "to": "DEP-BONE-ALIGN", "relation": "requires" },
+    { "from": "DEP-ANTH", "to": "DEP-UNITY-WEBGL", "relation": "requires" },
+    { "from": "DEP-ORGAN-MASS", "to": "DEP-BONE-ALIGN", "relation": "requires" },
+    { "from": "DEP-BONE-ALIGN", "to": "DEP-REPLICATE-MESH", "relation": "gates" },
+    { "from": "DEP-UNITY-WEBGL", "to": "DEP-SURROGATE", "relation": "gates" },
+    { "from": "DEP-RUNPOD-B0", "to": "DEP-SURROGATE", "relation": "gates" },
+    { "from": "DEP-SKIN-MAT", "to": "DEP-SURROGATE", "relation": "requires" },
+    { "from": "DEP-JOINT-MECH", "to": "DEP-UNITY-WEBGL", "relation": "refines" },
+    { "from": "DEP-ORGAN-TETHER", "to": "DEP-SURROGATE", "relation": "gates_internal_organ_coupling" }
+  ],
+  "remaining_blockers_by_workstream": {
+    "blocks_webgl_claims": [
+      "Execute Human001WebGLBenchmark.cs v0.2.1 inside a compiled Unity WebGL build across Chrome/Firefox/Safari."
+    ],
+    "blocks_replicate_full_budget": [
+      "Run human001_blender_qa.py against the first generated/curated 1.75 m mesh before spending past pilot cap."
+    ],
+    "blocks_runpod_b0_launch": [
+      "Explicit user approval to spend $1-$2 on a single GPU pod (script prepared & dry-run verified)."
+    ],
+    "blocks_runpod_w1_full_body": [
+      "B0 measured VRAM/throughput results.",
+      "Passing DEP-BONE-ALIGN QA report.",
+      "Riener & Edrich (1999) Table 1 lower-limb passive coefficients (for active/passive articulated sweeps).",
+      "DEP-ORGAN-TETHER values (only for coupled Live Anatomy runs)."
+    ]
+  }
+}
