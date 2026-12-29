@@ -1,0 +1,48 @@
+{
+  "review_id": "PR6-INDEPENDENT-REVIEW-20261229",
+  "date": "2026-12-29",
+  "pr_url": "https://github.com/tc615guy/Genesis-Physics-Research/pull/6",
+  "pr_state": "open_draft",
+  "head_commit": "85fed111f22e46c19b6991fbe2930e424405589f",
+  "evidence_path": "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1",
+  "posted_to_github": false,
+  "local_only_reason": "No GitHub write token/gh CLI in this container.",
+  "existing_results_preserved": true,
+  "cloud_spend_usd": 0.0,
+  "integrity": {
+    "downloaded_subset_manifest_verified": "20/20",
+    "mismatches": 0,
+    "decompressed_raw_traces_verified": "3/3",
+    "phase5_repeats_byte_identical": true,
+    "caps_preserved_Nm": { "ankle": 100, "leg": 220, "torso": 150 }
+  },
+  "verdict": {
+    "promote_phase5": false,
+    "leading_experimental_baseline": "20261229-phase4-v5",
+    "corrective_step_25ns_solved": false,
+    "phase4_v5_voluntary_recovery": "PASS_2_OF_2_BOTH_LEGS",
+    "phase5_regression_confirmed_editor_and_webgl": true,
+    "phase5_regression_root_cause": "Late-swing stance knee flexion (DAbsorb line 106: shR=+12 deg, thigh_R=-6 deg) drops pelvis to 0.973 m and saturates foot_R:0 at +100 Nm, delaying touchdown past the 1.0 s step timeout (t=3.3417 s while foot_L is 21.4 mm airborne). Timeout clears swing=-1, bypassing DLanding/DAbsorb, snapping shank_L:0 from +74.11 deg to 0.00 deg (-220 Nm saturation), causing 14.94 N*s slam and +100 Nm dual-ankle catapult (pelY=1.162 m, airborne at t=3.567 s)."
+  },
+  "focus_assessments": {
+    "ground_contact_and_sole_events": "SUBSTANTIALLY_IMPROVED_WITH_MINOR_EDGE_CASE",
+    "minor_event_edge_case": "Phase 4-v5 Corrective_step step #2 logs STEP_TRIGGER and LIFTOFF at identical t=3.7250 s because foot_L was already airborne.",
+    "dynamic_preparation_and_target_reach": "SOUND_GEOMETRY_DISTURBANCE_LAG_REMAINS",
+    "residual_legacy_disclosure": "Legacy hull still used inside DTrigger supportMargin < 0.035 m."
+  },
+  "key_metrics": {
+    "phase4_v5_voluntary_left": { "status": "PASS", "attempts": 2, "landed": 2, "min_pelvis_m": 1.0248, "work_j": 234.7, "max_torque_nm": 203.8 },
+    "phase4_v5_voluntary_right": { "status": "PASS", "attempts": 2, "landed": 2, "min_pelvis_m": 1.0246, "work_j": 272.8, "max_torque_nm": 204.3 },
+    "phase4_v5_corrective_step": { "status": "FAIL", "attempts": 2, "landed": 2, "min_pelvis_m": 0.1461, "work_j": 837.4, "max_torque_nm": 220.0 },
+    "phase5_v2_r1_voluntary_left": { "status": "FAIL", "attempts": 1, "landed": 0, "min_pelvis_m": 0.1016, "work_j": 1417.3, "max_torque_nm": 220.0 },
+    "phase5_v2_r1_voluntary_right": { "status": "FAIL", "attempts": 1, "landed": 0, "min_pelvis_m": 0.1028, "work_j": 1272.7, "max_torque_nm": 220.0 },
+    "phase5_v2_r1_corrective_step": { "status": "FAIL", "attempts": 1, "landed": 0, "min_pelvis_m": 0.1270, "work_j": 643.2, "max_torque_nm": 220.0 },
+    "webgl_phase5_voluntary_left": { "status": "FAIL", "attempts": 1, "landed": 0, "min_pelvis_m": 0.1088, "work_j": 1296.8, "max_torque_nm": 220.0 },
+    "webgl_phase5_voluntary_right": { "status": "FAIL", "attempts": 1, "landed": 0, "min_pelvis_m": 0.1638, "work_j": 677.5, "max_torque_nm": 220.0 },
+    "webgl_phase5_corrective_step": { "status": "FAIL", "attempts": 1, "landed": 0, "min_pelvis_m": 0.1250, "work_j": 3053.3, "max_torque_nm": 220.0 }
+  },
+  "followup_route": {
+    "do_not_block_human_003": true,
+    "locomotion_feasibility_program": "HUMAN-002E"
+  }
+}

@@ -1,0 +1,4417 @@
+[
+  {
+    "run": "20261229-phase1-v1",
+    "phase": 1,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12242026627063751,
+    "finalPelvisM": 0.1449286937713623,
+    "maxFootCenterRiseM": 0.10945045948028564,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.016574303783250963,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      }
+    ],
+    "balanceLossS": 2.7750086784362793,
+    "estimatedPositiveWorkJ": 853.4323120117188,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v1",
+    "phase": 1,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v1",
+    "phase": 1,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v1",
+    "phase": 1,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v1",
+    "phase": 1,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12330634146928787,
+    "finalPelvisM": 0.14786605536937714,
+    "maxFootCenterRiseM": 0.11537623405456543,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.020823938820602822,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 711.443603515625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v1",
+    "phase": 1,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v2",
+    "phase": 1,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12242026627063751,
+    "finalPelvisM": 0.1449286937713623,
+    "maxFootCenterRiseM": 0.10945045948028564,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.016574303783250963,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.433337450027466,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.6833407878875732,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.7750086784362793,
+    "estimatedPositiveWorkJ": 853.4323120117188,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v2",
+    "phase": 1,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v2",
+    "phase": 1,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v2",
+    "phase": 1,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v2",
+    "phase": 1,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12330634146928787,
+    "finalPelvisM": 0.14786605536937714,
+    "maxFootCenterRiseM": 0.11537623405456543,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.020823938820602822,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.333336114883423,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.408337116241455,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 711.443603515625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v2",
+    "phase": 1,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v3",
+    "phase": 1,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12242026627063751,
+    "finalPelvisM": 0.1449286937713623,
+    "maxFootCenterRiseM": 0.10945045948028564,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.016574303783250963,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.433337450027466,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.6833407878875732,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.7750086784362793,
+    "estimatedPositiveWorkJ": 853.4323120117188,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v3",
+    "phase": 1,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v3",
+    "phase": 1,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v3",
+    "phase": 1,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v3",
+    "phase": 1,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12330634146928787,
+    "finalPelvisM": 0.14786605536937714,
+    "maxFootCenterRiseM": 0.11537623405456543,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.020823938820602822,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.333336114883423,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.408337116241455,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 711.443603515625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v3",
+    "phase": 1,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v4",
+    "phase": 1,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12242026627063751,
+    "finalPelvisM": 0.1449286937713623,
+    "maxFootCenterRiseM": 0.10945045948028564,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.016574303783250963,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.433337450027466,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.6833407878875732,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.7750086784362793,
+    "estimatedPositiveWorkJ": 853.4323120117188,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v4",
+    "phase": 1,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v4",
+    "phase": 1,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v4",
+    "phase": 1,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v4",
+    "phase": 1,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12330634146928787,
+    "finalPelvisM": 0.14786605536937714,
+    "maxFootCenterRiseM": 0.11537623405456543,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.020823938820602822,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.333336114883423,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.408337116241455,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 711.443603515625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase1-v4",
+    "phase": 1,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v1",
+    "phase": 2,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10489597916603088,
+    "finalPelvisM": 0.14463452994823456,
+    "maxFootCenterRiseM": 0.09681582450866699,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.0062074012993296145,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4416708946228027,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.5500056743621826,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.8750100135803223,
+    "estimatedPositiveWorkJ": 1305.7183837890625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v1",
+    "phase": 2,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v1",
+    "phase": 2,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v1",
+    "phase": 2,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v1",
+    "phase": 2,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.11705063283443451,
+    "finalPelvisM": 0.1867728978395462,
+    "maxFootCenterRiseM": 0.0983191728591919,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.014617264861527549,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.625006675720215,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.7416749000549316,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 761.3889770507812,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v1",
+    "phase": 2,
+    "scenario": "Voluntary left",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0370193719863892,
+    "finalPelvisM": 1.0491547584533691,
+    "maxFootCenterRiseM": 0.05681842565536499,
+    "maxDerivedWholeFootClearanceDuringSwingM": 4.3093521620254276e-05,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      }
+    ],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 104.30536651611328,
+    "maxEstimatedTorqueNm": 197.65196228027344,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v1",
+    "phase": 2,
+    "scenario": "Voluntary right",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0364307165145874,
+    "finalPelvisM": 1.0495423078536987,
+    "maxFootCenterRiseM": 0.056330084800720215,
+    "maxDerivedWholeFootClearanceDuringSwingM": 4.2023595594964055e-05,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      }
+    ],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 97.80387878417969,
+    "maxEstimatedTorqueNm": 197.75880432128906,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v1",
+    "phase": 2,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v2",
+    "phase": 2,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10489597916603088,
+    "finalPelvisM": 0.14463452994823456,
+    "maxFootCenterRiseM": 0.09681582450866699,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.0062074012993296145,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4416708946228027,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.5500056743621826,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.8750100135803223,
+    "estimatedPositiveWorkJ": 1305.7183837890625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v2",
+    "phase": 2,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v2",
+    "phase": 2,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v2",
+    "phase": 2,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v2",
+    "phase": 2,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.11705063283443451,
+    "finalPelvisM": 0.1867728978395462,
+    "maxFootCenterRiseM": 0.0983191728591919,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.014617264861527549,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.5416722297668457,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.5666725635528564,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 761.3889770507812,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v2",
+    "phase": 2,
+    "scenario": "Voluntary left",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0370193719863892,
+    "finalPelvisM": 1.0491547584533691,
+    "maxFootCenterRiseM": 0.05681842565536499,
+    "maxDerivedWholeFootClearanceDuringSwingM": 4.3093521620254276e-05,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      }
+    ],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 104.30536651611328,
+    "maxEstimatedTorqueNm": 197.65196228027344,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v2",
+    "phase": 2,
+    "scenario": "Voluntary right",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0364307165145874,
+    "finalPelvisM": 1.0495423078536987,
+    "maxFootCenterRiseM": 0.056330084800720215,
+    "maxDerivedWholeFootClearanceDuringSwingM": 4.2023595594964055e-05,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      }
+    ],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 97.80387878417969,
+    "maxEstimatedTorqueNm": 197.75880432128906,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase2-v2",
+    "phase": 2,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase3-v1",
+    "phase": 3,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10123927146196365,
+    "finalPelvisM": 0.15385939180850983,
+    "maxFootCenterRiseM": 0.07520395517349243,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.06367748441846183,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.125,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.8583431243896484,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.2500016689300537,
+    "estimatedPositiveWorkJ": 1124.802978515625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase3-v1",
+    "phase": 3,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase3-v1",
+    "phase": 3,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase3-v1",
+    "phase": 3,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase3-v1",
+    "phase": 3,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.13287781178951263,
+    "finalPelvisM": 0.13479278981685638,
+    "maxFootCenterRiseM": 0.1847047209739685,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.1408163789419282,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.0999996662139893,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.433337450027466,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": 2.0833327770233154,
+    "estimatedPositiveWorkJ": 867.0527954101562,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase3-v1",
+    "phase": 3,
+    "scenario": "Voluntary left",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 2,
+    "legacyAcceptedLandings": 2,
+    "minPelvisM": 0.16400393843650818,
+    "finalPelvisM": 0.16400393843650818,
+    "maxFootCenterRiseM": 0.1326824426651001,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.136691244816466,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.116666555404663,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.4666712284088135,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 2.8666765689849854,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      }
+    ],
+    "balanceLossS": 2.916677236557007,
+    "estimatedPositiveWorkJ": 1115.740234375,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase3-v1",
+    "phase": 3,
+    "scenario": "Voluntary right",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 2,
+    "legacyAcceptedLandings": 2,
+    "minPelvisM": 0.1298024207353592,
+    "finalPelvisM": 0.1874011904001236,
+    "maxFootCenterRiseM": 0.1327376365661621,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.13398374824382767,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.116666555404663,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.4666712284088135,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 2.8666765689849854,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      }
+    ],
+    "balanceLossS": 2.900010347366333,
+    "estimatedPositiveWorkJ": 1390.990966796875,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase3-v1",
+    "phase": 3,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v1",
+    "phase": 4,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.1334438920021057,
+    "finalPelvisM": 0.16570304334163666,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.2250146865844727,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 4.425018310546875,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 2.891676902770996,
+    "estimatedPositiveWorkJ": 648.7857055664062,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v1",
+    "phase": 4,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v1",
+    "phase": 4,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v1",
+    "phase": 4,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v1",
+    "phase": 4,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10850407928228378,
+    "finalPelvisM": 0.1610346883535385,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.2250146865844727,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.508350372314453,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.516683578491211,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.724998474121094,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.758331298828125,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 6.966646194458008,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.999979019165039,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 1147.6138916015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v1",
+    "phase": 4,
+    "scenario": "Voluntary left",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 2,
+    "legacyAcceptedLandings": 2,
+    "minPelvisM": 1.0247644186019897,
+    "finalPelvisM": 1.0494455099105835,
+    "maxFootCenterRiseM": 0.07778722047805786,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07140657129289056,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.3416695594787598,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4416708946228027,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.783342123031616,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.275015354156494,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.600019693374634,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 3.7000210285186768,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 4.050024032592773,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 234.6851043701172,
+    "maxEstimatedTorqueNm": 203.78195190429688,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v1",
+    "phase": 4,
+    "scenario": "Voluntary right",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 2,
+    "legacyAcceptedLandings": 2,
+    "minPelvisM": 1.0246467590332031,
+    "finalPelvisM": 1.0422592163085938,
+    "maxFootCenterRiseM": 0.07820069789886475,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07237776171648887,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.3583364486694336,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.80000901222229,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.3250160217285156,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 3.666687250137329,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 3.766688585281372,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 4.108356475830078,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 272.72412109375,
+    "maxEstimatedTorqueNm": 204.2732391357422,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v1",
+    "phase": 4,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v2",
+    "phase": 4,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.1334438920021057,
+    "finalPelvisM": 0.16570304334163666,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.2250146865844727,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 4.425018310546875,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 2.891676902770996,
+    "estimatedPositiveWorkJ": 648.7857055664062,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v2",
+    "phase": 4,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v2",
+    "phase": 4,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v2",
+    "phase": 4,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v2",
+    "phase": 4,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10850407928228378,
+    "finalPelvisM": 0.1610346883535385,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.2250146865844727,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.508350372314453,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.516683578491211,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.724998474121094,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.758331298828125,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 6.966646194458008,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.999979019165039,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 1147.6138916015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v2",
+    "phase": 4,
+    "scenario": "Voluntary left",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.14910276234149933,
+    "finalPelvisM": 0.15360236167907715,
+    "maxFootCenterRiseM": 0.07989764213562012,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07642622649164449,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.625006675720215,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.725008010864258,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.0500123500823975,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.4500176906585693,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 4.658348083496094,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.666681289672852,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.874996185302734,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 4.241687774658203,
+    "estimatedPositiveWorkJ": 584.7963256835938,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v2",
+    "phase": 4,
+    "scenario": "Voluntary right",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.14625464379787445,
+    "finalPelvisM": 0.14969047904014587,
+    "maxFootCenterRiseM": 0.07942080497741699,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07622459422115697,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.625006675720215,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.725008010864258,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.0500123500823975,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.4500176906585693,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.658348083496094,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.666681289672852,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 5.874996185302734,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 4.183355331420898,
+    "estimatedPositiveWorkJ": 563.9324951171875,
+    "maxEstimatedTorqueNm": 216.7954864501953,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v2",
+    "phase": 4,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v3",
+    "phase": 4,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10373956710100174,
+    "finalPelvisM": 0.1652766913175583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.2250146865844727,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 4.425018310546875,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.433351516723633,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 5.641666412353516,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.674999237060547,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 6.88331413269043,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.899980545043945,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.90834379196167,
+    "estimatedPositiveWorkJ": 1227.1451416015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v3",
+    "phase": 4,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v3",
+    "phase": 4,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v3",
+    "phase": 4,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v3",
+    "phase": 4,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.1169440895318985,
+    "finalPelvisM": 0.1917189508676529,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.300015687942505,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.308338165283203,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.316671371459961,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.524986267089844,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.583318710327148,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 2733.154541015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v3",
+    "phase": 4,
+    "scenario": "Voluntary left",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.17082740366458893,
+    "finalPelvisM": 0.21159560978412628,
+    "maxFootCenterRiseM": 0.08090895414352417,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07750039898443498,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.3666698932647705,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.791675567626953,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.2333481311798096,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 4.433351516723633,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.441684722900391,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 6.116659164428711,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.124992370605469,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 4.333353042602539,
+    "estimatedPositiveWorkJ": 1291.5784912109375,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v3",
+    "phase": 4,
+    "scenario": "Voluntary right",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.15179339051246643,
+    "finalPelvisM": 0.17083372175693512,
+    "maxFootCenterRiseM": 0.08058416843414307,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07900627119364931,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.3916702270507812,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.4833381175994873,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.816675901412964,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.208347797393799,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.408351898193359,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.416685104370117,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 5.683332443237305,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.6916656494140625,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.899980545043945,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 4.258354187011719,
+    "estimatedPositiveWorkJ": 1178.25634765625,
+    "maxEstimatedTorqueNm": 191.92169189453125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v3",
+    "phase": 4,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v4",
+    "phase": 4,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 2,
+    "legacyAcceptedLandings": 2,
+    "minPelvisM": 0.11920695751905441,
+    "finalPelvisM": 0.13435520231723785,
+    "maxFootCenterRiseM": 0.055959343910217285,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.14013666097037455,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.4500043392181396,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.175014019012451,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.575019359588623,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.7250213623046875,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 3.7250213623046875,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 4.10002326965332,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 4.541683197021484,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 5.749998092651367,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 3.000011682510376,
+    "estimatedPositiveWorkJ": 1161.9034423828125,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v4",
+    "phase": 4,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v4",
+    "phase": 4,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v4",
+    "phase": 4,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v4",
+    "phase": 4,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.1169440895318985,
+    "finalPelvisM": 0.1917189508676529,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.300015687942505,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.308338165283203,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.316671371459961,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.524986267089844,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.583318710327148,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 2733.154541015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v4",
+    "phase": 4,
+    "scenario": "Voluntary left",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.14910276234149933,
+    "finalPelvisM": 0.15360236167907715,
+    "maxFootCenterRiseM": 0.07989764213562012,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07642622649164449,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.625006675720215,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.725008010864258,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.0500123500823975,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.4500176906585693,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 4.658348083496094,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.666681289672852,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.874996185302734,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 4.241687774658203,
+    "estimatedPositiveWorkJ": 584.7963256835938,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v4",
+    "phase": 4,
+    "scenario": "Voluntary right",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.14625464379787445,
+    "finalPelvisM": 0.14969047904014587,
+    "maxFootCenterRiseM": 0.07942080497741699,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07622459422115697,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.625006675720215,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.725008010864258,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.0500123500823975,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.4500176906585693,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.658348083496094,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.666681289672852,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 5.874996185302734,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 4.183355331420898,
+    "estimatedPositiveWorkJ": 563.9324951171875,
+    "maxEstimatedTorqueNm": 216.7954864501953,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v4",
+    "phase": 4,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v5",
+    "phase": 4,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 2,
+    "legacyAcceptedLandings": 2,
+    "minPelvisM": 0.14613468945026398,
+    "finalPelvisM": 0.16698873043060303,
+    "maxFootCenterRiseM": 0.04859715700149536,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.13021248225430293,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.4500043392181396,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.175014019012451,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.575019359588623,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.7250213623046875,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 3.7250213623046875,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 4.0916900634765625,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 4.550016403198242,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.758331298828125,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 3.000011682510376,
+    "estimatedPositiveWorkJ": 837.364501953125,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v5",
+    "phase": 4,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v5",
+    "phase": 4,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v5",
+    "phase": 4,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v5",
+    "phase": 4,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.1169440895318985,
+    "finalPelvisM": 0.1917189508676529,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.300015687942505,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.308338165283203,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.316671371459961,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.524986267089844,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.583318710327148,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 2733.154541015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v5",
+    "phase": 4,
+    "scenario": "Voluntary left",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 2,
+    "legacyAcceptedLandings": 2,
+    "minPelvisM": 1.0247644186019897,
+    "finalPelvisM": 1.0494455099105835,
+    "maxFootCenterRiseM": 0.07778722047805786,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07140657129289056,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.3416695594787598,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4416708946228027,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.783342123031616,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.275015354156494,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.600019693374634,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 3.7000210285186768,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 4.050024032592773,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 234.6851043701172,
+    "maxEstimatedTorqueNm": 203.78195190429688,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v5",
+    "phase": 4,
+    "scenario": "Voluntary right",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 2,
+    "legacyAcceptedLandings": 2,
+    "minPelvisM": 1.0246467590332031,
+    "finalPelvisM": 1.042248010635376,
+    "maxFootCenterRiseM": 0.07820069789886475,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07237776171648887,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.3583364486694336,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 2.80000901222229,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.3250160217285156,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 3.666687250137329,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 3.766688585281372,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 4.108356475830078,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      }
+    ],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 272.838134765625,
+    "maxEstimatedTorqueNm": 204.2732391357422,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase4-v5",
+    "phase": 4,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-r1",
+    "phase": 5,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.11117830127477646,
+    "finalPelvisM": 0.16422684490680695,
+    "maxFootCenterRiseM": 0.04517728090286255,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.1033270288443551,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.4500043392181396,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.208347797393799,
+        "type": "WEIGHT_ACCEPTANCE",
+        "detail": "ordered genuine floor support after verified liftoff"
+      },
+      {
+        "t": 3.208347797393799,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.7083544731140137,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 4.916677474975586,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.925010681152344,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 6.133325576782227,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.141658782958984,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 3.000011682510376,
+    "estimatedPositiveWorkJ": 1126.0281982421875,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-r1",
+    "phase": 5,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-r1",
+    "phase": 5,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-r1",
+    "phase": 5,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-r1",
+    "phase": 5,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.1169440895318985,
+    "finalPelvisM": 0.1917189508676529,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.300015687942505,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.308338165283203,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.316671371459961,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.524986267089844,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.583318710327148,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 2733.154541015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-r1",
+    "phase": 5,
+    "scenario": "Voluntary left",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.12610161304473877,
+    "finalPelvisM": 0.16210044920444489,
+    "maxFootCenterRiseM": 0.07778722047805786,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07140657129289056,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.3416695594787598,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4416708946228027,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.208347797393799,
+        "type": "WEIGHT_ACCEPTANCE",
+        "detail": "ordered genuine floor support after verified liftoff"
+      },
+      {
+        "t": 3.208347797393799,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.7083544731140137,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 4.916677474975586,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.925010681152344,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 6.133325576782227,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.141658782958984,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 3.0583457946777344,
+    "estimatedPositiveWorkJ": 844.6766357421875,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-r1",
+    "phase": 5,
+    "scenario": "Voluntary right",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 1,
+    "minPelvisM": 0.16718368232250214,
+    "finalPelvisM": 0.16718368232250214,
+    "maxFootCenterRiseM": 0.07820069789886475,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07237776171648887,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.3583364486694336,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "WEIGHT_ACCEPTANCE",
+        "detail": "ordered genuine floor support after verified liftoff"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.7166879177093506,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.925010681152344,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.933343887329102,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.141658782958984,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.8916473388671875,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      }
+    ],
+    "balanceLossS": 3.0666792392730713,
+    "estimatedPositiveWorkJ": 612.5125122070312,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-r1",
+    "phase": 5,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r1",
+    "phase": 5,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12701454758644104,
+    "finalPelvisM": 0.16077759861946106,
+    "maxFootCenterRiseM": 0.044854581356048584,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.10206808045041765,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.4500043392181396,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.483351469039917,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.866689920425415,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 5.075008392333984,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 3.483351469039917,
+    "estimatedPositiveWorkJ": 643.1588745117188,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r1",
+    "phase": 5,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r1",
+    "phase": 5,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r1",
+    "phase": 5,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r1",
+    "phase": 5,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.1169440895318985,
+    "finalPelvisM": 0.1917189508676529,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.300015687942505,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.308338165283203,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.316671371459961,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.524986267089844,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.583318710327148,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 2733.154541015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r1",
+    "phase": 5,
+    "scenario": "Voluntary left",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10162314027547836,
+    "finalPelvisM": 0.11074372380971909,
+    "maxFootCenterRiseM": 0.07808452844619751,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.0722927846211676,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.3416695594787598,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4416708946228027,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.3500163555145264,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.758355140686035,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.4250030517578125,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.43333625793457,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 3.2583484649658203,
+    "estimatedPositiveWorkJ": 1417.3494873046875,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r1",
+    "phase": 5,
+    "scenario": "Voluntary right",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10280155390501022,
+    "finalPelvisM": 0.1637573093175888,
+    "maxFootCenterRiseM": 0.07851660251617432,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07317697467386168,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.3583364486694336,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.3666832447052,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.775022029876709,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.983343124389648,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.991676330566406,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.199991226196289,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.208324432373047,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      }
+    ],
+    "balanceLossS": 3.2666819095611572,
+    "estimatedPositiveWorkJ": 1272.651123046875,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r1",
+    "phase": 5,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r2",
+    "phase": 5,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12701454758644104,
+    "finalPelvisM": 0.16077759861946106,
+    "maxFootCenterRiseM": 0.044854581356048584,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.10206808045041765,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.4500043392181396,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.483351469039917,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.866689920425415,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 5.075008392333984,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 3.483351469039917,
+    "estimatedPositiveWorkJ": 643.1588745117188,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r2",
+    "phase": 5,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r2",
+    "phase": 5,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r2",
+    "phase": 5,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r2",
+    "phase": 5,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.1169440895318985,
+    "finalPelvisM": 0.1917189508676529,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.300015687942505,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.308338165283203,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.316671371459961,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.524986267089844,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.583318710327148,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 2733.154541015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r2",
+    "phase": 5,
+    "scenario": "Voluntary left",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10162314027547836,
+    "finalPelvisM": 0.11074372380971909,
+    "maxFootCenterRiseM": 0.07808452844619751,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.0722927846211676,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.3416695594787598,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4416708946228027,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.3500163555145264,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.758355140686035,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.4250030517578125,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.43333625793457,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 3.2583484649658203,
+    "estimatedPositiveWorkJ": 1417.3494873046875,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r2",
+    "phase": 5,
+    "scenario": "Voluntary right",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10280155390501022,
+    "finalPelvisM": 0.1637573093175888,
+    "maxFootCenterRiseM": 0.07851660251617432,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07317697467386168,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.3583364486694336,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.3666832447052,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.775022029876709,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.983343124389648,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.991676330566406,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.199991226196289,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.208324432373047,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      }
+    ],
+    "balanceLossS": 3.2666819095611572,
+    "estimatedPositiveWorkJ": 1272.651123046875,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r2",
+    "phase": 5,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r3",
+    "phase": 5,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12701454758644104,
+    "finalPelvisM": 0.16077759861946106,
+    "maxFootCenterRiseM": 0.044854581356048584,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.10206808045041765,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.4500043392181396,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.483351469039917,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.866689920425415,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 5.075008392333984,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 3.483351469039917,
+    "estimatedPositiveWorkJ": 643.1588745117188,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r3",
+    "phase": 5,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468556880950928,
+    "finalPelvisM": 1.0468955039978027,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.83239221572876,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r3",
+    "phase": 5,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046987771987915,
+    "finalPelvisM": 1.0470101833343506,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 4.82041597366333,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r3",
+    "phase": 5,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.2069467157125473,
+    "finalPelvisM": 0.20860500633716583,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 0.9553310871124268,
+    "maxEstimatedTorqueNm": 44.861602783203125,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r3",
+    "phase": 5,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.1169440895318985,
+    "finalPelvisM": 0.1917189508676529,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 3.300015687942505,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.308338165283203,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.316671371459961,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.524986267089844,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.583318710327148,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 2733.154541015625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r3",
+    "phase": 5,
+    "scenario": "Voluntary left",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10162314027547836,
+    "finalPelvisM": 0.11074372380971909,
+    "maxFootCenterRiseM": 0.07808452844619751,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.0722927846211676,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.3416695594787598,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4416708946228027,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.3500163555145264,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.758355140686035,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 5.4250030517578125,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.43333625793457,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 3.2583484649658203,
+    "estimatedPositiveWorkJ": 1417.3494873046875,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r3",
+    "phase": 5,
+    "scenario": "Voluntary right",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10280155390501022,
+    "finalPelvisM": 0.1637573093175888,
+    "maxFootCenterRiseM": 0.07851660251617432,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07317697467386168,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.3583364486694336,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.3666832447052,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.775022029876709,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.983343124389648,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.991676330566406,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.199991226196289,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.208324432373047,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      }
+    ],
+    "balanceLossS": 3.2666819095611572,
+    "estimatedPositiveWorkJ": 1272.651123046875,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-phase5-v2-r3",
+    "phase": 5,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.04692542552948,
+    "finalPelvisM": 1.0469813346862793,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.984428405761719,
+    "maxEstimatedTorqueNm": 40.52731704711914,
+    "frames": 841
+  },
+  {
+    "run": "20261229-webgl-phase5",
+    "phase": 5,
+    "scenario": "Corrective step",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12501312792301178,
+    "finalPelvisM": 0.19316433370113373,
+    "maxFootCenterRiseM": 0.04625201225280762,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.10175756895941036,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.4583377838134766,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4666712284088135,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.491684913635254,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.875023365020752,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 5.083341598510742,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 5.0916748046875,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 6.299989700317383,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.308322906494141,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      }
+    ],
+    "balanceLossS": 3.5083518028259277,
+    "estimatedPositiveWorkJ": 3053.26220703125,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-webgl-phase5",
+    "phase": 5,
+    "scenario": "Gentle push",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0468796491622925,
+    "finalPelvisM": 1.04693603515625,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.019777774810791,
+    "maxEstimatedTorqueNm": 37.27124786376953,
+    "frames": 841
+  },
+  {
+    "run": "20261229-webgl-phase5",
+    "phase": 5,
+    "scenario": "Level stance",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.0470139980316162,
+    "finalPelvisM": 1.0470139980316162,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 5.127150058746338,
+    "maxEstimatedTorqueNm": 37.27124786376953,
+    "frames": 841
+  },
+  {
+    "run": "20261229-webgl-phase5",
+    "phase": 5,
+    "scenario": "Passive transition",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.20438861846923828,
+    "finalPelvisM": 0.20438861846923828,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": 3.1583471298217773,
+    "estimatedPositiveWorkJ": 1.009239673614502,
+    "maxEstimatedTorqueNm": 37.27124786376953,
+    "frames": 841
+  },
+  {
+    "run": "20261229-webgl-phase5",
+    "phase": 5,
+    "scenario": "Unrecoverable shove",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.12144981324672699,
+    "finalPelvisM": 0.14433397352695465,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [
+      {
+        "t": 2.01666522026062,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 3.2166812419891357,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 2.0916662216186523,
+    "estimatedPositiveWorkJ": 919.3955688476562,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-webgl-phase5",
+    "phase": 5,
+    "scenario": "Voluntary left",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.10883316397666931,
+    "finalPelvisM": 0.1624375730752945,
+    "maxFootCenterRiseM": 0.07838523387908936,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07277513035365603,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 2.3416695594787598,
+        "type": "STEP_TRIGGER",
+        "detail": "side=0"
+      },
+      {
+        "t": 2.4416708946228027,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.3500163555145264,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.758355140686035,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 4.966676712036133,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 4.975009918212891,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      },
+      {
+        "t": 6.366655349731445,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      },
+      {
+        "t": 6.408321380615234,
+        "type": "PREPARE",
+        "detail": "swing=0"
+      }
+    ],
+    "balanceLossS": 3.2583484649658203,
+    "estimatedPositiveWorkJ": 1296.781494140625,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-webgl-phase5",
+    "phase": 5,
+    "scenario": "Voluntary right",
+    "originalGate": "FAIL",
+    "orderedPhysicalStepAndRecoveryGate": "FAIL",
+    "attempts": 1,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 0.16375745832920074,
+    "finalPelvisM": 0.18969140946865082,
+    "maxFootCenterRiseM": 0.07801610231399536,
+    "maxDerivedWholeFootClearanceDuringSwingM": 0.07226538737716016,
+    "verifiedLiftoff": true,
+    "verifiedTouchdown": true,
+    "events": [
+      {
+        "t": 2.008331775665283,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 2.333336114883423,
+        "type": "STEP_TRIGGER",
+        "detail": "side=1"
+      },
+      {
+        "t": 2.433337450027466,
+        "type": "LIFTOFF",
+        "detail": "floor support absent and entire bottom sole above 5mm"
+      },
+      {
+        "t": 3.3500163555145264,
+        "type": "TOUCHDOWN",
+        "detail": "floor-only contact after ordered liftoff"
+      },
+      {
+        "t": 3.7500216960906982,
+        "type": "PREPARE",
+        "detail": "swing=1"
+      },
+      {
+        "t": 4.958343505859375,
+        "type": "PREPARE_TIMEOUT",
+        "detail": "load or single-foot margin criterion unmet"
+      }
+    ],
+    "balanceLossS": 3.2333481311798096,
+    "estimatedPositiveWorkJ": 677.509033203125,
+    "maxEstimatedTorqueNm": 220.0,
+    "frames": 841
+  },
+  {
+    "run": "20261229-webgl-phase5",
+    "phase": 5,
+    "scenario": "Weight shift",
+    "originalGate": "PASS",
+    "orderedPhysicalStepAndRecoveryGate": "PASS",
+    "attempts": 0,
+    "legacyAcceptedLandings": 0,
+    "minPelvisM": 1.046920657157898,
+    "finalPelvisM": 1.0469683408737183,
+    "maxFootCenterRiseM": 0.0,
+    "maxDerivedWholeFootClearanceDuringSwingM": null,
+    "verifiedLiftoff": false,
+    "verifiedTouchdown": false,
+    "events": [],
+    "balanceLossS": null,
+    "estimatedPositiveWorkJ": 6.737420082092285,
+    "maxEstimatedTorqueNm": 40.479888916015625,
+    "frames": 841
+  }
+]

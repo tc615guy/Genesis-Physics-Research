@@ -1,0 +1,4 @@
+# PROJECT HUMAN-003 — Stage 1 H3-B0 RunPod GPU Benchmark Dependencies
+# Verify live CUDA driver + PyPI wheel compatibility on the RunPod container before running.
+warp-lang>=1.2.0
+numpy>=1.26.0,<3.0

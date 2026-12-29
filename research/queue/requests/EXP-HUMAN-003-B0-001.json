@@ -1,0 +1,31 @@
+{
+  "schema": "genesis.experiment_request.v1",
+  "experiment_id": "EXP-HUMAN-003-B0-001",
+  "program": "HUMAN-003",
+  "created_at": "2026-12-29",
+  "status": "BLOCKED_AWAITING_SPEND_APPROVAL",
+  "owner": "RUNPOD_GPU",
+  "title": "H3-B0 Layered Soft-Tissue Block Benchmark (Warp XPBD vs Damped Implicit FEM)",
+  "objective": "Benchmark numerical convergence, GPU throughput, peak VRAM, volume preservation (min det(F)), energy passivity, and agreement with Hertzian/SLS analytical references on a 60x60x25 mm non-injurious test block before expanding to anatomical geometry.",
+  "spec_path": "research/HUMAN-003/HUMAN-003-RUNPOD-PLAN.md",
+  "script_path": "research/HUMAN-003/runpod_h3_b0_deformable_bench.py",
+  "requirements_path": "research/HUMAN-003/requirements-h3-b0.txt",
+  "machine_spec_path": "research/HUMAN-003/HUMAN-003-SPEC.json",
+  "cloud_spend_authorized": false,
+  "authorized_spend_usd": 0.0,
+  "requested_budget_cap_usd": 2.0,
+  "target_cost_range_usd": [1.0, 2.0],
+  "runpod_balance_usd": 24.0,
+  "hard_kill_switch_sec": 480,
+  "pass_gates": {
+    "nan_count": 0,
+    "min_det_f_gt": 0.0,
+    "mesh_delta_medium_to_fine_lt": 0.05,
+    "energy_excess_fraction_max": 0.01,
+    "max_billed_cost_usd": 2.0
+  },
+  "expected_outputs": [
+    "h3_b0_report.json",
+    "actual_billed_rate_and_duration_log.json"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "genesis.experiment_request.v1",
+  "experiment_id": "EXP-HUMAN-002E-STUDY-001",
+  "program": "HUMAN-002E",
+  "created_at": "2026-12-29",
+  "status": "DEFERRED_NON_BLOCKING",
+  "blocks_human_003": false,
+  "owner": "GPU_RL_TRACK",
+  "title": "GPU-Trained Locomotion Feasibility Study (MuJoCo MJX / Isaac Lab Parity)",
+  "objective": "Decoupled feasibility study testing whether PPO/AMP on exact HUMAN-001 mass (75.00 kg) and torque caps (100/220/150 Nm) recovers 25 N*s pushes after zero-shot transfer to Unity 6 WebGL.",
+  "spec_path": "research/HUMAN-002E/HUMAN-002E-FEASIBILITY.md",
+  "machine_spec_path": "research/HUMAN-002E/HUMAN-002E-SPEC.json",
+  "preserved_baseline_run": "20261229-phase4-v5",
+  "cloud_spend_authorized": false,
+  "authorized_spend_usd": 0.0,
+  "stage_e0_local_cpu_cost_usd": 0.0,
+  "stage_e1_est_cost_usd_requires_separate_approval": [2.0, 5.0]
+}

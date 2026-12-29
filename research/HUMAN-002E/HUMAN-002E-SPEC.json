@@ -1,0 +1,40 @@
+{
+  "schema": "ragdolls.human002e_rl_locomotion.v0_1",
+  "program": "PROJECT HUMAN-002E",
+  "version": "0.1.0",
+  "created_at": "2026-12-29",
+  "status": "DEFERRED_NON_BLOCKING_FEASIBILITY_ONLY",
+  "blocks_human_003": false,
+  "cloud_spend_usd": 0.0,
+  "authorized_to_spend_now_usd": 0.0,
+  "preserved_baseline": {
+    "run_id": "20261229-phase4-v5",
+    "review_file": "research/queue/reviews/PR6-INDEPENDENT-REVIEW.json",
+    "voluntary_recovery": "PASS_2_OF_2_BOTH_LEGS",
+    "corrective_step_25ns": "FAIL_UNSOLVED"
+  },
+  "parity_constraints": {
+    "total_mass_kg": 75.0,
+    "stature_m": 1.75,
+    "physics_hz": 120,
+    "torque_caps_nm": { "ankle": 100.0, "leg": 220.0, "torso": 150.0 },
+    "forbid_hidden_forces": true,
+    "forbid_pelvis_pinning": true,
+    "forbid_teleportation": true
+  },
+  "candidate_frameworks": [
+    { "id": "mujoco_mjx", "priority": 1, "role": "Primary GPU PPO trainer (low boot overhead, clean MJCF)" },
+    { "id": "isaac_lab", "priority": 2, "role": "Best PhysX TGS solver parity with Unity 6 (higher setup/VRAM cost)" },
+    { "id": "nvidia_warp_newton", "priority": 3, "role": "Shared CUDA stack watch item" }
+  ],
+  "deployment_target": {
+    "runtime": "Unity 6 WebGL (classic single-threaded WASM safe)",
+    "policy_format": "Flat FP32 MLP weights (JSON/bytes, ~256-256-128, <500 KB, pure C# inference)",
+    "target_eval_scenarios": [
+      "Level stance", "Weight shift", "Gentle push", "Corrective step (25 N*s)",
+      "Voluntary left", "Voluntary right", "Unrecoverable shove (110 N*s)", "Passive transition"
+    ],
+    "unity_transfer_go_threshold_25ns": 0.80
+  },
+  "budget_note": "Separate from the $24.00 HUMAN-003 RunPod pool; Stage E0 is $0.00 local CPU MJCF parity; Stage E1 (~$2-$5 est.) requires fresh explicit authorization."
+}
