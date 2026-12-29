@@ -1,0 +1,82 @@
+{
+  "started": "2026-12-29T20:18:26.629306+00:00",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.6.0",
+  "warp": "1.20.1",
+  "original_sha256": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417",
+  "meshes": [
+    {
+      "res": [
+        6,
+        6,
+        3
+      ],
+      "nodes": 196,
+      "tets": 540,
+      "unmatched_interior_faces": 0,
+      "nonmanifold_faces": 0,
+      "degenerate": 0,
+      "volume_m3": 8.999999408842996e-05,
+      "layer_volume_equivalent_mm": [
+        0.0,
+        8.333332601750953,
+        16.666666656167056
+      ],
+      "original_live_array_bytes_excluding_warp_jit_driver_scratch": 47900
+    },
+    {
+      "res": [
+        10,
+        10,
+        5
+      ],
+      "nodes": 726,
+      "tets": 2500,
+      "unmatched_interior_faces": 0,
+      "nonmanifold_faces": 0,
+      "degenerate": 0,
+      "volume_m3": 8.999999408842996e-05,
+      "layer_volume_equivalent_mm": [
+        5.000000492651048,
+        4.999999703159119,
+        14.999999109477358
+      ],
+      "original_live_array_bytes_excluding_warp_jit_driver_scratch": 209380
+    },
+    {
+      "res": [
+        16,
+        16,
+        8
+      ],
+      "nodes": 2601,
+      "tets": 10240,
+      "unmatched_interior_faces": 0,
+      "nonmanifold_faces": 0,
+      "degenerate": 0,
+      "volume_m3": 9.000000864034519e-05,
+      "layer_volume_equivalent_mm": [
+        3.125000630611731,
+        6.249999354600454,
+        15.624999307246098
+      ],
+      "original_live_array_bytes_excluding_warp_jit_driver_scratch": 832240
+    }
+  ],
+  "runs": [
+    {
+      "solver": "warp_xpbd_snh",
+      "exception": "TypeError",
+      "message": "Error while parsing function \"snh_xpbd_jacobi_kernel\" at [UNITY_ROOT]\\Genesis\\1fe95c8b139c\\research\\HUMAN-003\\runpod_h3_b0_deformable_bench.py:297:\n    Ds = wp.mat33(x1 - x0, x2 - x0, x3 - x0)\n;Passing vectors to `wp.matrix()` isn't supported, use `wp.matrix_from_rows()` or `wp.matrix_from_cols()` instead."
+    },
+    {
+      "solver": "warp_implicit_damped_fem_snh",
+      "exception": "TypeError",
+      "message": "Error while parsing function \"snh_xpbd_jacobi_kernel\" at [UNITY_ROOT]\\Genesis\\1fe95c8b139c\\research\\HUMAN-003\\runpod_h3_b0_deformable_bench.py:297:\n    Ds = wp.mat33(x1 - x0, x2 - x0, x3 - x0)\n;Passing vectors to `wp.matrix()` isn't supported, use `wp.matrix_from_rows()` or `wp.matrix_from_cols()` instead."
+    }
+  ],
+  "cuda_device_count": 0,
+  "wp_get_mempool_used_available": false
+}

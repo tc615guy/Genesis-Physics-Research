@@ -1,0 +1,38 @@
+{
+  "warp": "1.20.1",
+  "device_count": 0,
+  "source": "6faed9f1b63b4ba323e3da01e0c10bb302d55519b97e38976dac41e8748b5473",
+  "gpu_runtime_tested": false,
+  "compiled": [
+    {
+      "target": 75,
+      "ptx": [
+        {
+          "bytes": 212930,
+          "sha256": "ed324a49e93a6cf6e644727b1eec2e97e12b88469abf4bb838fe6f24d2ef3272"
+        }
+      ],
+      "elapsed": 2.452999999979511
+    },
+    {
+      "target": 86,
+      "ptx": [
+        {
+          "bytes": 212930,
+          "sha256": "625aaacec574459cd10fea47e996fe1c396c2a715d3dfae524de5e5262fe5ba9"
+        }
+      ],
+      "elapsed": 2.1880000000237487
+    },
+    {
+      "target": 89,
+      "ptx": [
+        {
+          "bytes": 212930,
+          "sha256": "0770a34c89fdbc7a930a2e49797bf7f964ce6c3a770e7a5e0eca3031f6ec0a06"
+        }
+      ],
+      "elapsed": 2.2339999999967404
+    }
+  ]
+}

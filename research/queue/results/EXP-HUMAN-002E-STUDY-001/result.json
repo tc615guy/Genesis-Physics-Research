@@ -1,0 +1,65 @@
+{
+  "experiment_id": "EXP-HUMAN-002E-STUDY-001",
+  "request_sha256": "b942c13f719d2f9b11c2f3860fb67a4925d17955c576508fdd9fb87cf8efec3f",
+  "issue": 9,
+  "protocol_commit": "1fe95c8b139c1e8490d06469f1c5481b461d59cd",
+  "evidence_prepared_utc": "2026-12-29T20:41:36.420632+00:00",
+  "executed_at_iso": "2026-12-29T20:30:28.567Z",
+  "time_basis": "Local run start for B0 and E0. Fixture results last-write time for mesh.",
+  "scope": "Local CPU feasibility only",
+  "status": "INCONCLUSIVE",
+  "paid_pilot_executed": false,
+  "actual_cost_usd": 0,
+  "environment": {
+    "unity_version": "6000.7.1f1 (separate lab)",
+    "platform": "local CPU",
+    "browser_if_webgl": "Chrome 159.0.8154.113 only for separate lab",
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "source_snapshot_sha256": "39c73c23230f6d9947dd02062d412f497a67d005b72c276f4cb51344a034758c",
+  "source": "evidence/HUMAN-003/20261229-integration-v1/Source/Tools/HUMAN-003/locomotion_e0.mjs",
+  "methods": {
+    "locomotion_e0.mjs": "39c73c23230f6d9947dd02062d412f497a67d005b72c276f4cb51344a034758c"
+  },
+  "lab_source_snapshot_sha256": "20620c67305f69bf84ca9a43a72907b7e8bc66d8a18ffd8def01d0bbc1c5cba9",
+  "execution_report": "evidence/HUMAN-003/20261229-integration-v1/EXECUTION.md",
+  "lab_evidence": "evidence/HUMAN-003/20261229-integration-v1",
+  "measured_artifacts": [
+    {
+      "path": "evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r1/feasibility.json",
+      "sha256": "2f50b289064e94e0d134fa1090241b57ad1325cebeec648d793d4a88aa142181"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r1/human001.xml",
+      "sha256": "ead92f1705fee0dd6352ec49199c54bc53118aee4849efd1cc56841bb3382aca"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r1/passive_0.5deg.csv",
+      "sha256": "45b7af2f642aa115b177d0bd1939d1983882b13e461b3da17461a49662754b87"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r1/quiet_pd.csv",
+      "sha256": "adbe7882b7a73a942eface540fee6c4e4e28edb159146ded84ebd4c43edae7bb"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r2/feasibility.json",
+      "sha256": "920174d5149f033cbbe445fc141d48cb43851ea9ee42120e10c51f4b6acd2638"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r2/human001.xml",
+      "sha256": "1ac28f8c5ba8fe960882164596a4da9e2643063f275ddf68e4d0ae91b9dbf738"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r2/passive_0.5deg.csv",
+      "sha256": "cb58fa72cda331bda8935e1af8ab0b373d685949cda34159bef36765dd3fb534"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r2/quiet_pd.csv",
+      "sha256": "dd176268c4bc1abc3198032b5abdff53aa57fac61f8c0fec8b286bf3382d40df"
+    }
+  ],
+  "deviations_or_missing_measurements": [
+    "MuJoCo WASM CPU smoke only. Stature mismatch, one invalid timeline and quiet standing failure.",
+    "No MJX training, Unity inference or transfer measurements."
+  ]
+}

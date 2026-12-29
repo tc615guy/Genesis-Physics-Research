@@ -1,0 +1,150 @@
+{
+  "schema": "ragdolls.human003_deformable_spec.v0_1",
+  "program": "PROJECT HUMAN-003",
+  "version": "0.1.0",
+  "created_at": "2026-12-29",
+  "status": "PREPARED_NOT_EXECUTED",
+  "cloud_spend_usd": 0.0,
+  "runpod_balance_usd": 24.0,
+  "upstream_dependencies": {
+    "anatomical_spec": "research/HUMAN-001/HUMAN-001-SPEC.v0.2.json",
+    "locomotion_baseline": "evidence/HUMAN-002D/20261229-phased-editor-webgl-v1/Runs/20261229-phase4-v5",
+    "locomotion_baseline_status": "EXPERIMENTAL_VOLUNTARY_PASS_CORRECTIVE_FAIL",
+    "blocked_by_human_002_walking": false,
+    "rl_locomotion_separate_program": "HUMAN-002E"
+  },
+  "unit_system": {
+    "standard": "SI",
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "force": "N",
+    "stress_modulus": "Pa",
+    "energy": "J"
+  },
+  "reference_subject": {
+    "total_mass_kg": 75.0,
+    "stature_m": 1.75,
+    "gravity_m_s2": 9.80665,
+    "canonical_bone_count": 16,
+    "mass_conservation_rule": "Layer masses (bone_core + muscle + adipose + skin) must partition each de Leva (1996) segment mass exactly; zero double counting."
+  },
+  "tissue_layers": [
+    {
+      "id": "L1_skin",
+      "name": "Epidermis + Dermis composite",
+      "thickness_m_range": [0.0015, 0.0040],
+      "density_kg_m3_range": [1050.0, 1100.0],
+      "youngs_modulus_pa_range": [5000.0, 100000.0],
+      "poisson_ratio_range": [0.45, 0.49],
+      "viscoelastic_prony": {
+        "g_inf_fraction": 0.65,
+        "modes": [
+          { "weight": 0.25, "tau_s": 0.08, "provenance": "placeholder_uncalibrated" },
+          { "weight": 0.10, "tau_s": 1.20, "provenance": "placeholder_uncalibrated" }
+        ]
+      },
+      "provenance": "HUMAN-001-SPEC.v0.2.json skin_apparent_E_Pa_range + order-of-magnitude placeholder viscoelasticity"
+    },
+    {
+      "id": "L2_adipose",
+      "name": "Hypodermis / Subcutaneous Adipose",
+      "thickness_m_range": [0.0030, 0.0250],
+      "density_kg_m3": 920.0,
+      "youngs_modulus_pa_range": [1000.0, 10000.0],
+      "poisson_ratio_range": [0.48, 0.495],
+      "viscoelastic_prony": {
+        "g_inf_fraction": 0.55,
+        "modes": [
+          { "weight": 0.30, "tau_s": 0.12, "provenance": "placeholder_uncalibrated" },
+          { "weight": 0.15, "tau_s": 1.80, "provenance": "placeholder_uncalibrated" }
+        ]
+      },
+      "provenance": "HUMAN-001-SPEC.v0.2.json density_fat_kg_m3_approx + uncalibrated compliance proxy"
+    },
+    {
+      "id": "L3_muscle",
+      "name": "Skeletal Muscle + Deep Fascia",
+      "thickness_m_range": [0.0150, 0.0650],
+      "density_kg_m3_range": [1040.0, 1060.0],
+      "passive_transverse_E_pa_range": [5000.0, 30000.0],
+      "active_fiber_E_pa_range": [30000.0, 300000.0],
+      "poisson_ratio_range": [0.47, 0.49],
+      "anisotropy": "transversely_isotropic_fiber_axis_in_H3_W2",
+      "viscoelastic_prony": {
+        "g_inf_fraction": 0.70,
+        "modes": [
+          { "weight": 0.22, "tau_s": 0.06, "provenance": "placeholder_uncalibrated" },
+          { "weight": 0.08, "tau_s": 0.90, "provenance": "placeholder_uncalibrated" }
+        ]
+      },
+      "provenance": "HUMAN-001-SPEC.v0.2.json soft_tissue density + uncalibrated active stiffening envelope"
+    },
+    {
+      "id": "CORE_bone",
+      "name": "Rigid Bone / Periosteum Core",
+      "density_kg_m3": 1900.0,
+      "model": "rigid_dirichlet_boundary_parented_to_articulation_body",
+      "provenance": "HUMAN-001-SPEC.v0.2.json density_cortical_bone_kg_m3_approx"
+    }
+  ],
+  "attachment_constraints": [
+    { "id": "periosteal_weld", "interface": "L3_muscle_deep_to_CORE_bone", "type": "hard_dirichlet_or_high_stiffness_penalty", "max_slip_m": 0.0 },
+    { "id": "fascial_septa", "interface": "bony_landmarks_to_L1_L2", "type": "compliant_anchor_spring", "max_slip_m": 0.005 },
+    { "id": "subcutaneous_glide", "interface": "L1_skin_to_L3_muscle_via_L2", "type": "shear_compliant_layer", "max_slip_m": 0.020 },
+    { "id": "joint_bridge_continuity", "interface": "cross_joint_skin_surface", "type": "dqs_rest_frame_plus_margin_sdf", "min_self_margin_m": 0.002 }
+  ],
+  "coupling_stages": {
+    "phase_a_unity_default": "one_way_skeleton_to_tissue_only",
+    "phase_b_offline_gate": "low_pass_filtered_force_feedback_requires_momentum_err_lt_1pct_and_phase4_v5_voluntary_pass"
+  },
+  "stage1_test_object_h3_b0": {
+    "id": "H3-B0",
+    "description": "Simplified layered soft-tissue block (60 x 60 x 25 mm) under non-injurious rigid spherical indentation + viscoelastic hold/release",
+    "geometry_m": { "lx": 0.060, "ly": 0.060, "lz": 0.025 },
+    "layer_thickness_m": { "L1_skin": 0.0025, "L2_adipose": 0.0065, "L3_muscle": 0.0160 },
+    "indenter": { "shape": "rigid_sphere", "radius_m": 0.008, "max_depth_m": 0.005, "loading_type": "non_injurious_benign_contact" },
+    "homogeneous_reference": { "E_pa": 30000.0, "nu": 0.45, "rho_kg_m3": 1040.0, "sls_g_inf_frac": 0.70, "sls_tau_s": 0.12 },
+    "mesh_levels_hex_split_tet": [
+      { "id": "coarse", "res": [6, 6, 3] },
+      { "id": "medium", "res": [10, 10, 5] },
+      { "id": "fine", "res": [16, 16, 8] }
+    ],
+    "dt_levels_s": [0.008333333333333333, 0.004166666666666667, 0.0020833333333333333],
+    "solvers": ["warp_xpbd_snh", "warp_implicit_damped_fem_snh"],
+    "acceptance_gates": {
+      "nan_count": 0,
+      "min_det_f_strictly_positive": true,
+      "mesh_convergence_monotone_or_rel_delta_lt": 0.05,
+      "work_rel_err_vs_hertz_homogeneous_lt": 0.25,
+      "relaxation_rel_err_vs_sls_lt": 0.10,
+      "energy_excess_fraction_max": 0.01,
+      "max_billed_cost_usd": 2.00
+    },
+    "work_err_note": "Classical infinite-half-space Hertzian formula ignores finite 25 mm thickness & fixed bottom boundary; exact thin-layer rigid-backing stiffness is stiffer than half-space Hertz (validated explicitly by finite-thickness correction in validate_human003.py)."
+  },
+  "webgl_targets": {
+    "max_skin_tris": 35000,
+    "max_pbr_texture_px": 2048,
+    "primitive_colliders_only_for_ccd": true,
+    "tiers": [
+      { "tier": 0, "method": "dqs_plus_analytic_indentation_shader", "gpu_ms_target": 0.5 },
+      { "tier": 1, "method": "active_patch_xpbd_cage", "cpu_wasm_ms_target": 3.0 },
+      { "tier": 2, "method": "pod_modal_reduced_basis_from_runpod", "cpu_wasm_ms_target": 1.0 }
+    ]
+  },
+  "budget_plan_usd": {
+    "runpod_total_balance_usd": 24.0,
+    "stage1_h3_b0_cap_usd": 2.0,
+    "stage1_target_range_usd": [1.0, 2.0],
+    "stage2_remaining_max_usd": 22.0,
+    "stage2_phases": [
+      { "id": "H3-W1", "scope": "Layered anatomical forearm/thigh cylinder + VBD/FEM/XPBD comparison", "cap_usd": 5.0, "gate": "requires_H3_B0_PASS" },
+      { "id": "H3-W2", "scope": "Differentiable Warp inverse fitting + Phase B coupling stability test", "cap_usd": 9.0, "gate": "requires_H3_W1_PASS" },
+      { "id": "H3-W3", "scope": "POD reduced-order modal extraction & Unity WebGL export", "cap_usd": 6.0, "gate": "requires_H3_W2_PASS" },
+      { "id": "CONTINGENCY", "scope": "Reserved safety buffer (never pre-allocated)", "cap_usd": 2.0, "gate": "explicit_user_approval" }
+    ],
+    "replicate_single_human_mesh_cap_usd": 5.0,
+    "authorized_to_spend_now_usd": 0.0
+  }
+}

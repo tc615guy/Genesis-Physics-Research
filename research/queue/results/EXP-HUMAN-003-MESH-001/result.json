@@ -1,0 +1,181 @@
+{
+  "experiment_id": "EXP-HUMAN-003-MESH-001",
+  "request_sha256": "f694e84f419a2058cc230e4beaa4c5b7b47be551204ebb2aa8d299b152154b6f",
+  "issue": 8,
+  "protocol_commit": "1fe95c8b139c1e8490d06469f1c5481b461d59cd",
+  "evidence_prepared_utc": "2026-12-29T20:41:36.420632+00:00",
+  "executed_at_iso": "2026-12-29T20:28:36.314532+00:00",
+  "time_basis": "Local run start for B0 and E0. Fixture results last-write time for mesh.",
+  "scope": "Single mesh plan and Blender fixtures only",
+  "status": "BLOCKED",
+  "paid_pilot_executed": false,
+  "actual_cost_usd": 0,
+  "environment": {
+    "unity_version": "6000.7.1f1 (separate lab)",
+    "platform": "local CPU",
+    "browser_if_webgl": "Chrome 159.0.8154.113 only for separate lab",
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "source_snapshot_sha256": "7f65bd603afab1625aa48117a92ebc3206a62daa5729ea0ff7d8777757a747f5",
+  "source": "evidence/HUMAN-003/20261229-integration-v1/Source/Tools/HUMAN-003/mesh_qa.py",
+  "methods": {
+    "run_originals.py": "72147d60336b07567c99e8535126a5e1e423f6b0f27cc1e7a3d70ae64bb6b511",
+    "preflight.py": "68143cfeacfe7e0da2693b9a0ef484568d7133fe6b95b6faed3a9fb7150c086a",
+    "mesh_qa.py": "7f65bd603afab1625aa48117a92ebc3206a62daa5729ea0ff7d8777757a747f5",
+    "qa_fixtures.py": "e472955cc5eb1aebd6d73a720e85007fac785e8b2be97821f32cb829cc72fecd",
+    "pilot_guards.py": "4c6fa9b720a79a196281edbfd182d85243cadd18508d1077652b5a4a42afaed6"
+  },
+  "lab_source_snapshot_sha256": "20620c67305f69bf84ca9a43a72907b7e8bc66d8a18ffd8def01d0bbc1c5cba9",
+  "execution_report": "evidence/HUMAN-003/20261229-integration-v1/EXECUTION.md",
+  "lab_evidence": "evidence/HUMAN-003/20261229-integration-v1",
+  "measured_artifacts": [
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/ankle/qa001.json",
+      "sha256": "9df00bb170c3f7d0b27ecd7c69e186109c4670f6ab24d00a9c9de884db4153d0"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/ankle/qa003.json",
+      "sha256": "2c1f0433d5d04aeaf54b2496d8206b554e51fd84bc10d4608486822aad80374e"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/blender-output.txt",
+      "sha256": "28d677893476d3e57e86fd2561f13d99c97b7b2f84c128c1d7bcc724d5fa614c"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/closed_box/qa001.json",
+      "sha256": "9df00bb170c3f7d0b27ecd7c69e186109c4670f6ab24d00a9c9de884db4153d0"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/closed_box/qa003.json",
+      "sha256": "9587f006922ed981edc6c2528ec77dc6ce98a60c2629358e4ffc57c3b5615648"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/empty_organs/qa001.json",
+      "sha256": "7c0336f347cf127112014c093735b5f249064132e57321c5f61e0a9548f280b6"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/empty_organs/qa003.json",
+      "sha256": "b1cda637fa55a83bfe61b295718410b30967da0579a93333a8e9a85321afd858"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/gap10/qa001.json",
+      "sha256": "9df00bb170c3f7d0b27ecd7c69e186109c4670f6ab24d00a9c9de884db4153d0"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/gap10/qa003.json",
+      "sha256": "132029ca4957dc261c7e69545a04ea8f22cad8d4665b3683052d8d7ac5c5f0af"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/gap4/qa001.json",
+      "sha256": "9df00bb170c3f7d0b27ecd7c69e186109c4670f6ab24d00a9c9de884db4153d0"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/gap4/qa003.json",
+      "sha256": "fba001d42630c26e3a25f1bb3cfc508969911b9804fe3e119310f16ac25db8ca"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/height/qa001.json",
+      "sha256": "64fa6812f8cd08b062412538158aacc3a490917e5b92d918f22b25e6379951db"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/height/qa003.json",
+      "sha256": "d05824c61f071eb5d909b41047edc303964f14fef08876b8fcfdc29359b4d224"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/intersection/qa001.json",
+      "sha256": "04b3c6a6b8243f7d27e82b9b5f49d6429a1e08a3771c4566f7da94fbedd7d5fe"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/intersection/qa003.json",
+      "sha256": "ecabb9fba0dfaf01a140387c0081b554444f3cb0b8d1bd7265634c54f1cfe666"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/inverted/qa001.json",
+      "sha256": "9df00bb170c3f7d0b27ecd7c69e186109c4670f6ab24d00a9c9de884db4153d0"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/inverted/qa003.json",
+      "sha256": "7b42131f857c100a62ca165682ae50db4dfa7bde94d1e33b780c526f88a61a9d"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/missing_bone/qa001.json",
+      "sha256": "a1f208d1aa6b2b7fdfa30dab618c12bef4dc248f0d000e99892ccfa82eee3538"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/missing_bone/qa003.json",
+      "sha256": "51254429b79c22b144ddae17a3932ff2143390db377faa4d1698ece684f97ed1"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/missing_region/qa001.json",
+      "sha256": "9df00bb170c3f7d0b27ecd7c69e186109c4670f6ab24d00a9c9de884db4153d0"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/missing_region/qa003.json",
+      "sha256": "5969346ec13476834afa56422ddd5b67c823db644c4628357fa9c9a4ba98437e"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/open/qa001.json",
+      "sha256": "5347667adadf5f4f8123601fc7f284a82d95e1dc5183dff0c563e663e475de15"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/open/qa003.json",
+      "sha256": "f3ebf15f3d82b0b8c3e95b686c79dfb41b875e77cd11a432783f6581654d1ac0"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/outside/qa001.json",
+      "sha256": "1147b93c6d4a667bf18d386d29879605cddc33203660deb2cac895c6f613f68e"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/outside/qa003.json",
+      "sha256": "bfb608a67d37a887ded69dc3f134d278476c2f09fe397286ad7d2cae882285b9"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/tests.json",
+      "sha256": "1f73dbabb7f609a63d49827602bb1ca027626e33b5b8e4201058a1be1426d0dd"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/unbound/qa001.json",
+      "sha256": "72c5533701e1bb30fddbc7ec505d732722e17071503e23b625faa6850c1ff6bc"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/unbound/qa003.json",
+      "sha256": "967c46cbbee073ff62edbbd49ffbf0022c958b27d1aaa273af8edd12d1059a3b"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/volume/qa001.json",
+      "sha256": "9df00bb170c3f7d0b27ecd7c69e186109c4670f6ab24d00a9c9de884db4153d0"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/volume/qa003.json",
+      "sha256": "bae540803ef56f58028d1217c4c0b911e097752d0f29eb42d5b270def2581d3a"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/weights/qa001.json",
+      "sha256": "3fffcdb7bb840db0151063f80efa0564dceb81fc3130a2085cf3b02e498371e7"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/blender-r1/weights/qa003.json",
+      "sha256": "02d0e4a4c338a881aa47fea9b0e850d070ca12f4665ba645dca0966aae7e6954"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/originals-r1/mesh-original-dry.json",
+      "sha256": "77844c4f38133387c141aacabab0dd72ca54e53b5c32217ce02aecb7b1c9301d"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/preflight-r1/mesh-plan.json",
+      "sha256": "00c3317d55228c46cef66f77f4d827a2f721a8e24810c881fa2d8f41376bfd72"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/preflight-r1/mesh-prompt-dry.json",
+      "sha256": "79c64542d026f408379c3bf0e16e9cda7d9777ca326f5178cdaef5b718f21236"
+    },
+    {
+      "path": "evidence/EXP-HUMAN-003-MESH-001/20261229-local-v1/preflight-r1/pipeline-dry.txt",
+      "sha256": "d4206197ed9f41f010d48335ba23a51894608388726d27857cf25a11bff8a8e1"
+    }
+  ],
+  "deviations_or_missing_measurements": [
+    "No provider submission, generated GLB, bill, approved model version, anatomy, rig or texture verification",
+    "QA fixtures only. Real asset remains unaccepted."
+  ]
+}

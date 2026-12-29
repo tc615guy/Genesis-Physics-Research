@@ -1,0 +1,25 @@
+[PASS] T1a_schema
+[PASS] T1b_layers_present
+[PASS] T1c_prony_sum_L1_skin — sum=1.0
+[PASS] T1d_prony_passive_L1_skin
+[PASS] T1c_prony_sum_L2_adipose — sum=1.0
+[PASS] T1d_prony_passive_L2_adipose
+[PASS] T1c_prony_sum_L3_muscle — sum=1.0
+[PASS] T1d_prony_passive_L3_muscle
+[PASS] T1e_layer_thickness_sum — 0.025000 vs 0.025000
+[PASS] T2a_h1_mass_75kg — sum=75.000000 kg
+[PASS] T2b_h3_mass_matches_h1
+[PASS] T2c_h3_stature_matches_h1
+[PASS] T2d_not_blocked_by_walking
+[PASS] T3a_stage1_cap_1_to_2 — $2.0
+[PASS] T3b_total_within_24 — $24.00 <= $24.00
+[PASS] T3c_zero_authorized_spend
+[PASS] T6a_dry_run_zero_spend
+[PASS] T4a_hertz_work_err — rel_err=7.70e-06
+[PASS] T4b_thin_layer_stiffer — kappa=1.1936
+[PASS] T4c_series_modulus_between_bounds — E_eff=9077.16 Pa
+[PASS] T5a_sls_exact_update — max_err=2.22e-16
+[PASS] T5b_sls_monotonic_relax
+[PASS] T6b_ref_zero_spend
+
+ALL HUMAN-003 VALIDATION CHECKS PASSED ($0.00 cloud spend).

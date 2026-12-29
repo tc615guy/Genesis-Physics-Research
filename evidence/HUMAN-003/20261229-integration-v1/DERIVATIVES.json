@@ -1,0 +1,22 @@
+{
+  "evidence/HUMAN-003/20261229-integration-v1/build-r1/unity.filtered.txt": {
+    "original_sha256": "d03e68171f493d4e7f0124c2ccaa42c056351375ccdde529d7a18004298f2fd2",
+    "reason": "Unity version, completion and lab markers only. Licensing and machine paths omitted."
+  },
+  "evidence/HUMAN-003/20261229-integration-v1/build-r2/unity.filtered.txt": {
+    "original_sha256": "2830802108788fb5226b1dc5c8dd991356f4d823b2e0ec28e7ad9ec71bbe7e94",
+    "reason": "Unity version, completion and lab markers only. Licensing and machine paths omitted."
+  },
+  "evidence/HUMAN-003/20261229-integration-v1/editor-r1/unity.filtered.txt": {
+    "original_sha256": "3a95e1568f6508d82f633e1722eef0d2dee9b6eb90f9bb55b4039a7cdfce3c67",
+    "reason": "Unity version, completion and lab markers only. Licensing and machine paths omitted."
+  },
+  "evidence/HUMAN-003/20261229-integration-v1/editor-r2/unity.filtered.txt": {
+    "original_sha256": "04b1df029ea4aa40f19ef9c9a908d10036280e5cd6ad6216e007e501b1b833a4",
+    "reason": "Unity version, completion and lab markers only. Licensing and machine paths omitted."
+  },
+  "evidence/EXP-HUMAN-003-B0-001/20261229-local-v1/warp-original-r1/original-cpu.redacted.json": {
+    "original_sha256": "1812ab6db409ff7706865715c9620e8c4a7ecf15a49589e0874545e0c86d6cab",
+    "reason": "Original exception source paths made relative"
+  }
+}

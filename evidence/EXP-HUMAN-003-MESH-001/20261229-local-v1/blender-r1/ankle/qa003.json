@@ -1,0 +1,102 @@
+{
+  "blender": "4.5.4 LTS",
+  "fixture": true,
+  "checks": {
+    "QA-01-SCALE": {
+      "status": "PASS",
+      "legacy": "PASS",
+      "values": {
+        "height_m": 1.75
+      }
+    },
+    "QA-02-TOPOLOGY": {
+      "status": "PASS",
+      "legacy": "PASS",
+      "values": {
+        "triangles": 12,
+        "finite": true,
+        "requires_applied_geometry": true
+      }
+    },
+    "QA-03-RIG": {
+      "status": "PASS",
+      "legacy": "PASS",
+      "values": {
+        "armature_modifier": true
+      }
+    },
+    "QA-04-JOINT-SYMMETRY": {
+      "status": "FAIL",
+      "legacy": "PASS",
+      "values": {
+        "symmetry_mm": {
+          "thigh": 0.0,
+          "foot": 19.999999552965164
+        }
+      }
+    },
+    "QA-05-SKINNING": {
+      "status": "PASS",
+      "legacy": "PASS",
+      "values": {
+        "invalid_bone_bindings": 0
+      }
+    },
+    "QA-07-WATERTIGHT-TET": {
+      "status": "PASS",
+      "legacy": null,
+      "values": {
+        "signed_volume_m3": 0.07437500357627869,
+        "unpaired_or_inconsistent_half_edges": 0,
+        "connected_components": 1,
+        "self_intersections": 0
+      }
+    },
+    "QA-06-ORGANS": {
+      "status": "PASS",
+      "legacy": "PASS",
+      "values": {
+        "organ_count": 1,
+        "triangles": 12,
+        "outside_corners": 0
+      }
+    },
+    "QA-08-LAYER-CLEARANCE": {
+      "status": "PASS",
+      "legacy": null,
+      "values": {
+        "measured_min_gap_m": {
+          "shin_L": 0.07500000089406968,
+          "shin_R": 0.07500000089406968,
+          "skull": 0.07500000089406968,
+          "knuckles_L": 0.07500000089406968,
+          "knuckles_R": 0.07500000089406968,
+          "thigh_L": 0.07500000089406968,
+          "thigh_R": 0.07500000089406968,
+          "abdomen": 0.07500000089406968
+        },
+        "required_gap_m": {
+          "shin_L": 0.004,
+          "shin_R": 0.004,
+          "skull": 0.004,
+          "knuckles_L": 0.004,
+          "knuckles_R": 0.004,
+          "thigh_L": 0.01,
+          "thigh_R": 0.01,
+          "abdomen": 0.01
+        },
+        "invalid_proxies": [],
+        "missing_regions": []
+      }
+    }
+  },
+  "all_eight_pass": false,
+  "qa001_sha256": "9df00bb170c3f7d0b27ecd7c69e186109c4670f6ab24d00a9c9de884db4153d0",
+  "blend_sha256": null,
+  "generated_asset_accepted": false,
+  "pending_manual_review": [
+    "coverage of cores, rig and organs",
+    "pose, edge loops, proportions and flexion",
+    "UV atlas, PBR maps, embedded GLB, licenses and invoice"
+  ]
+}

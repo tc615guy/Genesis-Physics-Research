@@ -1,0 +1,13 @@
+[
+  {
+    "id": "human003-reference",
+    "model": "tencent/hunyuan-3d-3.6",
+    "input": {
+      "enable_pbr": true,
+      "generate_type": "Normal",
+      "face_count": 40000,
+      "prompt": "One photorealistic adult male reference character, neutral expression, short hair, balanced natural proportions for a 1.75 metre 75 kg adult. Symmetrical A-pose, arms 35 degrees away from torso, elbows extended, open hands with separated fingers, head forward, feet flat parallel 20 cm apart, visible gaps at armpits and inner thighs. Close fitting opaque neutral grey athletic shirt and compression shorts, barefoot, realistic skin texture, single closed continuous shell ready for retopology and rigging. No loose accessories, no pedestal, no background geometry, no props or logos."
+    }
+  }
+]
+Dry run only. Add --execute to spend Replicate credit.

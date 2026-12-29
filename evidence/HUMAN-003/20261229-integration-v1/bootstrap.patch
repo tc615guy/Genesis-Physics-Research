@@ -1,0 +1,8 @@
+--- a/Assets/Scripts/RagdollsBootstrap.cs
++++ b/Assets/Scripts/RagdollsBootstrap.cs
+@@ -16,4 +16,5 @@
+         if (Object.FindAnyObjectByType<Human002Balance>() != null) return;
+         if (Object.FindAnyObjectByType<Human002DBalance>() != null) return;
++        if (Object.FindAnyObjectByType<Human003Lab>() != null) return;
+         if (Object.FindAnyObjectByType<RagdollsBootstrap>() != null) return;
+         GameObject go = new GameObject("RagdollManager");

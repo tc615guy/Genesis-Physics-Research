@@ -1,0 +1,315 @@
+{
+  "runtime": "4.2.0",
+  "node": "v24.14.1",
+  "started": "2026-12-29T20:29:38.711Z",
+  "model_sha256": "ead92f1705fee0dd6352ec49199c54bc53118aee4849efd1cc56841bb3382aca",
+  "mass_kg": 75.00000000000001,
+  "links": 16,
+  "physics_hz": 120,
+  "policy_dofs": 37,
+  "controls": [
+    {
+      "name": "hand_L_0",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "hand_L_1",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "hand_L_2",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "forearm_L_0",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "upper_arm_L_0",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "upper_arm_L_1",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "upper_arm_L_2",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "foot_L_0",
+      "cap": 100,
+      "k": 180,
+      "d": 12
+    },
+    {
+      "name": "foot_L_1",
+      "cap": 100,
+      "k": 180,
+      "d": 12
+    },
+    {
+      "name": "foot_L_2",
+      "cap": 100,
+      "k": 180,
+      "d": 12
+    },
+    {
+      "name": "shank_L_0",
+      "cap": 220,
+      "k": 700,
+      "d": 35
+    },
+    {
+      "name": "thigh_L_0",
+      "cap": 220,
+      "k": 500,
+      "d": 30
+    },
+    {
+      "name": "thigh_L_1",
+      "cap": 220,
+      "k": 500,
+      "d": 30
+    },
+    {
+      "name": "thigh_L_2",
+      "cap": 220,
+      "k": 500,
+      "d": 30
+    },
+    {
+      "name": "hand_R_0",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "hand_R_1",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "hand_R_2",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "forearm_R_0",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "upper_arm_R_0",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "upper_arm_R_1",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "upper_arm_R_2",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "foot_R_0",
+      "cap": 100,
+      "k": 180,
+      "d": 12
+    },
+    {
+      "name": "foot_R_1",
+      "cap": 100,
+      "k": 180,
+      "d": 12
+    },
+    {
+      "name": "foot_R_2",
+      "cap": 100,
+      "k": 180,
+      "d": 12
+    },
+    {
+      "name": "shank_R_0",
+      "cap": 220,
+      "k": 700,
+      "d": 35
+    },
+    {
+      "name": "thigh_R_0",
+      "cap": 220,
+      "k": 500,
+      "d": 30
+    },
+    {
+      "name": "thigh_R_1",
+      "cap": 220,
+      "k": 500,
+      "d": 30
+    },
+    {
+      "name": "thigh_R_2",
+      "cap": 220,
+      "k": 500,
+      "d": 30
+    },
+    {
+      "name": "head_neck_0",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "head_neck_1",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "head_neck_2",
+      "cap": 35,
+      "k": 120,
+      "d": 8
+    },
+    {
+      "name": "upper_trunk_0",
+      "cap": 150,
+      "k": 700,
+      "d": 35
+    },
+    {
+      "name": "upper_trunk_1",
+      "cap": 150,
+      "k": 700,
+      "d": 35
+    },
+    {
+      "name": "upper_trunk_2",
+      "cap": 150,
+      "k": 700,
+      "d": 35
+    },
+    {
+      "name": "middle_trunk_0",
+      "cap": 150,
+      "k": 700,
+      "d": 35
+    },
+    {
+      "name": "middle_trunk_1",
+      "cap": 150,
+      "k": 700,
+      "d": 35
+    },
+    {
+      "name": "middle_trunk_2",
+      "cap": 150,
+      "k": 700,
+      "d": 35
+    }
+  ],
+  "baseline": [
+    {
+      "name": "Level stance",
+      "status": "PASS",
+      "minimumPelvisHeight": 1.046987771987915,
+      "attemptedSteps": 0,
+      "landedSteps": 0
+    },
+    {
+      "name": "Weight shift",
+      "status": "PASS",
+      "minimumPelvisHeight": 1.04692542552948,
+      "attemptedSteps": 0,
+      "landedSteps": 0
+    },
+    {
+      "name": "Gentle push",
+      "status": "PASS",
+      "minimumPelvisHeight": 1.0468556880950928,
+      "attemptedSteps": 0,
+      "landedSteps": 0
+    },
+    {
+      "name": "Corrective step",
+      "status": "FAIL",
+      "minimumPelvisHeight": 0.14613468945026398,
+      "attemptedSteps": 2,
+      "landedSteps": 2
+    },
+    {
+      "name": "Voluntary left",
+      "status": "PASS",
+      "minimumPelvisHeight": 1.0247644186019897,
+      "attemptedSteps": 2,
+      "landedSteps": 2
+    },
+    {
+      "name": "Voluntary right",
+      "status": "PASS",
+      "minimumPelvisHeight": 1.0246467590332031,
+      "attemptedSteps": 2,
+      "landedSteps": 2
+    },
+    {
+      "name": "Unrecoverable shove",
+      "status": "PASS",
+      "minimumPelvisHeight": 0.1169440895318985,
+      "attemptedSteps": 0,
+      "landedSteps": 0
+    },
+    {
+      "name": "Passive transition",
+      "status": "PASS",
+      "minimumPelvisHeight": 0.2069467157125473,
+      "attemptedSteps": 0,
+      "landedSteps": 0
+    }
+  ],
+  "trials": [
+    {
+      "trial": "quiet_pd",
+      "steps": 840,
+      "min_pelvis_m": 1.0491707732397924,
+      "final_pelvis_m": 1.1546789313274834,
+      "peak_Nm": 220,
+      "cap_violations": 0,
+      "elapsed_ms": 276.518
+    },
+    {
+      "trial": "passive_0.5deg",
+      "steps": 840,
+      "min_pelvis_m": 0.24724840344212853,
+      "final_pelvis_m": 0.24724840344212853,
+      "peak_Nm": 0,
+      "cap_violations": 0,
+      "elapsed_ms": 140.414
+    }
+  ],
+  "measured_rest_extent_m": 1.8769999999999998,
+  "target_stature_m": 1.75,
+  "limits": "No training, no transfer. Primitive extents measured, no height normalization. Joint limits approximated by serial hinge coordinates. PD smoke only, no baseline controller."
+}

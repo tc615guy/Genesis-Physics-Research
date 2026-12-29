@@ -1,0 +1,10 @@
+# Use only the small staging directory made by preflight.py as build context.
+FROM python:3.12-slim-bookworm
+WORKDIR /bench
+COPY requirements-linux.txt ./
+RUN python -m pip install --no-cache-dir --only-binary=:all: --require-hashes -r requirements-linux.txt && python -m pip check
+COPY warp_candidate.py pilot_guards.py gpu_entry.py ./
+COPY research/ ./research/
+ENV NVIDIA_VISIBLE_DEVICES=all NVIDIA_DRIVER_CAPABILITIES=compute,utility PYTHONUNBUFFERED=1
+RUN python research/HUMAN-003/validate_human003.py
+ENTRYPOINT ["python","-B","gpu_entry.py"]
