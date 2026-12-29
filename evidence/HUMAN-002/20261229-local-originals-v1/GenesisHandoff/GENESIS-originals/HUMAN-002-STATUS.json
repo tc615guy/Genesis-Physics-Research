@@ -1,0 +1,35 @@
+{
+  "schema": "ragdolls.human002_status.v0_1",
+  "program": "PROJECT HUMAN-002",
+  "date": "2026-12-29",
+  "evidence_source": "USER_REPORTED_LOCAL_RUN",
+  "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+  "inaccessible_local_references": [
+    "C:/Users/joshl/Desktop/ragdolls-lol-unity/Tools/HUMAN-001/Reports/HUMAN002-EXECUTION.md",
+    "http://localhost:8082"
+  ],
+  "why_not_verified": "Referenced report path and localhost URL reside on the user's local Windows machine and are inaccessible from this container.",
+  "human001_preserved": true,
+  "credits_spent_usd": {
+    "runpod": 0.0,
+    "replicate": 0.0
+  },
+  "architecture_notes": [
+    "Balances through finite joint drives",
+    "No pelvis pinning or hidden support forces reported"
+  ],
+  "tests": [
+    { "id": "H2-STAND", "name": "Standing balance (Unity Editor & Chrome WebGL)", "status": "USER_REPORTED_PASS", "independent_evidence": "pending_report_paste" },
+    { "id": "H2-SHIFT", "name": "Weight shifts (Unity Editor & Chrome WebGL)", "status": "USER_REPORTED_PASS", "independent_evidence": "pending_report_paste" },
+    { "id": "H2-PUSH-GENTLE", "name": "Gentle-push recovery (Unity Editor & Chrome WebGL)", "status": "USER_REPORTED_PASS", "independent_evidence": "pending_report_paste" },
+    { "id": "H2-PUSH-HARD", "name": "Excessive shove produces natural fall", "status": "USER_REPORTED_PASS", "independent_evidence": "pending_report_paste" },
+    { "id": "H2-PASSIVE", "name": "Disabling muscle drives produces passive collapse", "status": "USER_REPORTED_PASS", "independent_evidence": "pending_report_paste" },
+    { "id": "H2-STEP", "name": "Corrective stepping (foot lifts; landing & recovery fail)", "status": "FAILED", "independent_evidence": "pending_report_paste" },
+    { "id": "H2-CROSS-BROWSER", "name": "Firefox / Safari WebGL verification", "status": "UNVERIFIED", "independent_evidence": "not_reported" }
+  ],
+  "next_diagnostic_inputs_needed": [
+    "Paste contents of HUMAN002-EXECUTION.md (or measured CoM/XCoM, step duration, foot target vs actual landing, joint forceLimits, contact forces, and frame times)",
+    "Unity Editor version, fixedDeltaTime, solverIterations, and collision detection mode used in HUMAN-002",
+    "State-machine logic & timing for lift -> swing -> touchdown -> weight acceptance"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "schema": "ragdolls.human_spec.v0_1",
+  "program": "PROJECT HUMAN-001",
+  "version": "0.1.0",
+  "created_at": "2026-12-28",
+  "status": "draft_pre_primary_table_audit",
+  "unit_system": {
+    "standard": "SI",
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "force": "N",
+    "torque": "N*m",
+    "energy": "J",
+    "stress_modulus": "Pa",
+    "temperature": "K",
+    "thermal_power": "W"
+  },
+  "coordinate_system": {
+    "convention": "Right-handed ISB anatomical frame (Wu et al. 2002/2005)",
+    "axes": {
+      "X": "anterior (+forward)",
+      "Y": "superior (+upward, opposing gravity -g*Y)",
+      "Z": "lateral (+right)"
+    },
+    "unity_conversion_note": "Unity uses left-handed Y-up (+X right, +Y up, +Z forward). Blender/glTF import and Unity runtime MUST apply a single explicit handedness transform at the asset boundary; internal physics spec remains strictly right-handed ISB SI."
+  },
+  "reference_subject": {
+    "archetype": "Adult male reference (de Leva 1996 / ICRP 89 alignment)",
+    "total_mass_kg": 75.0,
+    "stature_m": 1.75,
+    "gravity_m_s2": 9.80665,
+    "mass_partition_status": "WARNING_UNRESOLVED: secondary summary sums to 99.56% (residual +0.44% vs 100.0%). Requires primary de Leva (1996) Table 4 PDF reconciliation before freezing."
+  },
+  "layers": {
+    "visual_body": {
+      "role": "Photorealistic skin, muscle surface, visible anatomy, Live Anatomy transparency overlay",
+      "source_pipeline": "Replicate (surface/texture/concept) + curated anatomical reference + Blender retopology",
+      "authority": "non-authoritative_display_only"
+    },
+    "mechanical_body": {
+      "role": "Skeleton hierarchy, segment mass/inertia, joints, soft-tissue deformation proxies, colliders",
+      "source_pipeline": "SI spec -> Blender alignment -> Unity WebGL (articulated rigid body + XPBD soft-tissue) + RunPod GPU calibration",
+      "authority": "authoritative_physics_state"
+    },
+    "physiological_body": {
+      "role": "Circulation, respiration, O2 saturation, core/peripheral temperature, consciousness, mechanically induced state transitions",
+      "source_pipeline": "Multirate compartment ODE + implicit 1D/node bioheat solver (Pennes/Stolwijk inspired)",
+      "authority": "non-clinical_research_model",
+      "medical_validation_status": "UNVALIDATED_NOT_FOR_CLINICAL_USE"
+    }
+  },
+  "skeleton": {
+    "standard": "ISB JCS (Wu et al. 2002 DOI:10.1016/S0021-9290(01)00222-6; Wu et al. 2005 DOI:10.1016/j.jbiomech.2004.05.042)",
+    "root_segment": "pelvis",
+    "segments": [
+      { "id": "head_neck", "parent": "upper_trunk", "count": 1, "mass_pct": 6.94, "mass_kg": 5.205, "length_frac": 0.139, "length_m": 0.24325, "com_frac_proximal": 0.5002, "r_gyration_frac": { "sag": 0.303, "fro": 0.315, "tra": 0.261 }, "provenance": "secondary_summary_de_leva_1996" },
+      { "id": "upper_trunk_thorax", "parent": "middle_trunk_abdomen", "count": 1, "mass_pct": 18.5, "mass_kg": 13.875, "length_frac": null, "length_m": null, "com_frac_proximal": null, "r_gyration_frac": null, "provenance": "approximated_zatsiorsky_de_leva_subsegment_split_needs_primary_pdf" },
+      { "id": "middle_trunk_abdomen", "parent": "pelvis", "count": 1, "mass_pct": 12.2, "mass_kg": 9.150, "length_frac": null, "length_m": null, "com_frac_proximal": null, "r_gyration_frac": null, "provenance": "approximated_zatsiorsky_de_leva_subsegment_split_needs_primary_pdf" },
+      { "id": "pelvis", "parent": "world", "count": 1, "mass_pct": 10.7, "mass_kg": 8.025, "length_frac": null, "length_m": null, "com_frac_proximal": null, "r_gyration_frac": null, "provenance": "approximated_zatsiorsky_de_leva_subsegment_split_needs_primary_pdf" },
+      { "id": "upper_arm", "parent": "upper_trunk_thorax", "count": 2, "mass_pct": 2.71, "mass_kg": 2.0325, "length_frac": 0.161, "length_m": 0.28175, "com_frac_proximal": 0.5772, "r_gyration_frac": { "sag": 0.285, "fro": 0.269, "tra": 0.158 }, "provenance": "secondary_summary_de_leva_1996" },
+      { "id": "forearm", "parent": "upper_arm", "count": 2, "mass_pct": 1.62, "mass_kg": 1.215, "length_frac": 0.154, "length_m": 0.2695, "com_frac_proximal": 0.4574, "r_gyration_frac": { "sag": 0.276, "fro": 0.265, "tra": 0.121 }, "provenance": "secondary_summary_de_leva_1996" },
+      { "id": "hand", "parent": "forearm", "count": 2, "mass_pct": 0.61, "mass_kg": 0.4575, "length_frac": 0.049, "length_m": 0.08575, "com_frac_proximal": 0.3624, "r_gyration_frac": { "sag": 0.288, "fro": 0.235, "tra": 0.184 }, "provenance": "secondary_summary_de_leva_1996" },
+      { "id": "thigh", "parent": "pelvis", "count": 2, "mass_pct": 14.16, "mass_kg": 10.620, "length_frac": 0.241, "length_m": 0.42175, "com_frac_proximal": 0.4095, "r_gyration_frac": { "sag": 0.329, "fro": 0.329, "tra": 0.149 }, "provenance": "secondary_summary_de_leva_1996" },
+      { "id": "shank", "parent": "thigh", "count": 2, "mass_pct": 4.33, "mass_kg": 3.2475, "length_frac": 0.247, "length_m": 0.43225, "com_frac_proximal": 0.4395, "r_gyration_frac": { "sag": 0.251, "fro": 0.246, "tra": 0.102 }, "provenance": "secondary_summary_de_leva_1996" },
+      { "id": "foot", "parent": "shank", "count": 2, "mass_pct": 1.37, "mass_kg": 1.0275, "length_frac": 0.143, "length_m": 0.25025, "com_frac_proximal": 0.4415, "r_gyration_frac": { "sag": 0.257, "fro": 0.245, "tra": 0.124 }, "provenance": "secondary_summary_de_leva_1996" }
+    ],
+    "joints": [
+      { "id": "lumbosacral", "type": "spherical_limited", "dof": 3, "rom_status": "unknown_needs_primary_literature", "stiffness_Nm_rad": null, "damping_Nms_rad": null },
+      { "id": "thoracolumbar", "type": "spherical_limited", "dof": 3, "rom_status": "unknown_needs_primary_literature", "stiffness_Nm_rad": null, "damping_Nms_rad": null },
+      { "id": "cervical", "type": "spherical_limited", "dof": 3, "rom_status": "unknown_needs_primary_literature", "stiffness_Nm_rad": null, "damping_Nms_rad": null },
+      { "id": "shoulder_lr", "type": "spherical_limited", "dof": 3, "rom_status": "unknown_needs_primary_literature", "stiffness_Nm_rad": null, "damping_Nms_rad": null },
+      { "id": "elbow_lr", "type": "revolute_2dof", "dof": 2, "notes": "flexion-extension + forearm pronation-supination", "rom_status": "unknown_needs_primary_literature" },
+      { "id": "wrist_lr", "type": "universal_2dof", "dof": 2, "rom_status": "unknown_needs_primary_literature" },
+      { "id": "hip_lr", "type": "spherical_limited", "dof": 3, "rom_status": "unknown_needs_primary_literature" },
+      { "id": "knee_lr", "type": "hinge_compliant", "dof": 1, "notes": "primary flexion-extension; valgus/varus compliance secondary", "rom_status": "unknown_needs_primary_literature" },
+      { "id": "ankle_lr", "type": "universal_2dof", "dof": 2, "rom_status": "unknown_needs_primary_literature" }
+    ]
+  },
+  "musculoskeletal": {
+    "activation_model": "Hill-type musculotendon torque abstraction (Zajac 1989 PMID:2676342; Thelen 2003 DOI:10.1115/1.1531112)",
+    "torque_decomposition": "tau_joint = tau_active(a, theta, omega) + tau_passive(theta) - c_damp * omega",
+    "balance_controller": "Extrapolated Center of Mass (XCoM) margin of stability (Hof et al. 2005 DOI:10.1016/j.jbiomech.2004.03.025)",
+    "fatigue_state": "scalar_per_limb_group_0_to_1_placeholder_uncalibrated",
+    "reflex_delay_ms": "unknown_needs_primary_literature"
+  },
+  "soft_tissue": {
+    "representation_offline_runpod": "Layered tetrahedral FEM (dermis + hypodermis + muscle proxy) with Ogden/Neo-Hookean hyperelasticity + SLS/Maxwell viscoelasticity",
+    "representation_realtime_unity": "Surface mesh deformation driven by analytical/XPBD compliance proxy + RunPod-calibrated radial basis / lookup displacement field",
+    "skin_apparent_E_Pa_range": [5000, 100000],
+    "poisson_ratio_assumed": 0.48,
+    "density_soft_tissue_kg_m3_range": [1000, 1060],
+    "density_fat_kg_m3_approx": 920,
+    "density_cortical_bone_kg_m3_approx": 1900,
+    "thermal_conductivity_soft_tissue_W_mK_range": [0.40, 0.55],
+    "thermal_conductivity_fat_W_mK_approx": 0.20,
+    "nonlinear_constitutive_status": "Ogden / Mooney-Rivlin constants NOT YET CALIBRATED; RunPod inverse fitting against indentation curves required."
+  },
+  "internal_anatomy": {
+    "mass_conservation_rule": "Subtract parenchymal organ mass from parent segment shell mass so total reference mass remains exactly 75.0 kg.",
+    "organs": [
+      { "id": "brain", "parent": "head_neck", "mass_kg": 1.450, "source": "ICRP 89 (2002)", "attachment": "meninges/CSF proxy inside cranial cavity", "modulus_kPa": { "gray_matter": 1.39, "white_matter": 1.89 }, "modulus_source": "Budday et al. 2015 DOI:10.1016/j.jmbbm.2015.02.024" },
+      { "id": "heart", "parent": "upper_trunk_thorax", "mass_kg": 0.330, "source": "ICRP 89 (2002)", "attachment": "great vessels / pericardial tether proxy (stiffness unknown)", "modulus_kPa": null },
+      { "id": "lungs_paired", "parent": "upper_trunk_thorax", "mass_kg": 1.000, "source": "ICRP 89 (2002)", "attachment": "hilum/pleural pressure proxy (stiffness unknown)", "modulus_kPa": null },
+      { "id": "liver", "parent": "middle_trunk_abdomen", "mass_kg": 1.800, "source": "ICRP 89 (2002)", "attachment": "falciform/coronary ligament proxy (stiffness unknown)", "modulus_kPa": null },
+      { "id": "kidneys_paired", "parent": "middle_trunk_abdomen", "mass_kg": 0.310, "source": "ICRP 89 (2002)", "attachment": "retroperitoneal renal fascia proxy (stiffness unknown)", "modulus_kPa": null },
+      { "id": "spleen", "parent": "middle_trunk_abdomen", "mass_kg": 0.180, "source": "ICRP 89 (2002)", "attachment": "splenorenal/gastrosplenic ligament proxy (stiffness unknown)", "modulus_kPa": null }
+    ],
+    "unknown_critical_parameters": [
+      "Organ ligament attachment stiffnesses and damping coefficients",
+      "PMHS-to-living intercostal muscle tone scaling factor for thoracic deflection",
+      "In vivo human liver/heart/lung dynamic strain-rate hyperelastic parameters"
+    ]
+  },
+  "physiology": {
+    "thermoregulation_model": "Multi-node lumped compartment bioheat (Stolwijk 1971 NASA CR-1855; Pennes 1948 DOI:10.1152/jappl.1948.1.2.93)",
+    "numerical_integrator_required": "Implicit Backward Euler or Crank-Nicolson (1-10 Hz multirate); explicit FTCS prohibited for coarse dt > 15 s on 2 mm skin mesh.",
+    "state_variables": [
+      "core_temperature_K",
+      "skin_temperature_K_by_segment",
+      "cardiac_output_proxy_L_min",
+      "arterial_oxygen_saturation_proxy_0_to_1",
+      "respiratory_rate_proxy_Hz",
+      "neuromuscular_drive_gain_0_to_1",
+      "consciousness_state_enum"
+    ],
+    "mechanical_coupling_hooks": {
+      "thorax_VC_m_s": "Computed via Viano & Lau (1988) DOI:10.1016/0021-9290(88)90145-5 as an illustrative mechanical severity metric only; NOT a clinical diagnosis.",
+      "head_linear_rotational_accel": "Input hook for future concussion/neuro-state research (thresholds unresolved)."
+    }
+  }
+}

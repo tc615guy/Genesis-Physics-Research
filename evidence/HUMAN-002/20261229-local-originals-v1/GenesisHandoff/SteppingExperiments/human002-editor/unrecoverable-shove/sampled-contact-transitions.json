@@ -1,0 +1,22 @@
+[
+  {
+    "foot": "leftContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      0.008333333767950535,
+      0.05000000074505806
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      0.008333333767950535,
+      0.05000000074505806
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  }
+]

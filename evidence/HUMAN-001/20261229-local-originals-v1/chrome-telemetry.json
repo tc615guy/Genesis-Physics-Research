@@ -1,0 +1,73 @@
+{
+  "program": "PROJECT HUMAN-001",
+  "version": "0.2.1",
+  "unityVersion": "6000.7.1f1",
+  "platform": "WebGLPlayer",
+  "fixedDeltaTime": 0.008333333767950535,
+  "solverIterations": 12,
+  "ccdMode": "ContinuousSpeculative",
+  "totalMassKg": 75,
+  "standingHeightM": 1.75,
+  "phases": [
+    {
+      "phase": "T1_Stand",
+      "durationSec": 2.008331775665283,
+      "fixedSteps": 241,
+      "avgFrameMs": 18.742708206176758,
+      "p95FrameMs": 8.333333969116211,
+      "maxPenetrationMm": 0.8769370317459106,
+      "maxJointStretchMm": 0.00035839228075928986,
+      "peakSpeedMps": 0.8635585308074951,
+      "finalKineticEnergyJ": 0.07347165793180466,
+      "measuredImpactVelY": 0,
+      "staticReactionForceN": 0,
+      "impactorTunneled": false,
+      "nanInfCount": 0
+    },
+    {
+      "phase": "T2_Drop",
+      "durationSec": 2.500005006790161,
+      "fixedSteps": 300,
+      "avgFrameMs": 8.333332061767578,
+      "p95FrameMs": 8.333333969116211,
+      "maxPenetrationMm": 136.6698760986328,
+      "maxJointStretchMm": 0.00044604032882489264,
+      "peakSpeedMps": 51.17055892944336,
+      "finalKineticEnergyJ": 0.030319657176733017,
+      "measuredImpactVelY": -0.48573264479637146,
+      "staticReactionForceN": 0,
+      "impactorTunneled": false,
+      "nanInfCount": 0
+    },
+    {
+      "phase": "T3_Strike",
+      "durationSec": 1.0083327293395996,
+      "fixedSteps": 121,
+      "avgFrameMs": 8.333325386047363,
+      "p95FrameMs": 8.333333969116211,
+      "maxPenetrationMm": 149.444091796875,
+      "maxJointStretchMm": 0.00043001293670386076,
+      "peakSpeedMps": 7.750879764556885,
+      "finalKineticEnergyJ": 86.0724868774414,
+      "measuredImpactVelY": 0,
+      "staticReactionForceN": 0,
+      "impactorTunneled": true,
+      "nanInfCount": 0
+    },
+    {
+      "phase": "T4_Lift",
+      "durationSec": 2.008331775665283,
+      "fixedSteps": 241,
+      "avgFrameMs": 8.333349227905273,
+      "p95FrameMs": 8.333333969116211,
+      "maxPenetrationMm": 0,
+      "maxJointStretchMm": 0.00047892803559079766,
+      "peakSpeedMps": 1.2821044921875,
+      "finalKineticEnergyJ": 0.7942479848861694,
+      "measuredImpactVelY": 0,
+      "staticReactionForceN": 770.43359375,
+      "impactorTunneled": false,
+      "nanInfCount": 0
+    }
+  ]
+}

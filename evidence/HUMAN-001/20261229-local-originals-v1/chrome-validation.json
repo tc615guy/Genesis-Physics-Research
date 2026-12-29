@@ -1,0 +1,154 @@
+{
+  "program": "PROJECT HUMAN-001",
+  "validator": "validate_webgl_telemetry.py",
+  "source_platform": "WebGLPlayer",
+  "source_unity_version": "6000.7.1f1",
+  "passed": 12,
+  "failed": 5,
+  "gate_result": "FAIL",
+  "checks": [
+    {
+      "check_id": "WGL-MASS",
+      "status": "PASS",
+      "value": 75,
+      "expected": "75.0 +/- 0.05 kg",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-PHASES",
+      "status": "PASS",
+      "value": {
+        "present": [
+          "T1_Stand",
+          "T2_Drop",
+          "T3_Strike",
+          "T4_Lift"
+        ],
+        "missing": []
+      },
+      "expected": "All ('T1_Stand', 'T2_Drop', 'T3_Strike', 'T4_Lift')",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T1_Stand-NAN",
+      "status": "PASS",
+      "value": 0,
+      "expected": "0",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T1_Stand-PEN",
+      "status": "PASS",
+      "value": 0.8769370317459106,
+      "expected": "<= 5.0 mm",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T1_Stand-FPS",
+      "status": "FAIL",
+      "value": {
+        "avgFrameMs": 18.742708206176758,
+        "p95FrameMs": 8.333333969116211
+      },
+      "expected": "avg <= 16.6 ms, p95 <= 25.0 ms",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T2_Drop-NAN",
+      "status": "PASS",
+      "value": 0,
+      "expected": "0",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T2_Drop-PEN",
+      "status": "FAIL",
+      "value": 136.6698760986328,
+      "expected": "<= 5.0 mm",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T2_Drop-FPS",
+      "status": "PASS",
+      "value": {
+        "avgFrameMs": 8.333332061767578,
+        "p95FrameMs": 8.333333969116211
+      },
+      "expected": "avg <= 16.6 ms, p95 <= 25.0 ms",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T3_Strike-NAN",
+      "status": "PASS",
+      "value": 0,
+      "expected": "0",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T3_Strike-PEN",
+      "status": "FAIL",
+      "value": 149.444091796875,
+      "expected": "<= 5.0 mm",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T3_Strike-FPS",
+      "status": "PASS",
+      "value": {
+        "avgFrameMs": 8.333325386047363,
+        "p95FrameMs": 8.333333969116211
+      },
+      "expected": "avg <= 16.6 ms, p95 <= 25.0 ms",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T4_Lift-NAN",
+      "status": "PASS",
+      "value": 0,
+      "expected": "0",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T4_Lift-PEN",
+      "status": "PASS",
+      "value": 0,
+      "expected": "<= 5.0 mm",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T4_Lift-FPS",
+      "status": "PASS",
+      "value": {
+        "avgFrameMs": 8.333349227905273,
+        "p95FrameMs": 8.333333969116211
+      },
+      "expected": "avg <= 16.6 ms, p95 <= 25.0 ms",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T2-VEL",
+      "status": "FAIL",
+      "value": {
+        "measured": -0.48573264479637146,
+        "expected": -4.4287,
+        "rel_err": 0.89032
+      },
+      "expected": "<= 1.5% error vs -4.4287 m/s",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T3-CCD",
+      "status": "FAIL",
+      "value": true,
+      "expected": "false (0 pass-throughs)",
+      "notes": ""
+    },
+    {
+      "check_id": "WGL-T4-STRETCH",
+      "status": "PASS",
+      "value": 0.00047892803559079766,
+      "expected": "<= 5.0 mm",
+      "notes": ""
+    }
+  ]
+}
