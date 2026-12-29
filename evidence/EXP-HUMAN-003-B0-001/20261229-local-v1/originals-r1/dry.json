@@ -1,0 +1,36 @@
+{
+  "program": "PROJECT HUMAN-003",
+  "benchmark": "H3-B0",
+  "status": "DRY_RUN_NOT_EXECUTED",
+  "device_requested": "cuda",
+  "solvers": [
+    "warp_xpbd_snh",
+    "warp_implicit_damped_fem_snh"
+  ],
+  "mesh_levels_hex_split_5tet": [
+    [
+      6,
+      6,
+      3
+    ],
+    [
+      10,
+      10,
+      5
+    ],
+    [
+      16,
+      16,
+      8
+    ]
+  ],
+  "dt_levels_s": [
+    0.008333333333333333,
+    0.004166666666666667
+  ],
+  "layered_plus_homogeneous": true,
+  "max_wall_sec": 480.0,
+  "budget_cap_usd": 2.0,
+  "script_sha256": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417",
+  "credits_spent_usd": 0.0
+}

@@ -1,0 +1,58 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "start_utc": "2026-12-29T20:16:49.374881+00:00",
+  "commands": [
+    {
+      "file": "dry.json",
+      "args": [
+        "python",
+        "-B",
+        "research/HUMAN-003/runpod_h3_b0_deformable_bench.py",
+        "--dry-run"
+      ],
+      "sha256": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417",
+      "exit": 0,
+      "elapsed_s": 0.1680206999881193
+    },
+    {
+      "file": "reference-stdout.json",
+      "args": [
+        "python",
+        "-B",
+        "research/HUMAN-003/runpod_h3_b0_deformable_bench.py",
+        "--reference-only",
+        "--out",
+        "h3_b0_ref.json"
+      ],
+      "sha256": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417",
+      "exit": 0,
+      "elapsed_s": 0.17525239998940378
+    },
+    {
+      "file": "validation.txt",
+      "args": [
+        "python",
+        "-B",
+        "research/HUMAN-003/validate_human003.py"
+      ],
+      "sha256": "1a72f4739941b75f8a6e62dc2de977ee5fd41280bd5fecf73dba5fab142dc1be",
+      "exit": 0,
+      "elapsed_s": 0.4443326999899
+    },
+    {
+      "file": "mesh-original-dry.json",
+      "args": [
+        "python",
+        "-B",
+        "research/HUMAN-001/replicate_single_human_job.py",
+        "--dry-run",
+        "--max-cost-usd",
+        "5.0"
+      ],
+      "sha256": "51129de43271fbb135578746296c98503edadf122b07eb58aed1c78c966c2ba0",
+      "exit": 0,
+      "elapsed_s": 0.20932170003652573
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "schema": "ragdolls.human_spec.v0_2",
+  "program": "PROJECT HUMAN-001",
+  "version": "0.2.0",
+  "supersedes": "HUMAN-001-SPEC.json (v0.1.0 preserved untouched for provenance)",
+  "created_at": "2026-12-28",
+  "status": "phase2_reconciled_pre_runtime_tests",
+  "unit_system": {
+    "standard": "SI",
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "force": "N",
+    "torque": "N*m",
+    "energy": "J",
+    "stress_modulus": "Pa",
+    "temperature": "K",
+    "thermal_power": "W"
+  },
+  "coordinate_system": {
+    "convention": "Right-handed ISB anatomical frame (Wu et al. 2002/2005)",
+    "axes": {
+      "X": "anterior (+forward)",
+      "Y": "superior (+upward, opposing gravity -g*Y)",
+      "Z": "lateral (+right)"
+    },
+    "de_leva_radius_gyration_axis_warning": "In de Leva (1996) Table 4, r_x = sagittal (mediolateral rotation axis), r_y = frontal (anteroposterior rotation axis), r_z = transverse (longitudinal rotation axis). Map explicitly to right-handed ISB (+X anterior, +Y superior, +Z right) and Unity left-handed (+X right, +Y up, +Z forward) at the asset boundary.",
+    "unity_conversion_note": "Single explicit handedness transform at Blender/glTF -> Unity import boundary; internal physics spec remains strictly right-handed ISB SI."
+  },
+  "reference_subject": {
+    "archetype": "Adult male reference (de Leva 1996 Table 4 / ICRP 89 alignment)",
+    "total_mass_kg": 75.0,
+    "stature_m": 1.75,
+    "gravity_m_s2": 9.80665,
+    "mass_partition_status": "VERIFIED_EXACT_100PCT: de Leva (1996) Table 4 male 3-part trunk split (15.96 + 16.33 + 11.17 = 43.46%) + head/neck (6.94%) + bilateral arms (9.88%) + bilateral legs (39.72%) = 100.00% EXACT with ZERO arbitrary normalization."
+  },
+  "layers": {
+    "visual_body": {
+      "role": "Photorealistic skin, muscle surface, visible anatomy, Live Anatomy transparency overlay",
+      "source_pipeline": "Replicate (surface/texture/concept) + curated anatomical reference + Blender retopology",
+      "authority": "non-authoritative_display_only"
+    },
+    "mechanical_body": {
+      "role": "Skeleton hierarchy, segment mass/inertia, joints, soft-tissue deformation proxies, colliders",
+      "source_pipeline": "SI spec -> Blender alignment (human001_blender_qa.py) -> Unity WebGL (Human001WebGLBenchmark.cs) + RunPod GPU calibration (runpod_b0_warp_fem.py)",
+      "authority": "authoritative_physics_state"
+    },
+    "physiological_body": {
+      "role": "Circulation, respiration, O2 saturation, core/peripheral temperature, consciousness, mechanically induced state transitions",
+      "source_pipeline": "Multirate compartment ODE + implicit 1D/node bioheat solver (Pennes/Stolwijk inspired)",
+      "authority": "non-clinical_research_model",
+      "medical_validation_status": "UNVALIDATED_NOT_FOR_CLINICAL_USE"
+    }
+  },
+  "skeleton": {
+    "standard": "ISB JCS (Wu et al. 2002 DOI:10.1016/S0021-9290(01)00222-6; Wu et al. 2005 DOI:10.1016/j.jbiomech.2004.05.042)",
+    "anthropometry_source": "de Leva (1996) J. Biomech. 29(9):1223-1230 Table 4 Male DOI:10.1016/0021-9290(95)00178-6",
+    "root_segment": "pelvis",
+    "segments": [
+      {
+        "id": "head_neck",
+        "parent": "upper_trunk",
+        "count": 1,
+        "mass_pct": 6.94,
+        "mass_kg": 5.205,
+        "mean_male_length_m": 0.2429,
+        "length_m_ref_175": 0.243,
+        "com_frac_proximal": 0.5002,
+        "r_gyration_frac": { "r_x_sag": 0.303, "r_y_fro": 0.315, "r_z_tra": 0.261 },
+        "provenance": "de_leva_1996_table4_male"
+      },
+      {
+        "id": "upper_trunk",
+        "anatomical_note": "T8-T12 + shoulder girdle / thorax",
+        "parent": "middle_trunk",
+        "count": 1,
+        "mass_pct": 15.96,
+        "mass_kg": 11.970,
+        "mean_male_length_m": 0.2421,
+        "length_m_ref_175": 0.242,
+        "com_frac_proximal": 0.5066,
+        "r_gyration_frac": { "r_x_sag": 0.505, "r_y_fro": 0.320, "r_z_tra": 0.465 },
+        "provenance": "de_leva_1996_table4_male"
+      },
+      {
+        "id": "middle_trunk",
+        "anatomical_note": "L3-L5 / abdomen",
+        "parent": "pelvis",
+        "count": 1,
+        "mass_pct": 16.33,
+        "mass_kg": 12.2475,
+        "mean_male_length_m": 0.2155,
+        "length_m_ref_175": 0.216,
+        "com_frac_proximal": 0.4502,
+        "r_gyration_frac": { "r_x_sag": 0.482, "r_y_fro": 0.383, "r_z_tra": 0.468 },
+        "provenance": "de_leva_1996_table4_male"
+      },
+      {
+        "id": "pelvis",
+        "anatomical_note": "Lower trunk / pelvis",
+        "parent": "world",
+        "count": 1,
+        "mass_pct": 11.17,
+        "mass_kg": 8.3775,
+        "mean_male_length_m": 0.2517,
+        "length_m_ref_175": 0.252,
+        "com_frac_proximal": 0.6115,
+        "r_gyration_frac": { "r_x_sag": 0.615, "r_y_fro": 0.551, "r_z_tra": 0.587 },
+        "provenance": "de_leva_1996_table4_male"
+      },
+      {
+        "id": "upper_arm",
+        "parent": "upper_trunk",
+        "count": 2,
+        "mass_pct": 2.71,
+        "mass_kg": 2.0325,
+        "mean_male_length_m": 0.2817,
+        "length_m_ref_175": 0.282,
+        "com_frac_proximal": 0.5772,
+        "r_gyration_frac": { "r_x_sag": 0.285, "r_y_fro": 0.269, "r_z_tra": 0.158 },
+        "provenance": "de_leva_1996_table4_male"
+      },
+      {
+        "id": "forearm",
+        "parent": "upper_arm",
+        "count": 2,
+        "mass_pct": 1.62,
+        "mass_kg": 1.215,
+        "mean_male_length_m": 0.2695,
+        "length_m_ref_175": 0.270,
+        "com_frac_proximal": 0.4574,
+        "r_gyration_frac": { "r_x_sag": 0.276, "r_y_fro": 0.265, "r_z_tra": 0.121 },
+        "provenance": "de_leva_1996_table4_male"
+      },
+      {
+        "id": "hand",
+        "parent": "forearm",
+        "count": 2,
+        "mass_pct": 0.61,
+        "mass_kg": 0.4575,
+        "mean_male_length_m": 0.0858,
+        "length_m_ref_175": 0.086,
+        "com_frac_proximal": 0.3624,
+        "r_gyration_frac": { "r_x_sag": 0.288, "r_y_fro": 0.235, "r_z_tra": 0.184 },
+        "provenance": "de_leva_1996_table4_male"
+      },
+      {
+        "id": "thigh",
+        "parent": "pelvis",
+        "count": 2,
+        "mass_pct": 14.16,
+        "mass_kg": 10.620,
+        "mean_male_length_m": 0.4218,
+        "length_m_ref_175": 0.422,
+        "com_frac_proximal": 0.4095,
+        "r_gyration_frac": { "r_x_sag": 0.329, "r_y_fro": 0.329, "r_z_tra": 0.149 },
+        "provenance": "de_leva_1996_table4_male"
+      },
+      {
+        "id": "shank",
+        "parent": "thigh",
+        "count": 2,
+        "mass_pct": 4.33,
+        "mass_kg": 3.2475,
+        "mean_male_length_m": 0.4403,
+        "length_m_ref_175": 0.432,
+        "com_frac_proximal": 0.4395,
+        "r_gyration_frac": { "r_x_sag": 0.251, "r_y_fro": 0.246, "r_z_tra": 0.102 },
+        "provenance": "de_leva_1996_table4_male"
+      },
+      {
+        "id": "foot",
+        "parent": "shank",
+        "count": 2,
+        "mass_pct": 1.37,
+        "mass_kg": 1.0275,
+        "mean_male_length_m": 0.2669,
+        "length_m_ref_175": 0.250,
+        "com_frac_proximal": 0.4415,
+        "r_gyration_frac": { "r_x_sag": 0.257, "r_y_fro": 0.245, "r_z_tra": 0.124 },
+        "provenance": "de_leva_1996_table4_male"
+      }
+    ],
+    "trunk_summary_check": {
+      "sum_mass_pct": 43.46,
+      "sum_mass_kg": 32.595,
+      "sum_mean_length_m": 0.7093,
+      "phase1_discrepancy_resolved": "Replaced erroneous 43.02% secondary summary (-0.44% residual) with exact Table 4 sub-segment sum 15.96 + 16.33 + 11.17 = 43.46%."
+    },
+    "joints": [
+      {
+        "id": "wrist_lr",
+        "type": "universal_2dof",
+        "dof": 2,
+        "passive_stiffness_Nm_rad": { "FE": [0.5, 2.2], "FE_typical": 0.9, "RUD": [1.5, 3.0] },
+        "passive_damping_Nms_rad": [0.01, 0.05],
+        "damping_ratio_zeta": [0.2, 0.26],
+        "source": "Charles & Hogan (2011) DOI:10.1016/j.jbiomech.2011.11.034",
+        "status": "range_verified_linear_near_neutral"
+      },
+      {
+        "id": "elbow_lr",
+        "type": "revolute_2dof",
+        "dof": 2,
+        "passive_stiffness_Nm_rad": [2.0, 5.0],
+        "passive_damping_Nms_rad": [0.1, 0.5],
+        "notes": "flexion-extension + forearm pronation-supination; nonlinear stiffening near ROM limits",
+        "source": "Biomechanical passive stiffness literature summary (verify primary curve table)",
+        "status": "range_retrieved_near_neutral"
+      },
+      {
+        "id": "shoulder_lr",
+        "type": "spherical_limited",
+        "dof": 3,
+        "passive_stiffness_Nm_rad": [5.0, 15.0],
+        "passive_damping_Nms_rad": null,
+        "source": "Zhang et al. DOI:10.1002/jor.1100180114",
+        "status": "stiffness_range_retrieved_damping_pending"
+      },
+      {
+        "id": "cervical",
+        "type": "spherical_limited",
+        "dof": 3,
+        "passive_stiffness_Nm_rad": [1.5, 5.0],
+        "passive_damping_Nms_rad": null,
+        "notes": "Cumulative whole-neck bending stiffness near neutral zone",
+        "source": "Nightingale et al. DOI:10.1016/s0021-9290(02)00088-0",
+        "status": "stiffness_range_retrieved_damping_pending"
+      },
+      {
+        "id": "thoracolumbar_lumbar",
+        "type": "spherical_limited",
+        "dof": 3,
+        "passive_stiffness_Nm_rad_per_fsu": [10.0, 30.0],
+        "passive_damping_Nms_rad": [1.0, 10.0],
+        "notes": "Per functional spinal unit (FSU); rotational disc-derived damping order-of-magnitude",
+        "source": "Spine FSU passive mechanics literature summary (lumped multi-segment scaling required)",
+        "status": "range_retrieved_lumping_validation_pending"
+      },
+      {
+        "id": "lumbosacral",
+        "type": "spherical_limited",
+        "dof": 3,
+        "passive_stiffness_Nm_rad_per_fsu": [10.0, 30.0],
+        "passive_damping_Nms_rad": [1.0, 10.0],
+        "source": "Spine FSU passive mechanics literature summary",
+        "status": "range_retrieved_lumping_validation_pending"
+      },
+      {
+        "id": "hip_lr",
+        "type": "spherical_limited",
+        "dof": 3,
+        "passive_moment_model": "Bi-articular double-exponential (19-parameter lower-limb structure)",
+        "double_exp_coefficients": "TBD_from_primary_table",
+        "damping_form": "Fractional power-law velocity damping |omega|^p (p < 1)",
+        "sources": [
+          "Riener & Edrich (1999) DOI:10.1016/s0021-9290(99)00009-3",
+          "Amankwah et al. (2004) DOI:10.1682/JRRD.2004.01.0015 PMID:15273894",
+          "Esteki & Mansour (1996) DOI:10.1016/0021-9290(95)00081-X"
+        ],
+        "status": "model_structure_verified_table1_coefficients_pending"
+      },
+      {
+        "id": "knee_lr",
+        "type": "hinge_compliant",
+        "dof": 1,
+        "passive_moment_model": "Bi-articular double-exponential (19-parameter lower-limb structure)",
+        "double_exp_coefficients": "TBD_from_primary_table",
+        "damping_form": "Fractional power-law velocity damping |omega|^p (p < 1)",
+        "sources": [
+          "Riener & Edrich (1999) DOI:10.1016/s0021-9290(99)00009-3",
+          "Mansour & Audu (1986) DOI:10.1016/0021-9290(86)90013-8 PMID:3733762",
+          "Esteki & Mansour (1996) DOI:10.1016/0021-9290(95)00081-X"
+        ],
+        "status": "model_structure_verified_table1_coefficients_pending"
+      },
+      {
+        "id": "ankle_lr",
+        "type": "universal_2dof",
+        "dof": 2,
+        "passive_moment_model": "Bi-articular double-exponential (19-parameter lower-limb structure)",
+        "double_exp_coefficients": "TBD_from_primary_table",
+        "damping_form": "Fractional power-law velocity damping |omega|^p (p < 1)",
+        "sources": [
+          "Riener & Edrich (1999) DOI:10.1016/s0021-9290(99)00009-3",
+          "Amankwah et al. (2004) DOI:10.1682/JRRD.2004.01.0015 PMID:15273894"
+        ],
+        "status": "model_structure_verified_table1_coefficients_pending"
+      }
+    ]
+  },
+  "musculoskeletal": {
+    "activation_model": "Hill-type musculotendon torque abstraction (Zajac 1989 PMID:2676342; Thelen 2003 DOI:10.1115/1.1531112)",
+    "torque_decomposition": "tau_joint = tau_active(a, theta, omega) + tau_passive(theta) - c_damp * sign(omega) * |omega|^p",
+    "balance_controller": "Extrapolated Center of Mass (XCoM) margin of stability (Hof et al. 2005 DOI:10.1016/j.jbiomech.2004.03.025)",
+    "fatigue_state": "scalar_per_limb_group_0_to_1_placeholder_uncalibrated",
+    "reflex_delay_ms": "unknown_needs_primary_literature"
+  },
+  "soft_tissue": {
+    "representation_offline_runpod": "Layered 3D FEM (NVIDIA Warp; B0 validates throughput/VRAM before W1 full implicit FEM)",
+    "representation_realtime_unity": "Phase 1 strictly ONE-WAY coupling: ArticulationBody authoritative -> visual/XPBD/LUT display only",
+    "skin_apparent_E_Pa_range": [5000, 100000],
+    "poisson_ratio_assumed": 0.48,
+    "density_soft_tissue_kg_m3_range": [1000, 1060],
+    "density_fat_kg_m3_approx": 920,
+    "density_cortical_bone_kg_m3_approx": 1900,
+    "thermal_conductivity_soft_tissue_W_mK_range": [0.40, 0.55],
+    "thermal_conductivity_fat_W_mK_approx": 0.20,
+    "nonlinear_constitutive_status": "Ogden / Mooney-Rivlin constants NOT YET CALIBRATED; RunPod W1 inverse fitting required."
+  },
+  "internal_anatomy": {
+    "mass_conservation_rule": "Subtract parenchymal organ mass from exact de Leva Table 4 parent sub-segment shell mass so total reference mass remains exactly 75.00 kg.",
+    "organs": [
+      { "id": "brain", "parent": "head_neck", "mass_kg": 1.450, "parent_mass_kg": 5.205, "source": "ICRP 89 (2002)", "modulus_kPa": { "gray_matter": 1.39, "white_matter": 1.89 }, "modulus_source": "Budday et al. 2015 DOI:10.1016/j.jmbbm.2015.02.024" },
+      { "id": "heart", "parent": "upper_trunk", "mass_kg": 0.330, "parent_mass_kg": 11.970, "source": "ICRP 89 (2002)", "attachment": "pericardial tether proxy (stiffness unknown)", "modulus_kPa": null },
+      { "id": "lungs_paired", "parent": "upper_trunk", "mass_kg": 1.000, "parent_mass_kg": 11.970, "source": "ICRP 89 (2002)", "attachment": "hilum/pleural pressure proxy (stiffness unknown)", "modulus_kPa": null },
+      { "id": "liver", "parent": "middle_trunk", "mass_kg": 1.800, "parent_mass_kg": 12.2475, "source": "ICRP 89 (2002)", "attachment": "falciform/coronary ligament proxy (stiffness unknown)", "modulus_kPa": null },
+      { "id": "kidneys_paired", "parent": "middle_trunk", "mass_kg": 0.310, "parent_mass_kg": 12.2475, "source": "ICRP 89 (2002)", "attachment": "retroperitoneal fascia proxy (stiffness unknown)", "modulus_kPa": null },
+      { "id": "spleen", "parent": "middle_trunk", "mass_kg": 0.180, "parent_mass_kg": 12.2475, "source": "ICRP 89 (2002)", "attachment": "splenorenal/gastrosplenic ligament proxy (stiffness unknown)", "modulus_kPa": null }
+    ]
+  },
+  "unity_webgl_runtime": {
+    "status": "NOT_RUNTIME_TESTED_IN_BROWSER",
+    "benchmark_script": "Human001WebGLBenchmark.cs (v0.2.1)",
+    "ccd_constraint": "Primitive colliders only (Sphere/Capsule/Box); MeshCollider unsupported for CCD.",
+    "threading_note": "Classic WebGL single-threaded WASM; Unity 6 WASM threads require COOP: same-origin + COEP: require-corp HTTP headers.",
+    "determinism_note": "Cross-browser determinism NOT guaranteed."
+  },
+  "runpod_b0_status": {
+    "status": "PREPARED_NOT_LAUNCHED",
+    "script": "runpod_b0_warp_fem.py",
+    "credits_spent_usd": 0.0
+  }
+}

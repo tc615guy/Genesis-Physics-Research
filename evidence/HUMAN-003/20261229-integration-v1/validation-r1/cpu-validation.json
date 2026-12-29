@@ -1,0 +1,90 @@
+[
+  {
+    "id": "candidate-default-r4",
+    "complete_cases": 9,
+    "status": "ABORTED",
+    "failure": "abort at substep 262, invalid count 8.0, Jmin 0.06008294224739075",
+    "active": "warp_xpbd_snh-16-120-0.csv",
+    "minJ_completed": 0.49711883068084717,
+    "worst_energy": 3.7104033078917236,
+    "worst_hertz": 0.7166686461523986,
+    "worst_sls": 0.1918345425096173
+  },
+  {
+    "id": "candidate-r1",
+    "complete_cases": 8,
+    "status": "ABORTED",
+    "failure": "abort at substep 113, invalid count 20.0, Jmin 0.04173219949007034",
+    "active": "warp_xpbd_snh-16-120-0.csv",
+    "minJ_completed": 0.19418656826019287,
+    "worst_energy": 80.65381324624187,
+    "worst_hertz": 0.9573570285851366,
+    "worst_sls": 0.19157665995308615
+  },
+  {
+    "id": "candidate-r2",
+    "complete_cases": 8,
+    "status": "ABORTED",
+    "failure": "abort at substep 274, invalid count 9.0, Jmin 0.05119604617357254",
+    "active": "warp_xpbd_snh-16-120-0.csv",
+    "minJ_completed": 0.3912723660469055,
+    "worst_energy": 19.303953075065138,
+    "worst_hertz": 0.8973895168437759,
+    "worst_sls": 0.191940507247232
+  },
+  {
+    "id": "candidate-r3",
+    "complete_cases": 8,
+    "status": "ABORTED",
+    "failure": "abort at substep 262, invalid count 8.0, Jmin 0.06008294224739075",
+    "active": "warp_xpbd_snh-16-120-0.csv",
+    "minJ_completed": 0.49711883068084717,
+    "worst_energy": 3.7104033078917236,
+    "worst_hertz": 0.7166686461523986,
+    "worst_sls": 0.1918345425096173
+  },
+  {
+    "id": "candidate-r4",
+    "complete_cases": 16,
+    "status": "COMPLETED_DIAGNOSTICS_ONLY",
+    "failure": null,
+    "active": null,
+    "minJ_completed": 0.5443770885467529,
+    "worst_energy": 0.27439962617250263,
+    "worst_hertz": 0.7166686461523986,
+    "worst_sls": 0.19148370967969508
+  },
+  {
+    "id": "candidate-r5",
+    "complete_cases": 16,
+    "status": "COMPLETED_DIAGNOSTICS_ONLY",
+    "failure": null,
+    "active": null,
+    "minJ_completed": 0.4404977262020111,
+    "worst_energy": 3.028062129544428,
+    "worst_hertz": 0.7169572522781615,
+    "worst_sls": 0.19212479904235913
+  },
+  {
+    "id": "candidate-r5-repeat",
+    "complete_cases": 16,
+    "status": "COMPLETED_DIAGNOSTICS_ONLY",
+    "failure": null,
+    "active": null,
+    "minJ_completed": 0.4404977262020111,
+    "worst_energy": 3.028062129544428,
+    "worst_hertz": 0.7169572522781615,
+    "worst_sls": 0.19212479904235913
+  },
+  {
+    "id": "candidate-r5-tree",
+    "complete_cases": 13,
+    "status": "IN_PROGRESS",
+    "failure": null,
+    "active": "warp_xpbd_snh-10-240-0.csv",
+    "minJ_completed": 0.4404977262020111,
+    "worst_energy": 3.028062129544428,
+    "worst_hertz": 0.7169572522781615,
+    "worst_sls": 0.19212479904235913
+  }
+]

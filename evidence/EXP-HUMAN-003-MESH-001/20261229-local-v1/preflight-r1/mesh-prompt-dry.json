@@ -1,0 +1,13 @@
+{
+  "program": "PROJECT HUMAN-001",
+  "workstream": "Replicate Single-Human Pilot",
+  "model_version": "VERIFY_OWNER/MODEL:VERSION_HASH_IN_REPLICATE_CONSOLE",
+  "inputs": {
+    "prompt": "One photorealistic adult male reference character, neutral expression, short hair, balanced natural proportions for a 1.75 metre 75 kg adult. Symmetrical A-pose, arms 35 degrees away from torso, elbows extended, open hands with separated fingers, head forward, feet flat parallel 20 cm apart, visible gaps at armpits and inner thighs. Close fitting opaque neutral grey athletic shirt and compression shorts, barefoot, realistic skin texture, single closed continuous shell ready for retopology and rigging. No loose accessories, no pedestal, no background geometry, no props or logos."
+  },
+  "max_cost_usd_cap": 5.0,
+  "payload_sha256": "56e92436ffedd59064403ce53035ebec093b4b4dcedda541b4acde84d6da9248",
+  "mandatory_post_gate": "blender --background human001_ref_male.blend --python research/HUMAN-001/human001_blender_qa.py -- --mesh ExteriorBody --armature HumanRig --organs OrganGroup --out qa_report.json",
+  "status": "DRY_RUN_NOT_SUBMITTED",
+  "credits_spent_usd": 0.0
+}

@@ -1,0 +1,46 @@
+{
+  "program": "PROJECT HUMAN-003",
+  "benchmark": "H3-B0",
+  "status": "REFERENCE_ONLY_CPU_STDLIB",
+  "script_sha256": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417",
+  "reference": {
+    "geometry_m": [
+      0.06,
+      0.06,
+      0.025
+    ],
+    "indenter_radius_m": 0.008,
+    "max_depth_m": 0.005,
+    "homogeneous_E_pa": 30000.0,
+    "homogeneous_nu": 0.45,
+    "hertz_peak_force_N": 1.5861,
+    "hertz_work_exact_J": 0.00317219,
+    "hertz_work_trapz_J": 0.00317222,
+    "hertz_work_rel_err": 7.699871069818562e-06,
+    "contact_radius_over_thickness": 0.253,
+    "thin_layer_stiffening_est_kappa": 1.1936,
+    "thin_layer_expected_force_N": 1.8931,
+    "layered_series_effective_E_pa": 9077.16,
+    "sls_relaxation_check": [
+      {
+        "dt_s": 0.008333,
+        "steps": 72,
+        "max_abs_err": 1.1102230246251565e-16
+      },
+      {
+        "dt_s": 0.004167,
+        "steps": 144,
+        "max_abs_err": 1.1102230246251565e-16
+      },
+      {
+        "dt_s": 0.002083,
+        "steps": 288,
+        "max_abs_err": 2.220446049250313e-16
+      }
+    ],
+    "sls_ratio_at_0_12s": 0.810364,
+    "sls_ratio_at_0_60s": 0.702021,
+    "note": "Exact closed-form reference; finite-thickness backing stiffens block relative to infinite half-space Hertz."
+  },
+  "credits_spent_usd": 0.0
+}

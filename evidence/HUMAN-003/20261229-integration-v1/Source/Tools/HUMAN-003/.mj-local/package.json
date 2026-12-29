@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@mujoco/mujoco": "^4.2.0"
+  }
+}

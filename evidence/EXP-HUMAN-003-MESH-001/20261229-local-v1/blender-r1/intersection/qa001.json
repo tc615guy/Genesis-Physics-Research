@@ -1,0 +1,77 @@
+{
+  "program": "PROJECT HUMAN-001",
+  "version": "0.2.0",
+  "passed": 6,
+  "failed": 0,
+  "gate_result": "PASS",
+  "checks": [
+    {
+      "check_id": "QA-01-SCALE",
+      "status": "PASS",
+      "value": {
+        "height_m": 1.75,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_z_m": 0.0
+      },
+      "expected": "height 1.75+/-0.02 m, scale (1,1,1)",
+      "notes": "Blender Z-up SI meters assumed; apply transforms before export."
+    },
+    {
+      "check_id": "QA-02-TOPOLOGY",
+      "status": "PASS",
+      "value": {
+        "tris": 24,
+        "nan_verts": 0,
+        "degen_tris": 0,
+        "non_manifold_edges": 0
+      },
+      "expected": "0 NaN, 0 degen, 0 non-manifold, tris <= 35000",
+      "notes": "Strict manifoldness required before tetrahedralizing for RunPod FEM."
+    },
+    {
+      "check_id": "QA-05-SKINNING",
+      "status": "PASS",
+      "value": {
+        "unbound": 0,
+        "bad_weight_sum": 0,
+        "over_4_influences": 0
+      },
+      "expected": "0 unbound, sum==1.0+/-1e-4, <=4 influences/vert",
+      "notes": "Unity WebGL GPU skinning caps default influences at 4 bones/vertex."
+    },
+    {
+      "check_id": "QA-03-RIG",
+      "status": "PASS",
+      "value": {
+        "bone_count": 16,
+        "missing_bones": [],
+        "negative_scale": false
+      },
+      "expected": "All 16 canonical ISB bones present, positive scale",
+      "notes": "Exact names must match Human001WebGLBenchmark.cs & de Leva (1996) hierarchy."
+    },
+    {
+      "check_id": "QA-04-JOINT-SYMMETRY",
+      "status": "PASS",
+      "value": {
+        "hip_symmetry_err_mm": 0.0
+      },
+      "expected": "<= 15.0 mm L/R asymmetry (provisional)",
+      "notes": "Verifies bilateral joint center alignment before physics setup."
+    },
+    {
+      "check_id": "QA-06-ORGANS",
+      "status": "PASS",
+      "value": {
+        "organ_tris": 12,
+        "outside_exterior_bbox": []
+      },
+      "expected": "0 outside exterior bounds, organ tris <= 10000",
+      "notes": "Basic bbox check; follow with signed-distance raycast inside thoracic/cranial cavities."
+    }
+  ]
+}

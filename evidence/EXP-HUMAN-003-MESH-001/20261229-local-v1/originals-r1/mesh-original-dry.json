@@ -1,0 +1,13 @@
+{
+  "program": "PROJECT HUMAN-001",
+  "workstream": "Replicate Single-Human Pilot",
+  "model_version": "VERIFY_OWNER/MODEL:VERSION_HASH_IN_REPLICATE_CONSOLE",
+  "inputs": {
+    "prompt": "Anatomically proportioned adult male human, neutral standing A-pose, symmetrical arms slightly away from torso, feet shoulder-width flat on ground, short hair, clean surface topology, neutral lighting, no props, no environment"
+  },
+  "max_cost_usd_cap": 5.0,
+  "payload_sha256": "5d662b350e6f95cf129a3fd3101aeb615d42f7d7db0107b7f5e634c2a93dcbcc",
+  "mandatory_post_gate": "blender --background human001_ref_male.blend --python research/HUMAN-001/human001_blender_qa.py -- --mesh ExteriorBody --armature HumanRig --organs OrganGroup --out qa_report.json",
+  "status": "DRY_RUN_NOT_SUBMITTED",
+  "credits_spent_usd": 0.0
+}

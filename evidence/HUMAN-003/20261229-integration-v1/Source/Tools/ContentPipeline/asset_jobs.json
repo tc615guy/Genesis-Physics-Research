@@ -1,0 +1,63 @@
+{
+  "estimated_budget_usd": 8.5,
+  "notes": "Each Hunyuan job requests one isolated PBR object. Generated GLBs require RunPod/Blender optimization and visual approval before Unity import.",
+  "jobs": [
+    {
+      "id": "whiskey-bottle",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Single photorealistic unlabeled vintage amber whiskey bottle, thick imperfect glass, cork stopper, subtle fingerprints and bar wear, isolated object, centered, real-world scale", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "beer-bottle",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Single photorealistic unlabeled green long-neck beer bottle, thick glass, condensation and scuffs, isolated object, centered, real-world scale", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "bar-tumbler",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Single photorealistic heavy-bottomed bar tumbler, imperfect clear glass with tiny scratches and fingerprints, empty, isolated object, centered, real-world scale", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "pool-cue",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Single photorealistic worn maple pool cue, dark leather grip, chalked tip, nicks from years of bar use, straight isolated object, centered, real-world scale", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "bar-knife",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Single realistic utilitarian bar paring knife, scratched stainless blade and worn riveted dark wood handle, isolated object, centered, real-world scale", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "brass-knuckles",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Single photorealistic old solid brass knuckle-duster, tarnish, oxidized recesses, fingerprints and edge wear, isolated object, centered, real-world scale", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "dartboard",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Single photorealistic traditional sisal dartboard without logos or readable words, embedded staple wires, puncture wear, isolated object, centered, real-world scale", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "booth-cushion",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Single removable vintage bar booth seat cushion, cracked oxblood leather, torn corner exposing yellow upholstery foam, stained and heavily worn, isolated object, centered, real-world scale", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "toilet-seat",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Single realistic old removable commercial restroom toilet seat with hinges, off-white molded material, scratches and age discoloration, isolated object, centered, real-world scale", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "human-source",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": { "prompt": "Photorealistic neutral adult male full body base mesh, anatomically plausible proportions, symmetric A-pose, feet planted, simple fitted gray shorts, no logos, no hair cards, isolated single character", "enable_pbr": true, "generate_type": "Normal" }
+    },
+    {
+      "id": "human-rig",
+      "model": "uthana/create-character-v1",
+      "depends_on": "human-source",
+      "dependency_field": "character_file",
+      "input": { "auto_rig": true, "front_facing": true }
+    }
+  ]
+}

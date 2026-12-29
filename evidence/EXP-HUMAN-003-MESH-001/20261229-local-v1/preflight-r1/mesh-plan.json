@@ -1,0 +1,22 @@
+{
+  "experiment": "EXP-HUMAN-003-MESH-001",
+  "request_sha256": "f694e84f419a2058cc230e4beaa4c5b7b47be551204ebb2aa8d299b152154b6f",
+  "jobs": [
+    {
+      "id": "human003-reference",
+      "model": "tencent/hunyuan-3d-3.6",
+      "input": {
+        "enable_pbr": true,
+        "generate_type": "Normal",
+        "face_count": 40000,
+        "prompt": "One photorealistic adult male reference character, neutral expression, short hair, balanced natural proportions for a 1.75 metre 75 kg adult. Symmetrical A-pose, arms 35 degrees away from torso, elbows extended, open hands with separated fingers, head forward, feet flat parallel 20 cm apart, visible gaps at armpits and inner thighs. Close fitting opaque neutral grey athletic shirt and compression shorts, barefoot, realistic skin texture, single closed continuous shell ready for retopology and rigging. No loose accessories, no pedestal, no background geometry, no props or logos."
+      }
+    }
+  ],
+  "max_cost_usd": 5,
+  "seed": null,
+  "input_image_sha256": null,
+  "authorized": false,
+  "model_version": null,
+  "postprocessing": "Local retopology, canonical rig, alignment and all eight gates. No auto-accept."
+}

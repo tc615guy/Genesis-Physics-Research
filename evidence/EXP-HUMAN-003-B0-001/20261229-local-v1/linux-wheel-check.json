@@ -1,0 +1,12 @@
+﻿[
+    {
+        "File":  "numpy-2.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "Size":  16399483,
+        "SHA256":  "9C1737987E8EC612B39A357447E3A6A4D5DBB385B05AA234EA913B2DACD3ECF4"
+    },
+    {
+        "File":  "warp_lang-1.20.1-py3-none-manylinux_2_28_x86_64.whl",
+        "Size":  150155260,
+        "SHA256":  "6B04A0F2BDBA5A6EC3DAC2339A5ED3B54EE5339DAF14713D9A56CA667C2B0D72"
+    }
+]

@@ -1,0 +1,138 @@
+{
+  "utc_epoch": 1798576464.0741067,
+  "guard_scenarios": [
+    {
+      "test": "EXP-HUMAN-003-B0-001 no approval",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-B0-001 cross-approval",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-B0-001 exact ceiling",
+      "allowed": true,
+      "expected_allowed": true
+    },
+    {
+      "test": "EXP-HUMAN-003-B0-001 extra fee",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-B0-001 negative",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-B0-001 zero",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-B0-001 non-finite",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-B0-001 infinite",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-MESH-001 no approval",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-MESH-001 cross-approval",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-MESH-001 exact ceiling",
+      "allowed": true,
+      "expected_allowed": true
+    },
+    {
+      "test": "EXP-HUMAN-003-MESH-001 extra fee",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-MESH-001 negative",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-MESH-001 zero",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-MESH-001 non-finite",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "EXP-HUMAN-003-MESH-001 infinite",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "unbounded termination",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "empty GPU worker environment",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "otherwise complete without approval",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "synthetic valid quote",
+      "allowed": true,
+      "expected_allowed": true
+    },
+    {
+      "test": "insufficient lifetime",
+      "allowed": false,
+      "expected_allowed": false
+    },
+    {
+      "test": "wrong code hash",
+      "allowed": false,
+      "expected_allowed": false
+    }
+  ],
+  "staged_validation_pass_count": 23,
+  "one_exterior_job": true,
+  "live_pilot_approved": false,
+  "cloud_api_calls": 0,
+  "actual_cost_usd": 0,
+  "key_names_present": {
+    "RUNPOD_API_KEY": false,
+    "REPLICATE_API_TOKEN": false
+  },
+  "linux_container_tested": false,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26300-SP0",
+  "context_sha256": {
+    "Containerfile": "583e02dded5b7b88ba70496fdf303988ec22c18e56e76ab6221a839946ab2774",
+    "gpu_entry.py": "f908fc196f4fb7d71fccdf07f4f4c59e243109fdfe9a45c16cebf04b9faf285a",
+    "pilot_guards.py": "4c6fa9b720a79a196281edbfd182d85243cadd18508d1077652b5a4a42afaed6",
+    "requirements-linux.txt": "8ae472cbbc8a93d528878b1ac9fdca41f0b6b83a480b6f7e51a9f2157f50c4c0",
+    "warp_candidate.py": "4c9bc90dd866112f1b7608a1a882c619c013b44fc54e42ce113f5eb3a32ef152",
+    "research/HUMAN-001/HUMAN-001-SPEC.v0.2.json": "8919e2fca0f788550fa260d3974aba9d091db6fe8baaa25037a44a4cc0be7a73",
+    "research/HUMAN-003/HUMAN-003-SPEC.json": "517222a6c4f1c9b6f060894b02bcf462bfa4498528afeee9012cf5e02810cbca",
+    "research/HUMAN-003/runpod_h3_b0_deformable_bench.py": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417",
+    "research/HUMAN-003/validate_human003.py": "1a72f4739941b75f8a6e62dc2de977ee5fd41280bd5fecf73dba5fab142dc1be"
+  }
+}
