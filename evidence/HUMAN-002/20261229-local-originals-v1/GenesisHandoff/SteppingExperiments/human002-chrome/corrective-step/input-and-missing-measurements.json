@@ -1,0 +1,50 @@
+{
+  "configured_impulse_Ns": 25,
+  "input_provenance": "current source",
+  "configured_direction": [
+    0,
+    0,
+    1
+  ],
+  "configured_nominal_time_s": 2,
+  "actual_impulse_and_time": null,
+  "measured_initial_sample": {
+    "t": 0.008333333767950535,
+    "height": 1.0520000457763672,
+    "margin": -1,
+    "kineticJ": 0,
+    "estimatedPositiveWorkJ": 0,
+    "maxDriveTorqueNm": 7.762905597686768,
+    "com": {
+      "x": 0,
+      "y": 1.051031231880188,
+      "z": 0.0015070013469085097
+    },
+    "velocity": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "leftContact": false,
+    "rightContact": false,
+    "landedSteps": 0
+  },
+  "availability": {
+    "COM_position_and_velocity": "RECORDED: actual samples, about 20 Hz, before applying that step's joint drive targets.",
+    "XCoM": "NOT EXPORTED at runtime. Derived separately from recorded COM/velocity using source formula; no fabricated observations.",
+    "support_polygon_vertices": "MISSING: scalar margin alone cannot reconstruct the polygon.",
+    "foot_contact_history": "RECORDED: sampled leftContact/rightContact booleans, with 2.1 fixed-step contact retention; no force or load distribution.",
+    "planned_foot_placement": "MISSING: stepOrigin, stepTarget and chosen swing side were not serialized.",
+    "actual_foot_placement_and_trajectory": "MISSING: no per-foot coordinates or velocities.",
+    "swing_clearance": "AGGREGATE ONLY in final Editor/Chrome: maxSwingClearance; older runs lack it. Foot-center height above step-start foot center, not minimum sole-ground clearance.",
+    "liftoff_touchdown_events": "MISSING exact events. Sampled contact changes exported as time brackets only; not accepted as physical liftoff/touchdown.",
+    "stance_leg_and_pelvis_orientation": "MISSING time series. Pelvis height and max relative joint angle aggregate only.",
+    "joint_drive_targets_stiffness_damping_limits": "MISSING runtime per-joint histories. Current configured values and exact target/activation code included.",
+    "actuator_torque": "RECORDED aggregate model estimate of maximum absolute drive torque per sampled tick, plus trial maximum. Not actual measured actuator torque; no per-joint trace.",
+    "mechanical_work": "RECORDED accumulated estimated positive drive work; negative work and metabolism absent. Kinetic energy sampled.",
+    "controller_state_transitions": "MISSING timestamps/state history. Trial name, attemptedSteps and landedSteps totals retained; landedSteps sampled. Trigger/timeout logic in source.",
+    "physics_settings": "CONFIGURATION evidence from source/scene; runtime metadata contains platform and Unity version but not settings.",
+    "impulse": "CONFIGURED input evidenced by current source or historical report; realized input not measured."
+  },
+  "warning": null
+}

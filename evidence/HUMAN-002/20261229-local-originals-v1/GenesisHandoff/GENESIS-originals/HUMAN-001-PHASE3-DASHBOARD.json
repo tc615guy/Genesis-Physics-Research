@@ -1,0 +1,159 @@
+{
+  "schema": "ragdolls.phase3_dashboard.v0_3",
+  "program": "PROJECT HUMAN-001",
+  "phase": 3,
+  "title": "Execution Readiness Dashboard",
+  "date": "2026-12-28",
+  "credits_spent_usd": {
+    "runpod": 0.0,
+    "replicate": 0.0
+  },
+  "environment_audit": {
+    "ragdolls_unity_project_accessible": false,
+    "unity_editor_installed": false,
+    "csharp_compiler_installed": false,
+    "blender_installed": false,
+    "nvidia_gpu_present": false,
+    "replicate_api_token_present": false,
+    "runpod_api_token_present": false
+  },
+  "allowed_statuses": ["PREPARED", "EXECUTED", "PASSED", "FAILED", "BLOCKED", "UNVERIFIED"],
+  "items": [
+    {
+      "id": "P3-ENV-01",
+      "workstream": "Environment Audit",
+      "item": "Local workspace & tool availability inspection",
+      "status": "PASSED",
+      "executed": true,
+      "evidence": "ls / find / which checks returned: unity/Unity/blender/dotnet/mcs/csc/mono/nvidia-smi NOT_FOUND; NO_EXTERNAL_PIPELINE_ENV_VARS; numpy/warp/requests/replicate/bpy all False."
+    },
+    {
+      "id": "P3-VAL-01",
+      "workstream": "Spec & Math Baseline",
+      "item": "HUMAN-001-VALIDATION-v0.2.py (de Leva Table 4 100.00% exact + analytical checks)",
+      "status": "PASSED",
+      "executed": true,
+      "evidence": "Phase 2 execution output: total_checks=12, passed=11, failed=0, warnings_unresolved=1 (JOINT-002-V2 intentionally TBD_from_primary_table); total_pct=100.0, residual_pct=0.0."
+    },
+    {
+      "id": "P3-SCRIPT-01",
+      "workstream": "Local Tooling",
+      "item": "Phase 3 Python scripts syntax compile (py_compile)",
+      "status": "PASSED",
+      "executed": true,
+      "evidence": "Command exited 0: PY_COMPILE_P3: OK (validate_webgl_telemetry.py, validate_b0_report.py, replicate_single_human_job.py)."
+    },
+    {
+      "id": "P3-WGL-SELFTEST",
+      "workstream": "Unity WebGL",
+      "item": "validate_webgl_telemetry.py --self-test (synthetic fixture logic ONLY)",
+      "status": "PASSED",
+      "executed": true,
+      "evidence": "Command exited 0: passed=17, failed=0, gate_result=PASS, source_platform=SYNTHETIC_UNIT_TEST_FIXTURE_NOT_WEBGL."
+    },
+    {
+      "id": "P3-B0-SELFTEST",
+      "workstream": "RunPod B0",
+      "item": "validate_b0_report.py --self-test (synthetic fixture logic ONLY)",
+      "status": "PASSED",
+      "executed": true,
+      "evidence": "Command exited 0: passed=14, failed=0, gate_result=PASS, warning=SELF_TEST_ONLY."
+    },
+    {
+      "id": "P3-B0-DRYRUN",
+      "workstream": "RunPod B0",
+      "item": "runpod_b0_warp_fem.py --dry-run",
+      "status": "PASSED",
+      "executed": true,
+      "evidence": "Command exited 0: status=DRY_RUN_NOT_EXECUTED, script_sha256=e21e954d8d80d81b0bba7cc1814d794cbc9e67f7c66a7a18042385ee52d4c125, credits_spent_usd=0.0."
+    },
+    {
+      "id": "P3-REP-DRYRUN",
+      "workstream": "Replicate",
+      "item": "replicate_single_human_job.py --dry-run",
+      "status": "PASSED",
+      "executed": true,
+      "evidence": "Command exited 0: status=DRY_RUN_NOT_SUBMITTED, payload_sha256=5d662b350e6f95cf129a3fd3101aeb615d42f7d7db0107b7f5e634c2a93dcbcc, credits_spent_usd=0.0."
+    },
+    {
+      "id": "P3-REP-QAGATE",
+      "workstream": "Replicate",
+      "item": "replicate_single_human_job.py --verify-qa FAIL/PASS gating check",
+      "status": "PASSED",
+      "executed": true,
+      "evidence": "Command exited 0: QA_GATE_FAIL: rc=1 accepted=False; QA_GATE_PASS: rc=0 accepted=True; QA_GATE_CHECK: OK."
+    },
+    {
+      "id": "P3-WGL-BUILD-SCRIPT",
+      "workstream": "Unity WebGL",
+      "item": "Human001WebGLBuild.cs + HUMAN-001-UNITY-BUILD-RUN.md",
+      "status": "PREPARED",
+      "executed": false,
+      "evidence": "Files written under research/HUMAN-001/. Not yet compiled in Unity Editor."
+    },
+    {
+      "id": "P3-WGL-COMPILE",
+      "workstream": "Unity WebGL",
+      "item": "Compile Human001WebGLBenchmark.cs & Human001WebGLBuild.cs in Ragdolls Unity project",
+      "status": "BLOCKED",
+      "executed": false,
+      "evidence": "Blocked: Ragdolls Unity project, Unity Editor, and C# compiler (dotnet/mcs/csc/mono) are not accessible in this container."
+    },
+    {
+      "id": "P3-WGL-RUNTIME",
+      "workstream": "Unity WebGL",
+      "item": "Browser WebGL runtime execution (Chrome / Firefox / Safari)",
+      "status": "UNVERIFIED",
+      "executed": false,
+      "evidence": "No WebGL build has been executed in any browser. No compatibility or FPS claims permitted."
+    },
+    {
+      "id": "P3-B0-RUNPOD",
+      "workstream": "RunPod B0",
+      "item": "Live CUDA GPU execution of runpod_b0_warp_fem.py ($1-$2 cap)",
+      "status": "BLOCKED",
+      "executed": false,
+      "evidence": "Blocked: No NVIDIA GPU / RunPod credentials here and awaiting explicit user authorization to spend credits."
+    },
+    {
+      "id": "P3-B0-PERF",
+      "workstream": "RunPod B0",
+      "item": "Measured GPU throughput, VRAM peak, and actual billed cost",
+      "status": "UNVERIFIED",
+      "executed": false,
+      "evidence": "Requires live RunPod B0 report (b0_benchmark_report.json) and b0_gpu_info.csv."
+    },
+    {
+      "id": "P3-REP-GEN",
+      "workstream": "Replicate",
+      "item": "Single-human paid generation ($3-$5 pilot cap)",
+      "status": "BLOCKED",
+      "executed": false,
+      "evidence": "Blocked: REPLICATE_API_TOKEN absent, live model slug/version hash unverified in console, and awaiting explicit spend authorization."
+    },
+    {
+      "id": "P3-BLENDER-QA",
+      "workstream": "Blender QA",
+      "item": "Execute human001_blender_qa.py on reference 1.75 m .blend human",
+      "status": "BLOCKED",
+      "executed": false,
+      "evidence": "Blocked: Blender not installed in this container and no reference .glb/.blend mesh exists yet."
+    },
+    {
+      "id": "P3-JOINT-COEFFS",
+      "workstream": "Biomechanics Spec",
+      "item": "Riener & Edrich (1999) Table 1 lower-limb double-exp numeric constants",
+      "status": "UNVERIFIED",
+      "executed": false,
+      "evidence": "Explicitly retained as TBD_from_primary_table (JOINT-002-V2 WARNING_UNRESOLVED)."
+    }
+  ],
+  "counts_by_status": {
+    "PREPARED": 1,
+    "EXECUTED": 8,
+    "PASSED": 8,
+    "FAILED": 0,
+    "BLOCKED": 4,
+    "UNVERIFIED": 3
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "foot": "leftContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      0.008333333767950535,
+      0.05000000074505806
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      0.008333333767950535,
+      0.05000000074505806
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": true,
+    "contact_after": false,
+    "time_bracket_s": [
+      3.200014352798462,
+      3.2500150203704834
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      3.7500216960906982,
+      3.8000223636627197
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  }
+]

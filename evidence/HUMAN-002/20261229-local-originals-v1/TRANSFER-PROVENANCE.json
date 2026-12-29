@@ -1,0 +1,611 @@
+[
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/all-trials-summary.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/all-trials-summary.json",
+    "source_sha256": "0a39346783881f4d92db2ef3a78c520fa50ea32b8016587b609725788c9e848d",
+    "uploaded_sha256": "0a39346783881f4d92db2ef3a78c520fa50ea32b8016587b609725788c9e848d",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-HUMAN002-HANDOFF.md",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-HUMAN002-HANDOFF.md",
+    "source_sha256": "c5429654efd4c3c472160d87ba8aa1d846a15f704e82f4a93e690b569756cb80",
+    "uploaded_sha256": "c5429654efd4c3c472160d87ba8aa1d846a15f704e82f4a93e690b569756cb80",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/MANIFEST-SHA256.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/MANIFEST-SHA256.json",
+    "source_sha256": "2a7515a5e731b4eaf8e423f2e89a7ee0c1da461266e0610833f389725300d544",
+    "uploaded_sha256": "2a7515a5e731b4eaf8e423f2e89a7ee0c1da461266e0610833f389725300d544",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/source-preservation.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/source-preservation.json",
+    "source_sha256": "5c3a311ac821ec6a9a38d260bc0bcde080e0af2eb6c980cb0715ab702d78106d",
+    "uploaded_sha256": "5c3a311ac821ec6a9a38d260bc0bcde080e0af2eb6c980cb0715ab702d78106d",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/verify_genesis_handoff.py",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/verify_genesis_handoff.py",
+    "source_sha256": "5b9c63c70154fe83f71d55d8130154f47a3c0ec5042a6309fbd67d83f2710f97",
+    "uploaded_sha256": "5b9c63c70154fe83f71d55d8130154f47a3c0ec5042a6309fbd67d83f2710f97",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Configuration/current-source-and-scene.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Configuration/current-source-and-scene.json",
+    "source_sha256": "3d9c8fea9d55080ee0a44a5b7da36ceff62eb9ea1f59b9a2aa6fb6a1917fd577",
+    "uploaded_sha256": "3d9c8fea9d55080ee0a44a5b7da36ceff62eb9ea1f59b9a2aa6fb6a1917fd577",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Configuration/measurement-availability.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Configuration/measurement-availability.json",
+    "source_sha256": "d499fa09a9a23ff30a63cf1bb8fa114475042578b7f4c4fdb8a5e8dd1a5212b2",
+    "uploaded_sha256": "d499fa09a9a23ff30a63cf1bb8fa114475042578b7f4c4fdb8a5e8dd1a5212b2",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-chrome-console.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-chrome-console.json",
+    "source_sha256": "b67fc3a7f8adcce8af2360726cd91fc3dfebb4a1af03c90e13a28fe1fdfc94a1",
+    "uploaded_sha256": "b67fc3a7f8adcce8af2360726cd91fc3dfebb4a1af03c90e13a28fe1fdfc94a1",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-chrome-standing.png",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-chrome-standing.png",
+    "source_sha256": "a272a7f8ccb8d801658c6532073536cf968c074327c12d2c639233523a471fa2",
+    "uploaded_sha256": "a272a7f8ccb8d801658c6532073536cf968c074327c12d2c639233523a471fa2",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-chrome.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-chrome.json",
+    "source_sha256": "0d7d01bc1a92f91d6d83b674fd636e5e0205591d5bf5d8e25bd6496b33dbe035",
+    "uploaded_sha256": "0d7d01bc1a92f91d6d83b674fd636e5e0205591d5bf5d8e25bd6496b33dbe035",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-chrome.png",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-chrome.png",
+    "source_sha256": "1b6f0a08c5ee34843d827ec0521691aff1ccbf590fc060bd3cab1c9fa4b370f8",
+    "uploaded_sha256": "1b6f0a08c5ee34843d827ec0521691aff1ccbf590fc060bd3cab1c9fa4b370f8",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-editor-45Ns.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-editor-45Ns.json",
+    "source_sha256": "ef21a62689c42e265f674ede7c60bc0ccf219de6d38720fdea3a1503c75db1b2",
+    "uploaded_sha256": "ef21a62689c42e265f674ede7c60bc0ccf219de6d38720fdea3a1503c75db1b2",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-editor-contact-fixed.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-editor-contact-fixed.json",
+    "source_sha256": "9cca3907f39517cc76ed321316776c60d828fcace53b01bba81946634d08413b",
+    "uploaded_sha256": "9cca3907f39517cc76ed321316776c60d828fcace53b01bba81946634d08413b",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-editor-initial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-editor-initial.json",
+    "source_sha256": "b887fa7e618fa046d6ff8d2367eeb42643259d446d3b4d2120c22c9383683c43",
+    "uploaded_sha256": "b887fa7e618fa046d6ff8d2367eeb42643259d446d3b4d2120c22c9383683c43",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-editor.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-editor.json",
+    "source_sha256": "b7af4c4974e84c6354211167b5d327db54a92e3d778f529ff31d4009211d5801",
+    "uploaded_sha256": "b7af4c4974e84c6354211167b5d327db54a92e3d778f529ff31d4009211d5801",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-editor.log",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-editor.redacted.log",
+    "source_sha256": "35aa9d6d9c9d8fbaf2dc2a97281fbd44eba39aeffbfee08be6efed8b8e1702eb",
+    "uploaded_sha256": "765cb9ce8556dd22d249eb15e7112c2ef096d5bc2d9fce60a7cec5ac7154a5d4",
+    "transfer": "redacted derivative; original retained locally"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/HUMAN002-EXECUTION.md",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/HUMAN002-EXECUTION.md",
+    "source_sha256": "f128c59e25c13375a638a5cde4b696a61ca815bbe18dd342648bac38a3a28366",
+    "uploaded_sha256": "f128c59e25c13375a638a5cde4b696a61ca815bbe18dd342648bac38a3a28366",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Evidence/human002-webgl-build.log",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Evidence/human002-webgl-build.redacted.log",
+    "source_sha256": "bef2069db03126c2b017713bc3c1f1301213c98849718c86e5c4b5facd6bc21f",
+    "uploaded_sha256": "a415c6c41eeb3687d54a83dc238e42a69dcda0a47087d69ec0f62a99e3c46eb9",
+    "transfer": "redacted derivative; original retained locally"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/HUMAN-001-EXPERIMENTS.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/HUMAN-001-EXPERIMENTS.json",
+    "source_sha256": "31de17cd6e906f4a4a74907c2d578676322d7c37dd28ecb78b294e47b2e5c463",
+    "uploaded_sha256": "31de17cd6e906f4a4a74907c2d578676322d7c37dd28ecb78b294e47b2e5c463",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/HUMAN-001-PHASE3-DASHBOARD.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/HUMAN-001-PHASE3-DASHBOARD.json",
+    "source_sha256": "5b7eaa18f5114aed41602a661cd88e6953fa62dfedf334ed98d20c282321d274",
+    "uploaded_sha256": "5b7eaa18f5114aed41602a661cd88e6953fa62dfedf334ed98d20c282321d274",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/HUMAN-001-SPEC.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/HUMAN-001-SPEC.json",
+    "source_sha256": "e5897cc64717d5b2b850b26fed5e2faa0a270807fcc1fb591c3b9bbfd68fcf84",
+    "uploaded_sha256": "e5897cc64717d5b2b850b26fed5e2faa0a270807fcc1fb591c3b9bbfd68fcf84",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/HUMAN-001-UNITY-BUILD-RUN.md",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/HUMAN-001-UNITY-BUILD-RUN.md",
+    "source_sha256": "cdfde429f8db234d77260896167990166f86434b93adc0029456739b13330d35",
+    "uploaded_sha256": "cdfde429f8db234d77260896167990166f86434b93adc0029456739b13330d35",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/HUMAN-001-VALIDATION-v0.2.py",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/HUMAN-001-VALIDATION-v0.2.py",
+    "source_sha256": "47e9ba6374f75f6e5e6cfa4a40e2c3f37231dbcaf7eb8fc5d45e9cf15e3afe09",
+    "uploaded_sha256": "47e9ba6374f75f6e5e6cfa4a40e2c3f37231dbcaf7eb8fc5d45e9cf15e3afe09",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/HUMAN-002-STATUS.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/HUMAN-002-STATUS.json",
+    "source_sha256": "593363e676d0d5448962ac88b0a879ea07f750ee535b367b55155a45e08487f6",
+    "uploaded_sha256": "593363e676d0d5448962ac88b0a879ea07f750ee535b367b55155a45e08487f6",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/HUMAN-002-STEPPING-DIAGNOSIS.md",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/HUMAN-002-STEPPING-DIAGNOSIS.md",
+    "source_sha256": "e71871b4abe3de90b8f5afbe9cadb9866dd87e838e9a5b9b234bb20a6805b800",
+    "uploaded_sha256": "e71871b4abe3de90b8f5afbe9cadb9866dd87e838e9a5b9b234bb20a6805b800",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/Human001WebGLBenchmark.cs",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/Human001WebGLBenchmark.cs",
+    "source_sha256": "df2fd6ffa17f14d9913d1473793e6c25b158aa658353f2ca9483463c8d1d15f4",
+    "uploaded_sha256": "df2fd6ffa17f14d9913d1473793e6c25b158aa658353f2ca9483463c8d1d15f4",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/Human001WebGLBuild.cs",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/Human001WebGLBuild.cs",
+    "source_sha256": "fd9116fc50cb0bac8e20ceaf56d18e58db87e762c0f1a3d9f20e833097d4e110",
+    "uploaded_sha256": "fd9116fc50cb0bac8e20ceaf56d18e58db87e762c0f1a3d9f20e833097d4e110",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/GENESIS-originals/validate_webgl_telemetry.py",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/GENESIS-originals/validate_webgl_telemetry.py",
+    "source_sha256": "c580496e797f146082f9535b93e1a9dca07b2878115b1b66136d9de44be91d98",
+    "uploaded_sha256": "c580496e797f146082f9535b93e1a9dca07b2878115b1b66136d9de44be91d98",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Packages/manifest.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Packages/manifest.json",
+    "source_sha256": "3e8a3019a7235239cc726d8535e85d5f510cc09f0ab3d4844ba84ce74fc3881d",
+    "uploaded_sha256": "3e8a3019a7235239cc726d8535e85d5f510cc09f0ab3d4844ba84ce74fc3881d",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Packages/packages-lock.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Packages/packages-lock.json",
+    "source_sha256": "dccfe7fd7ce0be613ea693f6bedd59d351d8a8f056a3b2cb708f5dda5d7f0cf2",
+    "uploaded_sha256": "dccfe7fd7ce0be613ea693f6bedd59d351d8a8f056a3b2cb708f5dda5d7f0cf2",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/ProjectSettings/DynamicsManager.asset",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/ProjectSettings/DynamicsManager.asset",
+    "source_sha256": "03fb1fdbeefbd287eb4f880e96821b142bd53b542175a35246c3c7e07cb1a439",
+    "uploaded_sha256": "03fb1fdbeefbd287eb4f880e96821b142bd53b542175a35246c3c7e07cb1a439",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/ProjectSettings/ProjectSettings.asset",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/ProjectSettings/ProjectSettings.asset",
+    "source_sha256": "cf3d03349f700762bc2c54de0865608effda752523efb633e5be94b2495ba3cc",
+    "uploaded_sha256": "cf3d03349f700762bc2c54de0865608effda752523efb633e5be94b2495ba3cc",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/ProjectSettings/ProjectVersion.txt",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/ProjectSettings/ProjectVersion.txt",
+    "source_sha256": "ae20ba5acb5f301326dbc63334f1ce9a837a1da36c4ed2f2d85079646468a166",
+    "uploaded_sha256": "ae20ba5acb5f301326dbc63334f1ce9a837a1da36c4ed2f2d85079646468a166",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/ProjectSettings/TimeManager.asset",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/ProjectSettings/TimeManager.asset",
+    "source_sha256": "bc989ce8e61e64a4441dc54b46bc971e64b5ee80e55e522241112cac107114e5",
+    "uploaded_sha256": "bc989ce8e61e64a4441dc54b46bc971e64b5ee80e55e522241112cac107114e5",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/Scripts/RagdollsBootstrap.cs",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/Scripts/RagdollsBootstrap.cs",
+    "source_sha256": "97d237f003ae937ec81235608e7de7a08fe478448ff51c5a83f0de3a16c6f5f0",
+    "uploaded_sha256": "97d237f003ae937ec81235608e7de7a08fe478448ff51c5a83f0de3a16c6f5f0",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/Scripts/RagdollsBootstrap.cs.meta",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/Scripts/RagdollsBootstrap.cs.meta",
+    "source_sha256": "05b71de0b06da2bb7234e6387f35f772d8ba41ef54a4fd15910237df4b099bd8",
+    "uploaded_sha256": "05b71de0b06da2bb7234e6387f35f772d8ba41ef54a4fd15910237df4b099bd8",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Editor/Human002Build.cs",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Editor/Human002Build.cs",
+    "source_sha256": "fe63b71d4342192ad1056fce6406bf5a5945a71d11f227981bca7d4fc85b2de2",
+    "uploaded_sha256": "fe63b71d4342192ad1056fce6406bf5a5945a71d11f227981bca7d4fc85b2de2",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Editor/Human002Build.cs.meta",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Editor/Human002Build.cs.meta",
+    "source_sha256": "7c7e9cbf742f5a533fa851cfef9e8f7a0a84af661bd4cd976f2019ab92e6b689",
+    "uploaded_sha256": "7c7e9cbf742f5a533fa851cfef9e8f7a0a84af661bd4cd976f2019ab92e6b689",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human001Telemetry.jslib",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human001Telemetry.jslib",
+    "source_sha256": "e02373c40bda62f914a8cae7e022d786beb3daf9c499088fea64cfcd9bed7b70",
+    "uploaded_sha256": "e02373c40bda62f914a8cae7e022d786beb3daf9c499088fea64cfcd9bed7b70",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human001Telemetry.jslib.meta",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human001Telemetry.jslib.meta",
+    "source_sha256": "09b32442a4f1c5c69d9e25c7b7aa1278b3470ebc1c936a616d1173e8ce975582",
+    "uploaded_sha256": "09b32442a4f1c5c69d9e25c7b7aa1278b3470ebc1c936a616d1173e8ce975582",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human001WebGLBenchmark.cs",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human001WebGLBenchmark.cs",
+    "source_sha256": "ca68f0deba7bd212bbd720b6d83e16b815d75deac87800592b58128c5c808997",
+    "uploaded_sha256": "ca68f0deba7bd212bbd720b6d83e16b815d75deac87800592b58128c5c808997",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human001WebGLBenchmark.cs.meta",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human001WebGLBenchmark.cs.meta",
+    "source_sha256": "9324a43b4d063b419d8a9c1dce68a91be8f926e4b01b1b3efb5c3acc507b6a9b",
+    "uploaded_sha256": "9324a43b4d063b419d8a9c1dce68a91be8f926e4b01b1b3efb5c3acc507b6a9b",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human002Balance.cs",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human002Balance.cs",
+    "source_sha256": "a33d2eae98fb7b2d572d6d0a7d3e86d1d93df65390bf5b5814fe3ac5e1394440",
+    "uploaded_sha256": "a33d2eae98fb7b2d572d6d0a7d3e86d1d93df65390bf5b5814fe3ac5e1394440",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human002Balance.cs.meta",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Runtime/Human002Balance.cs.meta",
+    "source_sha256": "6af85bf94d5052ab5bd0ea7c9686b44b1c75e321e315d5be4c26531fa20c4493",
+    "uploaded_sha256": "6af85bf94d5052ab5bd0ea7c9686b44b1c75e321e315d5be4c26531fa20c4493",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Scenes/HUMAN002_BalanceLab.unity",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Scenes/HUMAN002_BalanceLab.unity",
+    "source_sha256": "1c9c845dd3bc2d7c69cbec4dcb7b42ff122d29529c85d9af99f31c80f9a625ba",
+    "uploaded_sha256": "1c9c845dd3bc2d7c69cbec4dcb7b42ff122d29529c85d9af99f31c80f9a625ba",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Assets/HUMAN-001/Scenes/HUMAN002_BalanceLab.unity.meta",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Assets/HUMAN-001/Scenes/HUMAN002_BalanceLab.unity.meta",
+    "source_sha256": "ab7f37a2165435a1e2196711efc2c70093c5c1e9dbff72396d555e89a3e0e86f",
+    "uploaded_sha256": "ab7f37a2165435a1e2196711efc2c70093c5c1e9dbff72396d555e89a3e0e86f",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/Source/Tools/HUMAN-001/human002-browser.cjs",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/Source/Tools/HUMAN-001/human002-browser.cjs",
+    "source_sha256": "d006d2c053d4b37852fc19beef802b62909b02ed6145ab2ee64f46e14d088b1d",
+    "uploaded_sha256": "d006d2c053d4b37852fc19beef802b62909b02ed6145ab2ee64f46e14d088b1d",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-chrome/corrective-step/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-chrome/corrective-step/input-and-missing-measurements.json",
+    "source_sha256": "bc2a80e11e6e76a379ca3e1897a75df30218d9dbca83e6269daf008fb46b7fd3",
+    "uploaded_sha256": "bc2a80e11e6e76a379ca3e1897a75df30218d9dbca83e6269daf008fb46b7fd3",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-chrome/corrective-step/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-chrome/corrective-step/recorded-and-derived-timeseries.csv",
+    "source_sha256": "ebfdc0a3e31fe0f89b1ea16edf08a6e3d95ee32d6b46d85bc7765c373118c843",
+    "uploaded_sha256": "ebfdc0a3e31fe0f89b1ea16edf08a6e3d95ee32d6b46d85bc7765c373118c843",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-chrome/corrective-step/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-chrome/corrective-step/recorded-trial.json",
+    "source_sha256": "96d7f71f9a2197b4fb650ffcc3861935db3b124b9e7079dd2a650b8d00955c83",
+    "uploaded_sha256": "96d7f71f9a2197b4fb650ffcc3861935db3b124b9e7079dd2a650b8d00955c83",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-chrome/corrective-step/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-chrome/corrective-step/sampled-contact-transitions.json",
+    "source_sha256": "f10ae2c0c3d111525e476de38417c278b46b90fd25f24e6e6d6f935eb2fc30a9",
+    "uploaded_sha256": "f10ae2c0c3d111525e476de38417c278b46b90fd25f24e6e6d6f935eb2fc30a9",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-chrome/unrecoverable-shove/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-chrome/unrecoverable-shove/input-and-missing-measurements.json",
+    "source_sha256": "06a2062cbd934389932e74c187117c3c248ab86efb7b6db0ea89105cd83f6d42",
+    "uploaded_sha256": "06a2062cbd934389932e74c187117c3c248ab86efb7b6db0ea89105cd83f6d42",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-chrome/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-chrome/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "source_sha256": "cf20ce919a91a71ac57acedeb1840c04aebdcc5a4e03bb4a233fad6e3a2a9752",
+    "uploaded_sha256": "cf20ce919a91a71ac57acedeb1840c04aebdcc5a4e03bb4a233fad6e3a2a9752",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-chrome/unrecoverable-shove/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-chrome/unrecoverable-shove/recorded-trial.json",
+    "source_sha256": "bb71343df89b2258a2337c3feaa814cc190b5dd47dbd360847ba61ace6fe546f",
+    "uploaded_sha256": "bb71343df89b2258a2337c3feaa814cc190b5dd47dbd360847ba61ace6fe546f",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-chrome/unrecoverable-shove/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-chrome/unrecoverable-shove/sampled-contact-transitions.json",
+    "source_sha256": "c6880fd67424394a9db46667190fcf7a07fa812eed228f3e27274050f59c2605",
+    "uploaded_sha256": "c6880fd67424394a9db46667190fcf7a07fa812eed228f3e27274050f59c2605",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor/corrective-step/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor/corrective-step/input-and-missing-measurements.json",
+    "source_sha256": "587d35f6935ddf03c753f4cf5ce3fd3ca027368f7244b7bba11f113332a1664b",
+    "uploaded_sha256": "587d35f6935ddf03c753f4cf5ce3fd3ca027368f7244b7bba11f113332a1664b",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor/corrective-step/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor/corrective-step/recorded-and-derived-timeseries.csv",
+    "source_sha256": "ee482c74e833bccc0ed1e6646619876986ede48c25d7a1935e9dcd51624a5852",
+    "uploaded_sha256": "ee482c74e833bccc0ed1e6646619876986ede48c25d7a1935e9dcd51624a5852",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor/corrective-step/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor/corrective-step/recorded-trial.json",
+    "source_sha256": "d65396f39792098d775c41c4dd8a3ce61553360f671825bb6360d2bd669e0490",
+    "uploaded_sha256": "d65396f39792098d775c41c4dd8a3ce61553360f671825bb6360d2bd669e0490",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor/corrective-step/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor/corrective-step/sampled-contact-transitions.json",
+    "source_sha256": "dab7e840625ee6be7185183d8fe19fa0149e4bf062310ccb62e80a333a188233",
+    "uploaded_sha256": "dab7e840625ee6be7185183d8fe19fa0149e4bf062310ccb62e80a333a188233",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor/unrecoverable-shove/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor/unrecoverable-shove/input-and-missing-measurements.json",
+    "source_sha256": "79a16ab4a9817a1733eb21e3f88a0e4d6d3811022637cdd1683b71756241b1d7",
+    "uploaded_sha256": "79a16ab4a9817a1733eb21e3f88a0e4d6d3811022637cdd1683b71756241b1d7",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "source_sha256": "c5dfef3d92ee887f0b8fc94ca254e1a3dc2929f3cab30a3049c5a535fd9ff6cf",
+    "uploaded_sha256": "c5dfef3d92ee887f0b8fc94ca254e1a3dc2929f3cab30a3049c5a535fd9ff6cf",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor/unrecoverable-shove/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor/unrecoverable-shove/recorded-trial.json",
+    "source_sha256": "1400871feadd2231a6a70605cb6cf3e97a272ec0cd30d55a334ad09b29d89a3d",
+    "uploaded_sha256": "1400871feadd2231a6a70605cb6cf3e97a272ec0cd30d55a334ad09b29d89a3d",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor/unrecoverable-shove/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor/unrecoverable-shove/sampled-contact-transitions.json",
+    "source_sha256": "670c7973a31ffe45ba8e337a24672363db1198f89a80115f73c1c15c90e63028",
+    "uploaded_sha256": "670c7973a31ffe45ba8e337a24672363db1198f89a80115f73c1c15c90e63028",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/corrective-step/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/corrective-step/input-and-missing-measurements.json",
+    "source_sha256": "b3cb88c07141967f34a4e73b3ab7e0ffa3bb8c69ef64066fd163ab8e4c240195",
+    "uploaded_sha256": "b3cb88c07141967f34a4e73b3ab7e0ffa3bb8c69ef64066fd163ab8e4c240195",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/corrective-step/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/corrective-step/recorded-and-derived-timeseries.csv",
+    "source_sha256": "5025bf301eb19037c0cd15e51f167ba9f967b17e9faaac8b23304db1e37600dc",
+    "uploaded_sha256": "5025bf301eb19037c0cd15e51f167ba9f967b17e9faaac8b23304db1e37600dc",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/corrective-step/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/corrective-step/recorded-trial.json",
+    "source_sha256": "13f1ca582b8b39f1de5294910d7106029a3de0374a3094c59a0f0302a73eee0d",
+    "uploaded_sha256": "13f1ca582b8b39f1de5294910d7106029a3de0374a3094c59a0f0302a73eee0d",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/corrective-step/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/corrective-step/sampled-contact-transitions.json",
+    "source_sha256": "8fa87376a67b9098cca02dc7dbad12ebdb93ac25ce529948342f9790d3cff434",
+    "uploaded_sha256": "8fa87376a67b9098cca02dc7dbad12ebdb93ac25ce529948342f9790d3cff434",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/unrecoverable-shove/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/unrecoverable-shove/input-and-missing-measurements.json",
+    "source_sha256": "777fe8a943d0364631b4f32045161e8f4fb929ca40f3ee5af5708617d020dfbb",
+    "uploaded_sha256": "777fe8a943d0364631b4f32045161e8f4fb929ca40f3ee5af5708617d020dfbb",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "source_sha256": "ed8b9340b05f2ba778563fabd8eeeac86183688d4149841c43bdca79ada76aa8",
+    "uploaded_sha256": "ed8b9340b05f2ba778563fabd8eeeac86183688d4149841c43bdca79ada76aa8",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/unrecoverable-shove/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/unrecoverable-shove/recorded-trial.json",
+    "source_sha256": "4b8a992164c5e59ef690727d0e61e39decaf8dc539a293a7fa058b0baf312b37",
+    "uploaded_sha256": "4b8a992164c5e59ef690727d0e61e39decaf8dc539a293a7fa058b0baf312b37",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/unrecoverable-shove/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-45Ns/unrecoverable-shove/sampled-contact-transitions.json",
+    "source_sha256": "0f4a3ad3289f11a06029e92633aa5771da81f97f95aea784d718eeea27ab6eaf",
+    "uploaded_sha256": "0f4a3ad3289f11a06029e92633aa5771da81f97f95aea784d718eeea27ab6eaf",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/corrective-step/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/corrective-step/input-and-missing-measurements.json",
+    "source_sha256": "81948e35a14976b078e46332375969e1ec2af76d10130903eb8b1c20111cece7",
+    "uploaded_sha256": "81948e35a14976b078e46332375969e1ec2af76d10130903eb8b1c20111cece7",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/corrective-step/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/corrective-step/recorded-and-derived-timeseries.csv",
+    "source_sha256": "f10ccfd841186d3848d079df477fca772e1c6ba21be6ba79419326d1cc64b7b3",
+    "uploaded_sha256": "f10ccfd841186d3848d079df477fca772e1c6ba21be6ba79419326d1cc64b7b3",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/corrective-step/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/corrective-step/recorded-trial.json",
+    "source_sha256": "86fa8b09c4500fe6f3f7525d901612025e0853fbf0d87147ab1eb081d884b4e2",
+    "uploaded_sha256": "86fa8b09c4500fe6f3f7525d901612025e0853fbf0d87147ab1eb081d884b4e2",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/corrective-step/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/corrective-step/sampled-contact-transitions.json",
+    "source_sha256": "670c7973a31ffe45ba8e337a24672363db1198f89a80115f73c1c15c90e63028",
+    "uploaded_sha256": "670c7973a31ffe45ba8e337a24672363db1198f89a80115f73c1c15c90e63028",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/unrecoverable-shove/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/unrecoverable-shove/input-and-missing-measurements.json",
+    "source_sha256": "777fe8a943d0364631b4f32045161e8f4fb929ca40f3ee5af5708617d020dfbb",
+    "uploaded_sha256": "777fe8a943d0364631b4f32045161e8f4fb929ca40f3ee5af5708617d020dfbb",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "source_sha256": "7ca11c6a9c062db2d19e807318fd5ad63cfd2ca4761a30f1ca00e4a7de4b477a",
+    "uploaded_sha256": "7ca11c6a9c062db2d19e807318fd5ad63cfd2ca4761a30f1ca00e4a7de4b477a",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/unrecoverable-shove/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/unrecoverable-shove/recorded-trial.json",
+    "source_sha256": "775918fbddfeeb50b0e4f5fea8f0e2f483962c578f0932b460751d2d562c38f0",
+    "uploaded_sha256": "775918fbddfeeb50b0e4f5fea8f0e2f483962c578f0932b460751d2d562c38f0",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/unrecoverable-shove/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-contact-fixed/unrecoverable-shove/sampled-contact-transitions.json",
+    "source_sha256": "50d512a0536b15e656c9ca5dbfc23221880bfa22e21e81e2faf27c781ee28079",
+    "uploaded_sha256": "50d512a0536b15e656c9ca5dbfc23221880bfa22e21e81e2faf27c781ee28079",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-initial/corrective-step/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-initial/corrective-step/input-and-missing-measurements.json",
+    "source_sha256": "23395cad608d274370541e899580a68a8df509419c7e7cafcac70591832b8dfb",
+    "uploaded_sha256": "23395cad608d274370541e899580a68a8df509419c7e7cafcac70591832b8dfb",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-initial/corrective-step/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-initial/corrective-step/recorded-and-derived-timeseries.csv",
+    "source_sha256": "72feedef7f83f76cacf28b675c18ea4be02b501d171c6483b498ad2edcbbe709",
+    "uploaded_sha256": "72feedef7f83f76cacf28b675c18ea4be02b501d171c6483b498ad2edcbbe709",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-initial/corrective-step/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-initial/corrective-step/recorded-trial.json",
+    "source_sha256": "9a27a352b519f7588517a4cae36d51df9afabfc104bf26fe110ceff7ff3958d3",
+    "uploaded_sha256": "9a27a352b519f7588517a4cae36d51df9afabfc104bf26fe110ceff7ff3958d3",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-initial/corrective-step/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-initial/corrective-step/sampled-contact-transitions.json",
+    "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "uploaded_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-initial/unrecoverable-shove/input-and-missing-measurements.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-initial/unrecoverable-shove/input-and-missing-measurements.json",
+    "source_sha256": "3036123a97128ba4c4b88c209be852a8e94e34a85918ce890a49a549075c69b6",
+    "uploaded_sha256": "3036123a97128ba4c4b88c209be852a8e94e34a85918ce890a49a549075c69b6",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-initial/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-initial/unrecoverable-shove/recorded-and-derived-timeseries.csv",
+    "source_sha256": "0d4bf8f354c1867b0872e4582bf2f30f8af21a7a53ceebbbaa0498bab4454f68",
+    "uploaded_sha256": "0d4bf8f354c1867b0872e4582bf2f30f8af21a7a53ceebbbaa0498bab4454f68",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-initial/unrecoverable-shove/recorded-trial.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-initial/unrecoverable-shove/recorded-trial.json",
+    "source_sha256": "2b9193e3510ad2734f6dbc3a534954eb6fc0b70232844cab73ed603e353df76f",
+    "uploaded_sha256": "2b9193e3510ad2734f6dbc3a534954eb6fc0b70232844cab73ed603e353df76f",
+    "transfer": "byte-for-byte original"
+  },
+  {
+    "source_relative": "Tools/HUMAN-002/GenesisHandoff/SteppingExperiments/human002-editor-initial/unrecoverable-shove/sampled-contact-transitions.json",
+    "destination": "evidence/HUMAN-002/20261229-local-originals-v1/GenesisHandoff/SteppingExperiments/human002-editor-initial/unrecoverable-shove/sampled-contact-transitions.json",
+    "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "uploaded_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "transfer": "byte-for-byte original"
+  }
+]

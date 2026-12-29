@@ -1,0 +1,102 @@
+[
+  {
+    "foot": "leftContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      0.008333333767950535,
+      0.05000000074505806
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      0.008333333767950535,
+      0.05000000074505806
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": true,
+    "contact_after": false,
+    "time_bracket_s": [
+      3.000011682510376,
+      3.0500123500823975
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      3.0500123500823975,
+      3.100013017654419
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": true,
+    "contact_after": false,
+    "time_bracket_s": [
+      3.2500150203704834,
+      3.300015687942505
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      3.400017023086548,
+      3.4500176906585693
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "leftContact",
+    "contact_before": true,
+    "contact_after": false,
+    "time_bracket_s": [
+      5.9583282470703125,
+      6.008327484130859
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "rightContact",
+    "contact_before": true,
+    "contact_after": false,
+    "time_bracket_s": [
+      6.058326721191406,
+      6.108325958251953
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "leftContact",
+    "contact_before": false,
+    "contact_after": true,
+    "time_bracket_s": [
+      6.1583251953125,
+      6.208324432373047
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  },
+  {
+    "foot": "leftContact",
+    "contact_before": true,
+    "contact_after": false,
+    "time_bracket_s": [
+      6.608318328857422,
+      6.658317565917969
+    ],
+    "interpretation": "Sampled contact-state transition, not verified liftoff/touchdown"
+  }
+]

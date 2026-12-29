@@ -1,0 +1,235 @@
+{
+  "platform": "WebGLPlayer",
+  "unityVersion": "6000.7.1f1",
+  "note": "Diagnostic settings are engineering proxies; no anatomical validation claimed.",
+  "states": [
+    {
+      "state": "Passive",
+      "links": 16,
+      "freedoms": 37,
+      "rootImmovable": false,
+      "maxJointTravelDegrees": 66.16024017333984,
+      "pelvisSpeedAfterLimbImpulse": 0.09000974148511887,
+      "finalPelvisHeight": 0.16408413648605347,
+      "invalidStates": 0,
+      "joints": [
+        {
+          "name": "pelvis",
+          "maxDegrees": 92.91238403320312
+        },
+        {
+          "name": "middle_trunk",
+          "maxDegrees": 56.65437316894531
+        },
+        {
+          "name": "upper_trunk",
+          "maxDegrees": 50.50202178955078
+        },
+        {
+          "name": "head_neck",
+          "maxDegrees": 66.10529327392578
+        },
+        {
+          "name": "upper_arm_L",
+          "maxDegrees": 61.24695587158203
+        },
+        {
+          "name": "forearm_L",
+          "maxDegrees": 44.636837005615234
+        },
+        {
+          "name": "hand_L",
+          "maxDegrees": 55.00811004638672
+        },
+        {
+          "name": "upper_arm_R",
+          "maxDegrees": 60.96253204345703
+        },
+        {
+          "name": "forearm_R",
+          "maxDegrees": 15.087323188781738
+        },
+        {
+          "name": "hand_R",
+          "maxDegrees": 62.078224182128906
+        },
+        {
+          "name": "thigh_L",
+          "maxDegrees": 48.98881149291992
+        },
+        {
+          "name": "shank_L",
+          "maxDegrees": 35.599361419677734
+        },
+        {
+          "name": "foot_L",
+          "maxDegrees": 66.16024017333984
+        },
+        {
+          "name": "thigh_R",
+          "maxDegrees": 49.05203628540039
+        },
+        {
+          "name": "shank_R",
+          "maxDegrees": 5.022312164306641
+        },
+        {
+          "name": "foot_R",
+          "maxDegrees": 48.66539764404297
+        }
+      ]
+    },
+    {
+      "state": "Relaxed",
+      "links": 16,
+      "freedoms": 37,
+      "rootImmovable": false,
+      "maxJointTravelDegrees": 66.51183319091797,
+      "pelvisSpeedAfterLimbImpulse": 1.2068734169006348,
+      "finalPelvisHeight": 0.13707216084003448,
+      "invalidStates": 0,
+      "joints": [
+        {
+          "name": "pelvis",
+          "maxDegrees": 100.46846008300781
+        },
+        {
+          "name": "middle_trunk",
+          "maxDegrees": 45.030216217041016
+        },
+        {
+          "name": "upper_trunk",
+          "maxDegrees": 23.973886489868164
+        },
+        {
+          "name": "head_neck",
+          "maxDegrees": 44.9970817565918
+        },
+        {
+          "name": "upper_arm_L",
+          "maxDegrees": 45.00531005859375
+        },
+        {
+          "name": "forearm_L",
+          "maxDegrees": 5.231677532196045
+        },
+        {
+          "name": "hand_L",
+          "maxDegrees": 41.732635498046875
+        },
+        {
+          "name": "upper_arm_R",
+          "maxDegrees": 18.316394805908203
+        },
+        {
+          "name": "forearm_R",
+          "maxDegrees": 5.023247241973877
+        },
+        {
+          "name": "hand_R",
+          "maxDegrees": 66.51183319091797
+        },
+        {
+          "name": "thigh_L",
+          "maxDegrees": 44.9938850402832
+        },
+        {
+          "name": "shank_L",
+          "maxDegrees": 5.004978179931641
+        },
+        {
+          "name": "foot_L",
+          "maxDegrees": 41.92347717285156
+        },
+        {
+          "name": "thigh_R",
+          "maxDegrees": 45.016658782958984
+        },
+        {
+          "name": "shank_R",
+          "maxDegrees": 7.752521991729736
+        },
+        {
+          "name": "foot_R",
+          "maxDegrees": 47.48633575439453
+        }
+      ]
+    },
+    {
+      "state": "Active posture feedback",
+      "links": 16,
+      "freedoms": 37,
+      "rootImmovable": false,
+      "maxJointTravelDegrees": 38.05543899536133,
+      "pelvisSpeedAfterLimbImpulse": 3.7450239658355713,
+      "finalPelvisHeight": 0.12613233923912048,
+      "invalidStates": 0,
+      "joints": [
+        {
+          "name": "pelvis",
+          "maxDegrees": 95.18534851074219
+        },
+        {
+          "name": "middle_trunk",
+          "maxDegrees": 7.183446407318115
+        },
+        {
+          "name": "upper_trunk",
+          "maxDegrees": 2.1269772052764893
+        },
+        {
+          "name": "head_neck",
+          "maxDegrees": 1.2335107326507568
+        },
+        {
+          "name": "upper_arm_L",
+          "maxDegrees": 5.5655412673950195
+        },
+        {
+          "name": "forearm_L",
+          "maxDegrees": 0.6988527178764343
+        },
+        {
+          "name": "hand_L",
+          "maxDegrees": 0
+        },
+        {
+          "name": "upper_arm_R",
+          "maxDegrees": 5.547504425048828
+        },
+        {
+          "name": "forearm_R",
+          "maxDegrees": 0.867723286151886
+        },
+        {
+          "name": "hand_R",
+          "maxDegrees": 0.3262588381767273
+        },
+        {
+          "name": "thigh_L",
+          "maxDegrees": 3.9919233322143555
+        },
+        {
+          "name": "shank_L",
+          "maxDegrees": 9.376941680908203
+        },
+        {
+          "name": "foot_L",
+          "maxDegrees": 38.05543899536133
+        },
+        {
+          "name": "thigh_R",
+          "maxDegrees": 4.183437347412109
+        },
+        {
+          "name": "shank_R",
+          "maxDegrees": 9.400476455688477
+        },
+        {
+          "name": "foot_R",
+          "maxDegrees": 38.018131256103516
+        }
+      ]
+    }
+  ]
+}

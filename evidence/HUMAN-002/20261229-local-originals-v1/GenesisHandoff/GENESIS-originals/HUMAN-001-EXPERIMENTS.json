@@ -1,0 +1,112 @@
+{
+  "schema": "ragdolls.experiments.v0_1",
+  "program": "PROJECT HUMAN-001",
+  "version": "0.1.0",
+  "created_at": "2026-12-28",
+  "note": "All engineering thresholds marked 'provisional_engineering_target' are NOT empirically validated clinical thresholds and must be updated after RunPod benchmarks and primary literature review.",
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "name": "Poke (Localized Indentation & Viscoelastic Recovery)",
+      "initial_conditions": "Standing/supine reference body at rest (v=0, T=310.15 K), rigid spherical indenter R=0.008 m positioned 0.001 m outside anterior forearm/abdomen skin surface.",
+      "independent_variables": ["indentation_depth_m (0.001 to 0.015)", "indentation_rate_m_s (0.005 to 0.5)", "anatomical_site (forearm, abdomen, thigh, chest)"],
+      "controlled_variables": ["indenter_radius_m=0.008", "ambient_T_K=295.15", "body_pose=neutral_static"],
+      "governing_equations": ["F(delta) = (4/3) * (E / (1 - nu^2)) * sqrt(R) * delta^(3/2)", "SLS relaxation: sigma(t) = eps0 * (E_inf + E1 * exp(-t / tau))"],
+      "boundary_conditions": "Underlying bone node fixed (rigid constraint) or supported by rigid table; zero slip/Coulomb friction mu=0.3.",
+      "expected_qualitative_behavior": "Convex nonlinear loading curve, positive hysteresis loop (unloading below loading), smooth monotonic stress relaxation without oscillation or ringing.",
+      "measurable_outputs": ["peak_force_N", "force_displacement_curve", "loading_vs_unloading_work_J", "hysteresis_loss_J", "90pct_recovery_time_s", "mesh_max_strain"],
+      "numerical_acceptance_criteria": {
+        "type": "provisional_engineering_target",
+        "force_monotonic_loading": true,
+        "energy_created_J": "<= 0.0 (strict non-negative dissipation)",
+        "unity_vs_runpod_displacement_rmse_mm": "<= 1.0 (provisional engineering target)",
+        "nan_or_inf_states": 0
+      },
+      "reference_validation_data": "Pailler-Mattei et al. (2008) DOI:10.1016/j.medengphy.2007.06.011; Boyer et al. (2007) DOI:10.1109/IEMBS.2007.4353360; Li & Lu (2024) DOI:10.1016/j.jmbbm.2024.106574.",
+      "uncertainty_bounds": "Apparent skin E varies 20x (5-100 kPa) across body site, age, and depth; composite muscle/fat backing dominates beyond ~2-3 mm depth.",
+      "failure_conditions": ["Negative reaction force on loading", "Hysteresis < 0 (energy creation)", "Oscillatory overshoot after release", "Indenter tunneling past dermis/bone boundary"]
+    },
+    {
+      "id": "EXP-002",
+      "name": "Push (Balance Perturbation, CoM Shift & Tipping Threshold)",
+      "initial_conditions": "Quiet bipedal stance on flat rigid floor (mu=0.8), 75.0 kg body, CoM x0=+0.02 m anterior to ankle projection, u_max=+0.12 m anterior BoS limit.",
+      "independent_variables": ["push_impulse_Ns (5 to 80)", "push_duration_s (0.05 to 0.50)", "push_direction (AP, ML)", "application_height_m (pelvis, sternum, shoulder)", "active_muscle_gain (0=passive, 0.5=relaxed, 1.0=braced)"],
+      "controlled_variables": ["floor_friction_mu=0.8", "gravity_m_s2=9.80665", "initial_stance_width_m=0.20"],
+      "governing_equations": ["XCoM = x_CoM + v_CoM / sqrt(g / l)", "MoS = u_max - XCoM", "J_crit_ankle = m * omega_0 * (u_max - x0) = 23.97 N*s (baseline computed)"],
+      "boundary_conditions": "Foot-ground unilateral contact with Coulomb friction; no artificial pinning of feet to floor.",
+      "expected_qualitative_behavior": "Small pushes recovered via ankle torque; medium pushes trigger hip flexion/counter-rotation; impulses exceeding J_crit force stepping or tipping into gravity-driven fall.",
+      "measurable_outputs": ["CoM_trajectory_m", "XCoM_peak_m", "MoS_min_m", "ankle_hip_torques_Nm", "step_or_fall_binary"],
+      "numerical_acceptance_criteria": {
+        "type": "provisional_engineering_target",
+        "passive_ankle_tipping_impulse_error_vs_XCoM_pct": "<= 15% (provisional engineering target)",
+        "floor_foot_penetration_mm": "<= 5.0",
+        "spontaneous_self_propulsion_when_passive": 0
+      },
+      "reference_validation_data": "Hof et al. (2005) J. Biomech. 38(1):1-8 DOI:10.1016/j.jbiomech.2004.03.025.",
+      "uncertainty_bounds": "XCoM assumes linearized inverted pendulum; upper-body angular momentum (hip/arm strategy) shifts real stepping threshold.",
+      "failure_conditions": ["Character floats or snaps upright when muscle gain = 0", "Joint torque exceeds anatomical bounds while labeled 'passive'", "Numerical jitter during quiet standing > 2 mm"]
+    },
+    {
+      "id": "EXP-003",
+      "name": "Strike (High-Rate Impulse, Rib/Organ Coupling & Energy Accounting)",
+      "initial_conditions": "Free-standing or suspended torso receiving mid-sternal horizontal blunt impact (152 mm flat circular disc, m=23.4 kg matching Kroell protocol).",
+      "independent_variables": ["impactor_velocity_m_s (1.0, 4.3, 6.7, 10.0)", "impact_site (sternum, lateral_rib, shoulder, abdomen)", "muscle_tone_state (passive_PMHS_proxy vs active)"],
+      "controlled_variables": ["impactor_diameter_m=0.152", "impactor_mass_kg=23.4", "gravity_m_s2=9.80665"],
+      "governing_equations": ["p_pre = p_post (linear momentum)", "Delta_KE = 0.5 * mu * v_rel^2 * (1 - e^2) >= 0", "VC(t) = v_def(t) * (delta_x(t) / D0)"],
+      "boundary_conditions": "CCD / swept collision detection MANDATORY (CE-004 showed 41.7 mm/step tunneling at 10 m/s, 240 Hz). Unrestrained back.",
+      "expected_qualitative_behavior": "Initial inertial force spike followed by viscoelastic ribcage deflection, unloading hysteresis, velocity-dependent peak force, and coupled internal organ inertia lag relative to rib cage.",
+      "measurable_outputs": ["peak_force_N", "max_chest_deflection_m", "VC_peak_m_s", "momentum_conservation_error_Ns", "kinetic_energy_dissipated_J", "organ_relative_displacement_m"],
+      "numerical_acceptance_criteria": {
+        "type": "provisional_engineering_target",
+        "momentum_error_pct": "<= 1.0% during free-flight contact window (provisional)",
+        "energy_created_J": "<= 0.0 (e clamped in [0, 1])",
+        "tunneling_events": 0,
+        "kroell_corridor_comparison": "Plot force-deflection vs SAE 710851 / 741187 corridors; label PMHS-only caveat."
+      },
+      "reference_validation_data": "Kroell et al. (1971) SAE 710851 DOI:10.4271/710851; Kroell et al. (1974) SAE 741187 DOI:10.4271/741187; Viano & Lau (1988) DOI:10.1016/0021-9290(88)90145-5.",
+      "uncertainty_bounds": "High uncertainty from PMHS-to-living muscle tone gap (Kent et al.) and uncalibrated organ tether stiffness.",
+      "failure_conditions": ["Impactor passes through sternum/ribs", "Peak energy exceeds initial kinetic energy", "Organ leaves thoracic cavity without rupture flag", "VC computed from unphysical spikes"]
+    },
+    {
+      "id": "EXP-004",
+      "name": "Lift (Articulated Suspension, Joint Loading & Constraint Stability)",
+      "initial_conditions": "75.0 kg body gripped bilaterally at wrists or unilaterally at right wrist/ankle, raised quasi-statically by 0.5 m above floor.",
+      "independent_variables": ["grip_configuration (bilateral_wrists, unilateral_wrist, pelvis_sling, ankle_inverted)", "lift_acceleration_m_s2 (0.1 to 5.0)", "muscle_tone_state (passive_ragdoll vs guarded)"],
+      "controlled_variables": ["gravity_m_s2=9.80665", "target_lift_height_m=0.50"],
+      "governing_equations": ["Sum F_reaction = m * (g + a_lift) = 735.5 N static baseline", "tau_j = (r_CoM - r_j) x F_g"],
+      "boundary_conditions": "Kinematic target attachment at grip point with maximum force clamp; gravity acts on all segments independently.",
+      "expected_qualitative_behavior": "Smooth joint separation bounded below stretch limit, natural gravitational drape of distal limbs, realistic spinal/shoulder tension without rubbery stretching or explosive solver jitter.",
+      "measurable_outputs": ["reaction_force_N", "joint_separation_mm", "max_joint_torque_Nm", "steady_state_drift_mm"],
+      "numerical_acceptance_criteria": {
+        "type": "provisional_engineering_target",
+        "static_reaction_force_error_pct": "<= 2.0% vs m*g (provisional)",
+        "joint_stretch_separation_mm": "<= 5.0 under 1 g hold (provisional)",
+        "oscillation_after_hold_mm": "<= 1.0"
+      },
+      "reference_validation_data": "Static rigid-body mechanics & de Leva (1996) segment weights; ligament failure thresholds remain UNRESOLVED.",
+      "uncertainty_bounds": "Passive capsule elongation limits and shoulder subluxation forces are not yet retrieved.",
+      "failure_conditions": ["Joint dislocates by >20 mm at 1 g without explicit injury event", "Body swings with increasing amplitude (energy injection)", "Wrist reaction force deviates >5% from 735.5 N static"]
+    },
+    {
+      "id": "EXP-005",
+      "name": "Drop (Free-Fall, Ground Impact & Multi-Segment Articulation)",
+      "initial_conditions": "Rigid-neutral or slumped 75.0 kg body released from rest at height h0 above flat rigid floor (no initial spin).",
+      "independent_variables": ["drop_height_m (0.25, 1.0, 2.0)", "release_orientation (upright_feet, supine_back, lateral_side)", "physics_substep_hz (60, 120, 240)"],
+      "controlled_variables": ["gravity_m_s2=9.80665", "floor_friction_mu=0.8", "floor_restitution_e=0.1"],
+      "governing_equations": ["v_impact_exact = -sqrt(2 * g * h0) = -4.4287 m/s at h0=1.0 m", "t_fall_exact = sqrt(2 * h0 / g) = 0.4516 s at h0=1.0 m"],
+      "boundary_conditions": "Flat rigid plane y=0; unilateral normal contact + friction + CCD on extremities.",
+      "expected_qualitative_behavior": "CoM accelerates at exact g during free fall (no air drag at v<6 m/s unless modeled), sequential distal/proximal impact impulse, minimal bounce (inelastic soft tissue), settled rest state with zero perpetual jitter.",
+      "measurable_outputs": ["CoM_fall_time_s", "impact_velocity_m_s", "ground_reaction_impulse_Ns", "peak_segment_accel_g", "final_settled_kinetic_energy_J", "energy_conservation_err_freefall"],
+      "numerical_acceptance_criteria": {
+        "type": "provisional_engineering_target",
+        "freefall_velocity_error_pct": "<= 1.5% vs sqrt(2gh) (verified <0.4% at 240 Hz semi-implicit in Python)",
+        "settled_rest_KE_J": "<= 0.05 J within 2.0 s after impact (provisional)",
+        "post_impact_floor_penetration_mm": "<= 5.0",
+        "nan_or_inf_states": 0
+      },
+      "reference_validation_data": "Analytical kinematics (verified in EXP005-FREEFALL); human fall impact injury data requires targeted retrieval.",
+      "uncertainty_bounds": "Floor compliance and footwear/clothing energy absorption omitted in bare-floor baseline.",
+      "failure_conditions": ["Rebound height exceeds drop height (energy creation)", "Body sinks through floor plane", "Continuous post-rest limb twitching", "Velocity mismatch >2% during free fall"]
+    }
+  ]
+}

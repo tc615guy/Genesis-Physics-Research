@@ -1,0 +1,73 @@
+{
+    "program": "PROJECT HUMAN-001",
+    "version": "0.2.1",
+    "unityVersion": "6000.7.1f1",
+    "platform": "WindowsEditor",
+    "fixedDeltaTime": 0.008333333767950535,
+    "solverIterations": 12,
+    "ccdMode": "ContinuousSpeculative",
+    "totalMassKg": 75.0,
+    "standingHeightM": 1.75,
+    "phases": [
+        {
+            "phase": "T1_Stand",
+            "durationSec": 2.008331775665283,
+            "fixedSteps": 241,
+            "avgFrameMs": 11.222498893737793,
+            "p95FrameMs": 8.333333969116211,
+            "maxPenetrationMm": 0.8769370317459106,
+            "maxJointStretchMm": 0.00047697927220724523,
+            "peakSpeedMps": 0.8715452551841736,
+            "finalKineticEnergyJ": 0.0745839923620224,
+            "measuredImpactVelY": 0.0,
+            "staticReactionForceN": 0.0,
+            "impactorTunneled": false,
+            "nanInfCount": 0
+        },
+        {
+            "phase": "T2_Drop",
+            "durationSec": 2.500005006790161,
+            "fixedSteps": 300,
+            "avgFrameMs": 8.333332061767578,
+            "p95FrameMs": 8.333333969116211,
+            "maxPenetrationMm": 130.542236328125,
+            "maxJointStretchMm": 0.0005230286042205989,
+            "peakSpeedMps": 51.09028244018555,
+            "finalKineticEnergyJ": 0.05677032843232155,
+            "measuredImpactVelY": -0.9667752981185913,
+            "staticReactionForceN": 0.0,
+            "impactorTunneled": false,
+            "nanInfCount": 0
+        },
+        {
+            "phase": "T3_Strike",
+            "durationSec": 1.0083327293395996,
+            "fixedSteps": 121,
+            "avgFrameMs": 8.333325386047363,
+            "p95FrameMs": 8.333333969116211,
+            "maxPenetrationMm": 149.47525024414063,
+            "maxJointStretchMm": 0.00048055005026981235,
+            "peakSpeedMps": 7.779011249542236,
+            "finalKineticEnergyJ": 104.40985870361328,
+            "measuredImpactVelY": 0.0,
+            "staticReactionForceN": 0.0,
+            "impactorTunneled": true,
+            "nanInfCount": 0
+        },
+        {
+            "phase": "T4_Lift",
+            "durationSec": 2.008331775665283,
+            "fixedSteps": 241,
+            "avgFrameMs": 8.333349227905273,
+            "p95FrameMs": 8.333333969116211,
+            "maxPenetrationMm": 0.0,
+            "maxJointStretchMm": 0.000488113408209756,
+            "peakSpeedMps": 1.2821044921875,
+            "finalKineticEnergyJ": 0.7941630482673645,
+            "measuredImpactVelY": 0.0,
+            "staticReactionForceN": 770.4312744140625,
+            "impactorTunneled": false,
+            "nanInfCount": 0
+        }
+    ]
+}

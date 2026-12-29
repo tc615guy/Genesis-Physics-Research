@@ -1,0 +1,85 @@
+{
+  "provenance": "Current source and serialized scene inspection; not a runtime settings snapshot.",
+  "historical_source_snapshots_available": false,
+  "coordinate_frame": "Unity: X right, Y up, Z forward; SI meters, seconds, kg; angles degrees for drive targets, radians for reduced coordinates.",
+  "initial_conditions_configured": {
+    "pelvis_position_m": [
+      0,
+      1.052,
+      0
+    ],
+    "total_mass_kg": 75,
+    "initial_pose": "identity segment rotations, straight legs; see reference builder for exact segment dimensions, masses and anchors",
+    "initial_velocity": "newly instantiated articulation; first actual samples retained separately",
+    "root_immovable": false,
+    "floor_y_m": 0,
+    "floor_static_friction": 0.8,
+    "floor_dynamic_friction": 0.8,
+    "floor_bounciness": 0.1
+  },
+  "runtime_settings_from_code": {
+    "gravity_m_s2": [
+      0,
+      -9.80665,
+      0
+    ],
+    "fixed_timestep_s": 0.008333333333333333,
+    "articulation_solver_iterations": 24,
+    "articulation_velocity_iterations": 12,
+    "global_solver_iterations_set_by_reference_Start": 12,
+    "global_velocity_iterations_set_by_reference_Start": 4,
+    "linear_damping": 0,
+    "angular_damping": 0.02,
+    "collision_detection": "ContinuousSpeculative"
+  },
+  "serialized_controller_settings": {
+    "positionGain": 5,
+    "velocityGain": 3.4,
+    "ankleSpring": 180,
+    "ankleDamping": 12,
+    "hipSpring": 500,
+    "kneeSpring": 700,
+    "torsoSpring": 700,
+    "maxAnkleTorque": 100,
+    "maxLegTorque": 220,
+    "maximumStep": 0.24,
+    "stepDuration": 0.4
+  },
+  "drive_base_settings_before_activation": {
+    "ankle": {
+      "stiffness": 180,
+      "damping": 12,
+      "force_limit": 100
+    },
+    "hip": {
+      "stiffness": 500,
+      "damping": 30,
+      "force_limit": 220
+    },
+    "knee": {
+      "stiffness": 700,
+      "damping": 35,
+      "force_limit": 220
+    },
+    "trunk": {
+      "stiffness": 700,
+      "damping": 35,
+      "force_limit": 150
+    },
+    "other": {
+      "stiffness": 120,
+      "damping": 8,
+      "force_limit": 35
+    }
+  },
+  "gain_rule": "activation=clamp01(0.35+0.5*|corrective|); gain=lerp(0.7,1,activation); scales stiffness/damping/forceLimit; passive gain=0. Airborne activation is additionally multiplied by 0.98 inside each foot processing branch.",
+  "final_impulses_configured": {
+    "Gentle push": 3,
+    "Corrective step": 25,
+    "Unrecoverable shove": 110
+  },
+  "impulse_application": "Vector3.forward * configured impulse on upper_trunk via ForceMode.Impulse, first FixedUpdate elapsed>=2 s. Actual applied impulse/time not exported.",
+  "sample_cadence_configured_s": 0.05,
+  "original_acceptance_logic": "Preserved verbatim in Source/Assets/HUMAN-001/Runtime/Human002Balance.cs; no thresholds changed during packaging.",
+  "historical_config_warning": "Initial/contact-fixed stepping impulse 18 Ns and intermediate 45 Ns are supported by original execution report and prior execution history, not embedded metadata. No full historical controller snapshots exist. Do not assume current source describes all older runs."
+}

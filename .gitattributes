@@ -1,0 +1,2 @@
+# Scientific evidence retains original bytes across Git checkouts.
+evidence/** -text
