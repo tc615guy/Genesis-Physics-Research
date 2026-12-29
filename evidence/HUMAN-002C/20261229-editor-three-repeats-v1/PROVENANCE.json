@@ -1,0 +1,60 @@
+{
+  "issue": 1,
+  "protocol_revision": "c9d518c6fa0dcd378be47073f71f137c5d8e046d",
+  "research_checkout_revision_at_start": "51f14e31ca1e9370bb05d83069890c99da9132e7",
+  "unity_version": "6000.7.1f1",
+  "platform": "WindowsEditor",
+  "cloud_spend_usd": 0,
+  "controller_behavior_preservation": "Exact text equality to original after removing partial keyword and two observation-hook calls; all original statements/conditions/values remain identical. Partial helper adds sensor components and reads fields only.",
+  "source_commit": "Unity workspace has no git repository; original/instrumented source SHA-256 snapshots supplied instead of invented commit.",
+  "runs": [
+    {
+      "run_id": "20261229-issue1-r1",
+      "raw_json_sha256": "6f07660de2008d3a340566d1440b2e7caf063b72499d77c57d863002bb1d42ce",
+      "raw_csv_sha256": "b43e86c9b17b986d90749c971b12c079c43ba57b2cf35a88bb70501ab9c10ee5",
+      "analysis_input_sha256": "3043d78ac138b0dcbc54274bf3391f5c26390563c50f2b354c50fbe39cce26c1",
+      "analysis_input_transformation": "UTF-8 BOM removal only, for pinned analyzer utf-8 loader; normalized duplicate omitted from upload; reproduce locally",
+      "raw_log_sha256": "fb484d2f693ae3222bb385add0933d0c18ea0adae6daf62a30c1749ead66300b",
+      "uploaded_log": "redacted derivative; original retained locally",
+      "command": "Unity.exe -batchmode -nographics -projectPath <Ragdolls> -executeMethod Human002CExecute.Run -h2cRunId 20261229-issue1-r1 -logFile Tools/HUMAN-002C/Runs/20261229-issue1-r1.log"
+    },
+    {
+      "run_id": "20261229-issue1-r2",
+      "raw_json_sha256": "6f07660de2008d3a340566d1440b2e7caf063b72499d77c57d863002bb1d42ce",
+      "raw_csv_sha256": "b43e86c9b17b986d90749c971b12c079c43ba57b2cf35a88bb70501ab9c10ee5",
+      "analysis_input_sha256": "3043d78ac138b0dcbc54274bf3391f5c26390563c50f2b354c50fbe39cce26c1",
+      "analysis_input_transformation": "UTF-8 BOM removal only, for pinned analyzer utf-8 loader; normalized duplicate omitted from upload; reproduce locally",
+      "raw_log_sha256": "bb94cfa35c23d320a02dd5ec526518a7806d4da18281eb6c9dd8ea9c98aebc5a",
+      "uploaded_log": "redacted derivative; original retained locally",
+      "command": "Unity.exe -batchmode -nographics -projectPath <Ragdolls> -executeMethod Human002CExecute.Run -h2cRunId 20261229-issue1-r2 -logFile Tools/HUMAN-002C/Runs/20261229-issue1-r2.log"
+    },
+    {
+      "run_id": "20261229-issue1-r3",
+      "raw_json_sha256": "6f07660de2008d3a340566d1440b2e7caf063b72499d77c57d863002bb1d42ce",
+      "raw_csv_sha256": "b43e86c9b17b986d90749c971b12c079c43ba57b2cf35a88bb70501ab9c10ee5",
+      "analysis_input_sha256": "3043d78ac138b0dcbc54274bf3391f5c26390563c50f2b354c50fbe39cce26c1",
+      "analysis_input_transformation": "UTF-8 BOM removal only, for pinned analyzer utf-8 loader; normalized duplicate omitted from upload; reproduce locally",
+      "raw_log_sha256": "e1a12f14312b657d40c931fdabe0e518111f772735753e84ffc7d9ec86fa8033",
+      "uploaded_log": "redacted derivative; original retained locally",
+      "command": "Unity.exe -batchmode -nographics -projectPath <Ragdolls> -executeMethod Human002CExecute.Run -h2cRunId 20261229-issue1-r3 -logFile Tools/HUMAN-002C/Runs/20261229-issue1-r3.log"
+    }
+  ],
+  "analyzer_command": [
+    "C:\\Users\\joshl\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "C:\\Users\\joshl\\Desktop\\ragdolls-lol-unity\\Tools\\HUMAN-002C\\Kit\\analyze_human002c_trace.py",
+    "--inputs",
+    "C:\\Users\\joshl\\Desktop\\ragdolls-lol-unity\\Tools\\HUMAN-002C\\AnalysisInputs\\human002c_run1.json",
+    "C:\\Users\\joshl\\Desktop\\ragdolls-lol-unity\\Tools\\HUMAN-002C\\AnalysisInputs\\human002c_run2.json",
+    "C:\\Users\\joshl\\Desktop\\ragdolls-lol-unity\\Tools\\HUMAN-002C\\AnalysisInputs\\human002c_run3.json",
+    "--write-report",
+    "C:\\Users\\joshl\\Desktop\\ragdolls-lol-unity\\Tools\\GitHubExchange\\TracePayload\\evidence\\HUMAN-002C\\20261229-editor-three-repeats-v1\\HUMAN002C-GENESIS-RESULTS.md"
+  ],
+  "baseline_match_all": true,
+  "consensus_analyzer_output": "A_BEFORE_SWING_LIFTOFF",
+  "kit_hashes": {
+    "analyze_human002c_trace.py": "057f7d26616508eeb62613256e9b9a5aba2c6e60c417cfc3d17c6f8e9a42bc88",
+    "HUMAN-002C-BLOCKED-AUDIT.md": "98386e4ca423708ad64352dc46643a7b59f701401b6795efc6873694de75d60d",
+    "HUMAN-002C-PROTOCOL.md": "c6f6c4afd5ab2ebc50f9b078b3ed6d83e95fc59f5f82a5d140179e72e324a8b0",
+    "Human002CTraceRecorder.cs": "3fa04946bcb71ea959c8ecbe3be42b1dd879aa31b8534d272995f4510a220c95"
+  }
+}
