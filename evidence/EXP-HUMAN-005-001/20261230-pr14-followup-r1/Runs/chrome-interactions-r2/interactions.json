@@ -1,0 +1,94 @@
+{
+  "requestedHz": null,
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (AMD)"
+  },
+  "errors": [],
+  "modes": {
+    "A": {
+      "rows": [
+        {
+          "target": "wrist",
+          "hit": "hand_L",
+          "contactMatches": true,
+          "heldFloorClearanceM": 0.12904363870620728,
+          "propLiftM": 2.9802322387695312e-8,
+          "released": true,
+          "releasedFloorClearanceM": 0.010970860719680786
+        },
+        {
+          "target": "ankle",
+          "hit": "foot_R",
+          "contactMatches": true,
+          "heldFloorClearanceM": 0.3868587613105774,
+          "propLiftM": 0.012689024209976196,
+          "released": true,
+          "releasedFloorClearanceM": 0.0030964314937591553
+        },
+        {
+          "target": "torso",
+          "hit": "pelvis",
+          "contactMatches": true,
+          "heldFloorClearanceM": 0.9224342107772827,
+          "propLiftM": -1.4901161193847656e-8,
+          "released": true,
+          "releasedFloorClearanceM": 0.0013054311275482178
+        },
+        {
+          "target": "prop",
+          "hit": "Foam block",
+          "contactMatches": true,
+          "heldFloorClearanceM": -0.0000023245811462402344,
+          "propLiftM": 0.5021542459726334,
+          "released": true,
+          "releasedFloorClearanceM": -0.000002205371856689453
+        }
+      ],
+      "resetClearedGrab": true,
+      "resetMs": 9.000778198242188
+    },
+    "B": {
+      "rows": [
+        {
+          "target": "wrist",
+          "hit": "hand_L",
+          "contactMatches": true,
+          "heldFloorClearanceM": 0.07899408042430878,
+          "propLiftM": 0,
+          "released": true,
+          "releasedFloorClearanceM": 0.001645103096961975
+        },
+        {
+          "target": "ankle",
+          "hit": "foot_R",
+          "contactMatches": true,
+          "heldFloorClearanceM": 0.26168137788772583,
+          "propLiftM": 0,
+          "released": true,
+          "releasedFloorClearanceM": -0.00009042024612426758
+        },
+        {
+          "target": "torso",
+          "hit": "pelvis",
+          "contactMatches": true,
+          "heldFloorClearanceM": 1.4827015399932861,
+          "propLiftM": 0,
+          "released": true,
+          "releasedFloorClearanceM": 0.00014722347259521484
+        },
+        {
+          "target": "prop",
+          "hit": "Foam block",
+          "contactMatches": true,
+          "heldFloorClearanceM": -9.834766387939453e-7,
+          "propLiftM": 0.4485246390104294,
+          "released": true,
+          "releasedFloorClearanceM": -0.000002086162567138672
+        }
+      ],
+      "resetClearedGrab": true,
+      "resetMs": 8.998870849609375
+    }
+  }
+}

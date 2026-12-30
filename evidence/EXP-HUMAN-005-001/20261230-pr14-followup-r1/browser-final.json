@@ -1,0 +1,100 @@
+﻿{
+  "device": {
+    "gpu": {
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "vendor": "Google Inc. (AMD)"
+    },
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "deviceMemory": 32
+  },
+  "chrome": "159.0.8154.113",
+  "fps_scope": "rAF intervals with WebGL draws",
+  "fixed_gesture": {
+    "same_inputs": true,
+    "dt": 0.004166666883975267,
+    "sample_count": 85,
+    "max_pelvis_position_difference_m": 0.2386939038298888,
+    "max_right_foot_position_difference_m": 0.8629641506801555,
+    "max_right_knee_angle_difference_deg": 80.73603820800781
+  },
+  "errors": [],
+  "original_restored": true,
+  "A": {
+    "drawn_samples": 171,
+    "median_frame_ms": 16.69999999999891,
+    "p95_frame_ms": 16.899999999999636,
+    "median_draw_commands": 11,
+    "unity_allocated_bytes": 27039406,
+    "unity_reserved_bytes": 74317824,
+    "js_heap_bytes": 46327772,
+    "mouse": [
+      {
+        "held": "hand_L",
+        "clearance": 0.015153080224990845,
+        "released": true,
+        "feedback": {
+          "ms": 2.699999988079071,
+          "label": "Left hand"
+        }
+      },
+      {
+        "held": "hand_L",
+        "clearance": 0.032647065818309784,
+        "released": true,
+        "feedback": {
+          "ms": 0.5999999642372131,
+          "label": "Left hand"
+        }
+      },
+      {
+        "held": "hand_L",
+        "clearance": 0.015074662864208221,
+        "released": true,
+        "feedback": {
+          "ms": 0.6000000238418579,
+          "label": "Left hand"
+        }
+      }
+    ],
+    "mouse_ui_feedback_median_ms": 0.6000000238418579
+  },
+  "B": {
+    "drawn_samples": 172,
+    "median_frame_ms": 16.69999999999709,
+    "p95_frame_ms": 16.899999999997817,
+    "median_draw_commands": 11.0,
+    "unity_allocated_bytes": 27104942,
+    "unity_reserved_bytes": 74317824,
+    "js_heap_bytes": 45541046,
+    "mouse": [
+      {
+        "held": "hand_L",
+        "clearance": 0.03512647747993469,
+        "released": true,
+        "feedback": {
+          "ms": 0.5,
+          "label": "Left hand"
+        }
+      },
+      {
+        "held": "hand_L",
+        "clearance": 0.021388113498687744,
+        "released": true,
+        "feedback": {
+          "ms": 1.5,
+          "label": "Left hand"
+        }
+      },
+      {
+        "held": "hand_L",
+        "clearance": 0.028871268033981323,
+        "released": true,
+        "feedback": {
+          "ms": 0.6000000238418579,
+          "label": "Left hand"
+        }
+      }
+    ],
+    "mouse_ui_feedback_median_ms": 0.6000000238418579
+  }
+}

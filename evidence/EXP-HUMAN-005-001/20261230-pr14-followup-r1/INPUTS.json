@@ -1,0 +1,18 @@
+{
+  "revision": "26883f27d2c344c4029b1b2fbe91b6f90b561001",
+  "sha256": {
+    "research/queue/reviews/PR14-INDEPENDENT-REVIEW.md": "c49bafd732b6271de8cf6dbdc63127a49e7aa0f76232875d8812e56d08f2fdf0",
+    "research/queue/reviews/PR14-INDEPENDENT-REVIEW.json": "895d4b823f6f3fc2542789fb38e6473be8b1953093e250c37b8c5369ba58d138",
+    "research/queue/EXPERIMENT-QUEUE.json": "bd7b125d195f936cd91130deef7f95c302dd26ccdef938a96528440bff6008c8",
+    "research/HUMAN-005/diagnose_pr14_energy_pendulum.py": "273b602eb1547ed6f87f3df2458066ddd1cf3506ab022e9dd6f77675743f4f42",
+    "research/HUMAN-005/pr14_diagnostic_results.json": "3016b72bdcebd4ef1fb03364215121d87f49fbe2ba2d207cd8be2cf000200402",
+    "research/HUMAN-005/HUMAN-005-VV-PROTOCOL.json": "88477e36c55787f2f97b2d5651cbd4c584c15a203f815b624b885892704e77bc",
+    "research/HUMAN-005/run_human005_validation.py": "206c3dcf5bb4a0e05e01577d54168a3d5419e8a78951b764e8cbf183e2daf16b",
+    "research/HUMAN-005/external/stanfordnmbl/silder2007_csv/silder2007_knee.csv": "08d27b441177efa60954f94c5db3428e2e97b63f32481ab810b760351cc1b16a",
+    "research/evidence/EXP-HUMAN-005-001/20261230-passive-ab-r1/Source/Assets/HUMAN-005/Human005Profile.json": "689f769427096c265c984043f9d30b5e634cb3a32bf670c5ffff23e25728164e",
+    "research/evidence/EXP-HUMAN-005-001/20261230-passive-ab-r1/Runs/unity-editor-r6/fixtures.json": "370dcd6b6a29fe0c8110c2132fe681f4dffad330e912ab01acf399532d7cb5f5",
+    "research/evidence/EXP-HUMAN-005-001/20261230-passive-ab-r1/SHA256-MANIFEST.json": "e165be77610834119e04f7fea61412370cfc8a1e4930e5b096c5d21b8a15ce8c",
+    "research/evidence/EXP-HUMAN-005-001/20261230-passive-ab-r1/WEBGL-SHA256.json": "633e6ae0c0768408050d9a68b5f2e965228aa6dd38f5d9e7de4ee9aef16d1dfb",
+    "research/evidence/EXP-HUMAN-005-001/20261230-passive-ab-r1/PLAYABLE-BASELINE-SHA256.json": "3a5b59f60b253a573a34d335413e02f06cc9ac2e8f17dfccf8f6179f097778ee"
+  }
+}

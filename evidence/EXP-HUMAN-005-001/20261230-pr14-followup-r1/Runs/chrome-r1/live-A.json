@@ -1,0 +1,2312 @@
+{
+  "platform": "WebGLPlayer",
+  "unity": "6000.7.1f1",
+  "experimental": false,
+  "corrected": false,
+  "steps": [
+    {
+      "time": 0,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -2.991615843939144e-8
+      },
+      "clinicalRates": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.008333333767950535,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.81736981580616e-7
+      },
+      "clinicalRates": {
+        "x": 1.7967902721238715e-9,
+        "y": 2.700494050600355e-9,
+        "z": -2.402251314537196e-11
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.01666666753590107,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 8.990719280177473e-10,
+        "y": 6.67315447344663e-9,
+        "z": -4.595186453570932e-8
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.02500000223517418,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": -1.7222712145326113e-10,
+        "y": 6.8813927889266324e-9,
+        "z": -3.898877665164946e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.03333333507180214,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 3.768445111518304e-9,
+        "y": 4.0746314766693104e-8,
+        "z": -7.89579779336691e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.0416666679084301,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 7.924100486889074e-9,
+        "y": 7.776053223551571e-8,
+        "z": -5.863815655260396e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.05000000447034836,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 1.2023015472095722e-8,
+        "y": 1.1407617961367578e-7,
+        "z": -4.727640501300812e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.05833333730697632,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 1.6165117244781868e-8,
+        "y": 1.5040996004245244e-7,
+        "z": -4.16581613649214e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.06666667014360428,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 2.0248890564289468e-8,
+        "y": 1.8693069137043494e-7,
+        "z": -3.063838960315479e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.07500000298023224,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 2.430751067095116e-8,
+        "y": 2.2316297076940828e-7,
+        "z": -2.3165469542618666e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.0833333358168602,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 2.8352388881103252e-8,
+        "y": 2.5908661882567685e-7,
+        "z": -2.0071215800498976e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.09166666865348816,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 3.238838530705834e-8,
+        "y": 2.949045381228643e-7,
+        "z": -1.826496287549162e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.10000000894069672,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 3.6420374271983746e-8,
+        "y": 3.306528242319473e-7,
+        "z": -1.7393535500787038e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.10833334177732468,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 4.045043056066788e-8,
+        "y": 3.6636714639826096e-7,
+        "z": -1.6983605632958643e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.11666667461395264,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 4.4479548932940816e-8,
+        "y": 4.020650123948144e-7,
+        "z": -1.6793180179774936e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.125,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 4.850821255786286e-8,
+        "y": 4.3775568769888196e-7,
+        "z": -1.6705108407677471e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.13333334028720856,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -3.742519538718625e-7
+      },
+      "clinicalRates": {
+        "x": 5.253679091765662e-8,
+        "y": 4.734427250241424e-7,
+        "z": -1.6663861401866598e-9
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.14166668057441711,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -5.014975954509282e-7
+      },
+      "clinicalRates": {
+        "x": 4.8829804200067883e-8,
+        "y": 5.3551641343574374e-8,
+        "z": -2.8685226993729884e-7
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.15000000596046448,
+      "clinicalAngles": {
+        "x": 0.06522933393716812,
+        "y": 0,
+        "z": -5.014975954509282e-7
+      },
+      "clinicalRates": {
+        "x": 9.10144137833413e-8,
+        "y": 1.797825177618506e-7,
+        "z": -1.5245653628426226e-7
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.15833334624767303,
+      "clinicalAngles": {
+        "x": 0.0661124438047409,
+        "y": 1.6391280155403365e-7,
+        "z": -0.00006117572047514841
+      },
+      "clinicalRates": {
+        "x": 1.932900309562683,
+        "y": 0.000003300969410702237,
+        "z": -0.1541435569524765
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.1666666716337204,
+      "clinicalAngles": {
+        "x": 0.053948719054460526,
+        "y": 0.000003188847813362372,
+        "z": 0.0020634171087294817
+      },
+      "clinicalRates": {
+        "x": 0.6641138792037964,
+        "y": 0.001706247334368527,
+        "z": -0.22946929931640625
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.17500001192092896,
+      "clinicalAngles": {
+        "x": 0.05601426586508751,
+        "y": 0.00041271737427450716,
+        "z": 0.0015270565636456013
+      },
+      "clinicalRates": {
+        "x": 0.2340540885925293,
+        "y": -0.03279798477888107,
+        "z": -0.019230127334594727
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.18333333730697632,
+      "clinicalAngles": {
+        "x": 0.05860498920083046,
+        "y": 0.0004823803319595754,
+        "z": 0.0013518205378204584
+      },
+      "clinicalRates": {
+        "x": 0.3067131042480469,
+        "y": -0.014568639919161797,
+        "z": -0.014139175415039062
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.19166667759418488,
+      "clinicalAngles": {
+        "x": 0.06144551560282707,
+        "y": 0.000474780797958374,
+        "z": 0.0012037487467750907
+      },
+      "clinicalRates": {
+        "x": 0.33033227920532227,
+        "y": -0.009857796132564545,
+        "z": -0.011947154998779297
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.20000001788139343,
+      "clinicalAngles": {
+        "x": 0.06288362294435501,
+        "y": 0.0008379070204682648,
+        "z": -0.051675137132406235
+      },
+      "clinicalRates": {
+        "x": 0.13556265830993652,
+        "y": 0.06016755849123001,
+        "z": -8.508553504943848
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.2083333432674408,
+      "clinicalAngles": {
+        "x": 0.06383703649044037,
+        "y": 0.0011782944202423096,
+        "z": -0.10342098027467728
+      },
+      "clinicalRates": {
+        "x": 0.16423416137695312,
+        "y": 0.0402502715587616,
+        "z": -5.496737957000732
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.21666668355464935,
+      "clinicalAngles": {
+        "x": 0.06534545123577118,
+        "y": 0.0013400018215179443,
+        "z": -0.14683939516544342
+      },
+      "clinicalRates": {
+        "x": 0.08670395612716675,
+        "y": 0.021731840446591377,
+        "z": -4.919033527374268
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.22500000894069672,
+      "clinicalAngles": {
+        "x": 0.06632283329963684,
+        "y": 0.0014858542708680034,
+        "z": -0.1892070770263672
+      },
+      "clinicalRates": {
+        "x": 0.09560245275497437,
+        "y": 0.015866635367274284,
+        "z": -4.891249656677246
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.23333334922790527,
+      "clinicalAngles": {
+        "x": 0.06650552153587341,
+        "y": 0.0016190409660339355,
+        "z": -0.22561918199062347
+      },
+      "clinicalRates": {
+        "x": 0.13866686820983887,
+        "y": 0.02256150357425213,
+        "z": -2.959152936935425
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.24166667461395264,
+      "clinicalAngles": {
+        "x": 0.06818970292806625,
+        "y": 0.0017011759337037802,
+        "z": -0.25035402178764343
+      },
+      "clinicalRates": {
+        "x": 0.17885172367095947,
+        "y": 0.009867397136986256,
+        "z": -2.968195915222168
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.25,
+      "clinicalAngles": {
+        "x": 0.07005871087312698,
+        "y": 0.0017209352226927876,
+        "z": -0.2728416621685028
+      },
+      "clinicalRates": {
+        "x": 0.19987428188323975,
+        "y": 0.0024447941686958075,
+        "z": -2.6432552337646484
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.25833335518836975,
+      "clinicalAngles": {
+        "x": 0.07143130898475647,
+        "y": 0.0017460881499573588,
+        "z": -0.2937067747116089
+      },
+      "clinicalRates": {
+        "x": 0.11707442998886108,
+        "y": 0.0030141177121549845,
+        "z": -2.470371723175049
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.2666666805744171,
+      "clinicalAngles": {
+        "x": 0.07259617000818253,
+        "y": 0.0017731784610077739,
+        "z": -0.31377169489860535
+      },
+      "clinicalRates": {
+        "x": 0.19636356830596924,
+        "y": 0.0022747553884983063,
+        "z": -2.0613961219787598
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.2750000059604645,
+      "clinicalAngles": {
+        "x": 0.07423295080661774,
+        "y": 0.001793653005734086,
+        "z": -0.3318159878253937
+      },
+      "clinicalRates": {
+        "x": 0.24689312279224396,
+        "y": 0.002695163246244192,
+        "z": -2.1671719551086426
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.28333336114883423,
+      "clinicalAngles": {
+        "x": 0.07656534761190414,
+        "y": 0.0018215480959042907,
+        "z": -0.3477224111557007
+      },
+      "clinicalRates": {
+        "x": 0.2539065480232239,
+        "y": 0.0032930937595665455,
+        "z": -1.8258085250854492
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.2916666865348816,
+      "clinicalAngles": {
+        "x": 0.07626600563526154,
+        "y": 0.0018664003582671285,
+        "z": -0.3608722984790802
+      },
+      "clinicalRates": {
+        "x": -0.49949413537979126,
+        "y": 0.00822748988866806,
+        "z": -1.6146771907806396
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.30000001192092896,
+      "clinicalAngles": {
+        "x": 0.07624044269323349,
+        "y": 0.0019306387985125184,
+        "z": -0.37189990282058716
+      },
+      "clinicalRates": {
+        "x": 0.040729820728302,
+        "y": 0.004755217581987381,
+        "z": -1.3432602882385254
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.3083333373069763,
+      "clinicalAngles": {
+        "x": 0.07661169022321701,
+        "y": 0.0019391034729778767,
+        "z": -0.38054129481315613
+      },
+      "clinicalRates": {
+        "x": 0.08698397874832153,
+        "y": 0.0007551433518528938,
+        "z": -0.9909629821777344
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.31666669249534607,
+      "clinicalAngles": {
+        "x": 0.0767645537853241,
+        "y": 0.0019440805772319436,
+        "z": -0.3869401812553406
+      },
+      "clinicalRates": {
+        "x": 0.22160644829273224,
+        "y": 0.0005757101462222636,
+        "z": -0.7182812094688416
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.32500001788139343,
+      "clinicalAngles": {
+        "x": 0.07710383832454681,
+        "y": 0.0019483714131638408,
+        "z": -0.390963077545166
+      },
+      "clinicalRates": {
+        "x": 0.08412516117095947,
+        "y": 0.0005232348921708763,
+        "z": -0.4729393720626831
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.3333333432674408,
+      "clinicalAngles": {
+        "x": 0.07727747410535812,
+        "y": 0.0019519033376127481,
+        "z": -0.3928249478340149
+      },
+      "clinicalRates": {
+        "x": 0.1008453369140625,
+        "y": 0.00043866835767403245,
+        "z": -0.20615467429161072
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.34166669845581055,
+      "clinicalAngles": {
+        "x": 0.07743886858224869,
+        "y": 0.00195133697707206,
+        "z": -0.3925850987434387
+      },
+      "clinicalRates": {
+        "x": 0.024178415536880493,
+        "y": -0.0003210403665434569,
+        "z": 0.17925208806991577
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.3500000238418579,
+      "clinicalAngles": {
+        "x": 0.07761143893003464,
+        "y": 0.0019472241401672363,
+        "z": -0.3902747929096222
+      },
+      "clinicalRates": {
+        "x": 0.04416839778423309,
+        "y": -0.0006303280824795365,
+        "z": 0.38548049330711365
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.3583333492279053,
+      "clinicalAngles": {
+        "x": 0.07770837843418121,
+        "y": 0.0019449295941740274,
+        "z": -0.38550856709480286
+      },
+      "clinicalRates": {
+        "x": -0.0020498037338256836,
+        "y": -0.0003082246403209865,
+        "z": 0.5585041046142578
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.36666667461395264,
+      "clinicalAngles": {
+        "x": 0.07773447781801224,
+        "y": 0.0019428582163527608,
+        "z": -0.378404438495636
+      },
+      "clinicalRates": {
+        "x": -0.19891859591007233,
+        "y": -0.0002949016634374857,
+        "z": 0.7577460408210754
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.3750000298023224,
+      "clinicalAngles": {
+        "x": 0.07730676978826523,
+        "y": 0.0019391033565625548,
+        "z": -0.36931294202804565
+      },
+      "clinicalRates": {
+        "x": 0.09005501866340637,
+        "y": -0.0004982658429071307,
+        "z": 1.2128877639770508
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.38333335518836975,
+      "clinicalAngles": {
+        "x": 0.07723166793584824,
+        "y": 0.001934811589308083,
+        "z": -0.35778021812438965
+      },
+      "clinicalRates": {
+        "x": 0.024078652262687683,
+        "y": -0.0006823746371082962,
+        "z": 1.4098659753799438
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "time": 0.3916666805744171,
+      "clinicalAngles": {
+        "x": 0.0771150216460228,
+        "y": 0.0019197314977645874,
+        "z": -0.3440324068069458
+      },
+      "clinicalRates": {
+        "x": 0.003941670060157776,
+        "y": -0.003916214220225811,
+        "z": 1.6509438753128052
+      },
+      "calculatedMoments": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "leftThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rightThighObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisExpected": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "pelvisObserved": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ]
+}

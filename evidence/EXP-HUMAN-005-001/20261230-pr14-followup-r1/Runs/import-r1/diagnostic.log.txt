@@ -1,0 +1,40 @@
+=== 1. SMALL-ANGLE 2 DEG @ 480 Hz (SYMPLECTIC EULER vs RK4 vs PR #14) ===
+  A knee small angle     | theory=0.5390% | pySE=0.5419% | PR14_iE=0.5437% | PR14_E=0.6446% | pyRK4=8.37e-09%
+  B knee small angle     | theory=0.5496% | pySE=0.5526% | PR14_iE=0.5592% | PR14_E=0.6616% | pyRK4=9.39e-09%
+  A elbow small angle    | theory=0.6772% | pySE=0.6818% | PR14_iE=0.6823% | PR14_E=0.7680% | pyRK4=3.29e-08%
+  B elbow small angle    | theory=0.6776% | pySE=0.6821% | PR14_iE=0.6823% | PR14_E=0.7699% | pyRK4=3.30e-08%
+
+=== 2. B KNEE RELEASE (hip=90 deg, knee=0 deg, pitch=-90 deg): EXPLICIT vs RK4 ===
+  b0_120_explicit  | max_dE_raw= +1.07330 J (@0.075s) | max_dE_corr= +1.11473 J (@0.075s) | stop_loss= 32.70 J | zeta01=0.0076 | zeta12=0.0075
+  b0_120_rk4       | max_dE_raw= -0.00000 J (@6.017s) | max_dE_corr= +0.00081 J (@0.200s) | stop_loss= 32.07 J | zeta01=0.0076 | zeta12=0.0075
+  b0_480_rk4       | max_dE_raw= -0.00000 J (@7.071s) | max_dE_corr= +0.00009 J (@0.198s) | stop_loss= 32.11 J | zeta01=0.0076 | zeta12=0.0075
+  b1_120_explicit  | max_dE_raw= +0.20791 J (@0.075s) | max_dE_corr= +1.21322 J (@0.075s) | stop_loss=  9.57 J | zeta01=0.2062 | zeta12=0.2204
+  b1_480_explicit  | max_dE_raw= -0.00000 J (@7.644s) | max_dE_corr= +0.09651 J (@0.071s) | stop_loss=  9.44 J | zeta01=0.2054 | zeta12=0.2195
+  b1_120_rk4       | max_dE_raw= -0.00000 J (@7.658s) | max_dE_corr= +0.00293 J (@0.008s) | stop_loss=  9.25 J | zeta01=0.2052 | zeta12=0.2192
+  b1_480_rk4       | max_dE_raw= -0.00000 J (@7.654s) | max_dE_corr= +0.00009 J (@0.231s) | stop_loss=  9.27 J | zeta01=0.2052 | zeta12=0.2192
+  b1_2400_rk4      | max_dE_raw= +0.00000 J (@7.653s) | max_dE_corr= +0.00000 J (@0.000s) | stop_loss=  9.31 J | zeta01=0.2052 | zeta12=0.2192
+
+=== 3. FREE-PENDULUM RELEASE FROM 60 DEG (NO 135 DEG STOP, NO 60.3 Nm CATAPULT) ===
+  hip=90, q0=45d, b=0.00, ad=0.00 | hit_stop=False | peaks>2d=8 | zeta01=-0.0000 | zeta12=-0.0000 | max_dE_corr=+6.85e-06 J
+  hip=90, q0=45d, b=0.20, ad=0.00 | hit_stop=False | peaks>2d=7 | zeta01=0.0368 | zeta12=0.0389 | max_dE_corr=+1.37e-06 J
+  hip=90, q0=45d, b=0.35, ad=0.00 | hit_stop=False | peaks>2d=6 | zeta01=0.0679 | zeta12=0.0721 | max_dE_corr=+2.83e-07 J
+  hip=90, q0=45d, b=0.45, ad=0.00 | hit_stop=False | peaks>2d=5 | zeta01=0.0890 | zeta12=0.0941 | max_dE_corr=+3.56e-07 J
+  hip=90, q0=45d, b=0.55, ad=0.00 | hit_stop=False | peaks>2d=4 | zeta01=0.1104 | zeta12=0.1160 | max_dE_corr=+4.35e-07 J
+  hip=90, q0=45d, b=0.65, ad=0.00 | hit_stop=False | peaks>2d=3 | zeta01=0.1319 | zeta12=0.1378 | max_dE_corr=+5.14e-07 J
+  hip=90, q0=45d, b=1.00, ad=0.00 | hit_stop=False | peaks>2d=2 | zeta01=0.2081 | zeta12=0.2137 | max_dE_corr=+7.88e-07 J
+
+=== 4. NON-EXTRAPOLATED POSTURE: hip=20 deg (INSIDE SILDER 2007), q0=0 deg ===
+  At (hip=20d, knee=0d, ankle=0d): tau_knee=6.838 Nm, U_el=2.390 J
+  hip=20, q0=0d, b=0.00, ad=0.00 | hit_stop=True  | peaks>2d=8 | zeta01=0.0000 | rest=68.82d
+  hip=20, q0=0d, b=0.35, ad=0.00 | hit_stop=False | peaks>2d=8 | zeta01=0.0613 | rest=81.39d
+  hip=20, q0=0d, b=0.50, ad=0.00 | hit_stop=False | peaks>2d=6 | zeta01=0.0883 | rest=81.60d
+  hip=20, q0=0d, b=0.65, ad=0.00 | hit_stop=False | peaks>2d=4 | zeta01=0.1174 | rest=81.66d
+  hip=20, q0=0d, b=1.00, ad=0.00 | hit_stop=False | peaks>2d=3 | zeta01=0.1900 | rest=81.68d
+
+=== 5. PR #14 ACTUAL TRACE: CLIPPED peaks[0]/peaks[1] vs UNCLIPPED peaks[1]/peaks[2] ===
+  [4] A knee release                   @ 120Hz | p0=135.00d p1=134.34d p2=133.69d | zeta(0->1)=0.00196 | zeta(1->2)=0.00198
+  [5] B knee release, no viscous term  @ 120Hz | p0=134.99d p1=134.47d p2=133.95d | zeta(0->1)=0.00171 | zeta(1->2)=0.00175
+  [6] B knee release                   @ 120Hz | p0=135.00d p1=101.21d p2=91.53d | zeta(0->1)=0.20012 | zeta(1->2)=0.21383
+  [7] B knee release                   @ 480Hz | p0=135.00d p1=101.26d p2=91.56d | zeta(0->1)=0.19950 | zeta(1->2)=0.21313
+
+Saved C:\Users\joshl\Desktop\ragdolls-lol-unity\Tools\HUMAN-005\Followup\Runs\import-r1\research\HUMAN-005\pr14_diagnostic_results.json

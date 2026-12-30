@@ -1,0 +1,132 @@
+{
+  "original_suite_semantically_identical": true,
+  "frozen_thresholds": {
+    "T1_mass_pct_abs_error_max": 2.0,
+    "T1_radius_of_gyration_pct_sl_abs_error_max": 5.0,
+    "T2_passive_moment_rmse_max_Nm": {
+      "hip": 6.0,
+      "knee": 3.4,
+      "ankle": 1.8,
+      "rationale": "2.0 x upper bound of published Silder et al. (2007) RMS fit error (2.5+0.5=3.0, 1.4+0.3=1.7, 0.7+0.2=0.9 Nm), pre-registered BEFORE running tests."
+    },
+    "T3_analytical_pendulum_period_rel_error_max": 0.005,
+    "T4_healthy_knee_damping_ratio_range": [
+      0.08,
+      0.15
+    ],
+    "T4_healthy_knee_visible_swings_range": [
+      5,
+      8
+    ],
+    "T5_rom_limit_abs_error_max_deg": 10.0,
+    "T6_undamped_energy_drift_rel_max": 0.0001,
+    "T6_damped_energy_excess_max_J": 1e-09,
+    "T7_rk4_temporal_convergence_120_to_480_max": 0.001
+  },
+  "reference_pulse_release": [
+    {
+      "hz": 120,
+      "b_Nms_rad": 0.0,
+      "max_positive_step_error_J": 1.3339089832697937e-09,
+      "max_abs_step_error_J": 1.9776669191173823e-09,
+      "final_residual_J": -2.965873096005822e-07,
+      "external_work_J": 1.9257746697715492,
+      "viscous_loss_J": 0.0,
+      "minimum_deg": 24.962090406438218,
+      "maximum_deg": 96.84403368236042,
+      "strict_positive_step_limit_J": 1e-09,
+      "strict_positive_step_pass": false
+    },
+    {
+      "hz": 120,
+      "b_Nms_rad": 1.0,
+      "max_positive_step_error_J": 5.3372849473376505e-09,
+      "max_abs_step_error_J": 5.3372849473376505e-09,
+      "final_residual_J": 2.2036508484646333e-07,
+      "external_work_J": 1.600036149072513,
+      "viscous_loss_J": 2.082403043331771,
+      "minimum_deg": 45.0,
+      "maximum_deg": 82.75205367146938,
+      "strict_positive_step_limit_J": 1e-09,
+      "strict_positive_step_pass": false
+    },
+    {
+      "hz": 480,
+      "b_Nms_rad": 0.0,
+      "max_positive_step_error_J": 1.538325022920617e-12,
+      "max_abs_step_error_J": 1.6964207816272392e-12,
+      "final_residual_J": -3.2004066063962e-10,
+      "external_work_J": 1.9257747820073774,
+      "viscous_loss_J": 0.0,
+      "minimum_deg": 24.961521355750676,
+      "maximum_deg": 96.84459920940998,
+      "strict_positive_step_limit_J": 1e-09,
+      "strict_positive_step_pass": true
+    },
+    {
+      "hz": 480,
+      "b_Nms_rad": 1.0,
+      "max_positive_step_error_J": 5.34533528551151e-12,
+      "max_abs_step_error_J": 5.34533528551151e-12,
+      "final_residual_J": 9.058118699556417e-10,
+      "external_work_J": 1.6000362207578644,
+      "viscous_loss_J": 2.082402895557871,
+      "minimum_deg": 45.0,
+      "maximum_deg": 82.75205281904056,
+      "strict_positive_step_limit_J": 1e-09,
+      "strict_positive_step_pass": true
+    },
+    {
+      "hz": 960,
+      "b_Nms_rad": 0.0,
+      "max_positive_step_error_J": 5.1514348342607263e-14,
+      "max_abs_step_error_J": 5.3290705182007514e-14,
+      "final_residual_J": -1.124456083800851e-11,
+      "external_work_J": 1.9257747824225604,
+      "viscous_loss_J": 0.0,
+      "minimum_deg": 24.96151760920864,
+      "maximum_deg": 96.84460392838102,
+      "strict_positive_step_limit_J": 1e-09,
+      "strict_positive_step_pass": true
+    },
+    {
+      "hz": 960,
+      "b_Nms_rad": 1.0,
+      "max_positive_step_error_J": 1.684763439868675e-13,
+      "max_abs_step_error_J": 1.684763439868675e-13,
+      "final_residual_J": 5.70854474801763e-11,
+      "external_work_J": 1.6000362210144248,
+      "viscous_loss_J": 2.082402894965705,
+      "minimum_deg": 45.0,
+      "maximum_deg": 82.75233703183481,
+      "strict_positive_step_limit_J": 1e-09,
+      "strict_positive_step_pass": true
+    },
+    {
+      "hz": 2400,
+      "b_Nms_rad": 0.0,
+      "max_positive_step_error_J": 3.552713678800501e-15,
+      "max_abs_step_error_J": 3.552713678800501e-15,
+      "final_residual_J": -1.5187850976872141e-13,
+      "external_work_J": 1.9257747824495572,
+      "viscous_loss_J": 0.0,
+      "minimum_deg": 24.961518015506154,
+      "maximum_deg": 96.84460395116812,
+      "strict_positive_step_limit_J": 1e-09,
+      "strict_positive_step_pass": true
+    },
+    {
+      "hz": 2400,
+      "b_Nms_rad": 1.0,
+      "max_positive_step_error_J": 3.3306690738754696e-15,
+      "max_abs_step_error_J": 3.3306690738754696e-15,
+      "final_residual_J": 1.4788170688007085e-12,
+      "external_work_J": 1.6000362210310117,
+      "viscous_loss_J": 2.0824028949266853,
+      "minimum_deg": 45.0,
+      "maximum_deg": 82.75233641426841,
+      "strict_positive_step_limit_J": 1e-09,
+      "strict_positive_step_pass": true
+    }
+  ]
+}
