@@ -1,0 +1,123 @@
+{
+  "F-lift-ui-120": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 1742,
+      "meanFps": 59.99903560677556,
+      "medianMs": 16.69999999999891,
+      "p95Ms": 16.799999999999272,
+      "medianDraws": 11.0,
+      "unityAllocatedBytes": 27268782,
+      "unityReservedBytes": 74317824,
+      "jsHeapBytes": 45800585
+    },
+    "result": {
+      "interactions": [
+        {
+          "limb": "hand_L",
+          "rep": 0,
+          "inputResponseMs": 33,
+          "resetMs": 78,
+          "hold": {
+            "id": "hand_L",
+            "clearance": -0.0002728402614593506,
+            "feedback": "Left hand"
+          },
+          "release": {
+            "clearance": -9.608268737792969e-05,
+            "grabbed": false
+          },
+          "peakClearance": -3.781914710998535e-05,
+          "initialClearance": -6.204843521118164e-05
+        },
+        {
+          "limb": "foot_R",
+          "rep": 0,
+          "inputResponseMs": 14,
+          "resetMs": 79,
+          "hold": {
+            "id": "foot_R",
+            "clearance": -9.837746620178223e-05,
+            "feedback": "Right foot"
+          },
+          "release": {
+            "clearance": -0.0004340335726737976,
+            "grabbed": false
+          },
+          "peakClearance": 0.011480867862701416,
+          "initialClearance": -6.254017353057861e-05
+        },
+        {
+          "limb": "upper_trunk",
+          "rep": 0,
+          "inputResponseMs": 24,
+          "resetMs": 85,
+          "hold": {
+            "id": "middle_trunk",
+            "clearance": 0.9296779632568359,
+            "feedback": "Waist"
+          },
+          "release": {
+            "clearance": -0.0004551634192466736,
+            "grabbed": false
+          },
+          "peakClearance": 1.8419361114501953,
+          "initialClearance": -6.254017353057861e-05
+        },
+        {
+          "limb": "hand_L",
+          "rep": 1,
+          "inputResponseMs": 14,
+          "resetMs": 74,
+          "hold": {
+            "id": "hand_L",
+            "clearance": -0.0002391338348388672,
+            "feedback": "Left hand"
+          },
+          "release": {
+            "clearance": -5.650520324707031e-05,
+            "grabbed": false
+          },
+          "peakClearance": -0.00010314583778381348,
+          "initialClearance": -6.254017353057861e-05
+        },
+        {
+          "limb": "foot_R",
+          "rep": 1,
+          "inputResponseMs": 26,
+          "resetMs": 77,
+          "hold": {
+            "id": "foot_R",
+            "clearance": -0.0001408606767654419,
+            "feedback": "Right foot"
+          },
+          "release": {
+            "clearance": -8.320808410644531e-05,
+            "grabbed": false
+          },
+          "peakClearance": 0.003780663013458252,
+          "initialClearance": -6.254017353057861e-05
+        },
+        {
+          "limb": "upper_trunk",
+          "rep": 1,
+          "inputResponseMs": 19,
+          "resetMs": 74,
+          "hold": {
+            "id": "middle_trunk",
+            "clearance": 0.9557684659957886,
+            "feedback": "Waist"
+          },
+          "release": {
+            "clearance": -8.249282836914062e-05,
+            "grabbed": false
+          },
+          "peakClearance": 1.8384580612182617,
+          "initialClearance": -6.254017353057861e-05
+        }
+      ]
+    }
+  }
+}

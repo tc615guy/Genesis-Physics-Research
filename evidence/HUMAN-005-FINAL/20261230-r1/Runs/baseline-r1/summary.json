@@ -1,0 +1,3103 @@
+{
+  "B-ankle-fold-120": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 307,
+      "meanFps": 57.382105007383046,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.800000000000182,
+      "medianDraws": 11,
+      "unityAllocatedBytes": 27301550,
+      "unityReservedBytes": 123863040,
+      "jsHeapBytes": 52482225
+    },
+    "result": {
+      "frames": 609,
+      "failure": "",
+      "grip": "foot_R"
+    },
+    "physics": {
+      "mode": "B",
+      "pattern": "ankle-fold",
+      "hz": 120,
+      "dt": 0.008333333767950535,
+      "mass": 75,
+      "unity": "6000.7.1f1",
+      "finite": true,
+      "failure": "",
+      "frames": 609,
+      "grips": [
+        {
+          "part": "foot_R",
+          "firstForce_s": 1.408333420753479,
+          "lastForce_s": 2.566666841506958,
+          "maxClearancePelvis_m": 0.7277911305427551,
+          "grabWork_J": -2114.2121549758667,
+          "trapezoidGrabWork_J": -2969.8928806370677
+        }
+      ],
+      "maxBodyLinear_m_s": 16.285350799560547,
+      "maxBodyAngular_rad_s": 195.8526611328125,
+      "finalWindowMaxCOM_m_s": 0.0032081233380147965,
+      "finalWindowMaxLink_m_s": 0.017177578061819077,
+      "maxPostReleaseMechanicalAddition16ms_J": 39.24775785856673,
+      "maxAdditionTick": 324,
+      "maxPostReleaseStep": {
+        "tick": 324,
+        "t_s": 2.700000047683716,
+        "dK_J": 54.41122930134401,
+        "dU_J": 0.3177227395489792,
+        "dGravity_J": -5.215534463524818,
+        "grabWork_J": 0,
+        "passiveWork_J": -0.2116001441254149,
+        "exactKneeLossEstimate_J": -0.04029065846570412,
+        "engineDampingEstimate_J": 0.08931586377790332,
+        "contactStaticEstimate_J": 58.29666749946773,
+        "contactSelfEstimate_J": 0,
+        "contactPropEstimate_J": 0,
+        "propReactionEstimate_J": 0,
+        "elasticIntegrationDefect_J": 0.10612259542356434,
+        "unassignedWork_J": -8.84034731221088,
+        "deltaCOMVel": {
+          "x": 0.21779958089192708,
+          "y": 0.2537913513183594,
+          "z": 0.15937876383463542
+        },
+        "externalImpulse_N_s": {
+          "x": 0,
+          "y": 15.357145309448242,
+          "z": -10.013656616210938
+        },
+        "unassignedImpulse_N_s": {
+          "x": 16.33496856689453,
+          "y": 9.80636215209961,
+          "z": 21.967063903808594
+        },
+        "contacts": [
+          {
+            "self": 12,
+            "other": -1,
+            "collider": "FrontGlass_Collider",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": -10.013656616210938
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": -10.013656616210938
+            },
+            "point": {
+              "x": -0.46808502078056335,
+              "y": 0.4835864305496216,
+              "z": 1.2999999523162842
+            },
+            "normal": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "separation": 0.0007819384336471558,
+            "pointMagnitudeSum": 10.013656616210938
+          },
+          {
+            "self": 15,
+            "other": -1,
+            "collider": "FrontGlass_Collider",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.9772564768791199,
+              "y": 0.9546322226524353,
+              "z": 1.2999999523162842
+            },
+            "normal": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "separation": 0.014459691941738129,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 6,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.8778775334358215,
+              "y": 0.013434519991278648,
+              "z": 0.8749005794525146
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.014414859935641289,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 2,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 15.228894233703613,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 15.228894233703613,
+              "z": 0
+            },
+            "point": {
+              "x": -0.366745263338089,
+              "y": 0,
+              "z": 0.5741215348243713
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.00223463773727417,
+            "pointMagnitudeSum": 15.228894233703613
+          },
+          {
+            "self": 5,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0.12825098633766174,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0.12825098633766174,
+              "z": 0
+            },
+            "point": {
+              "x": -0.7454701662063599,
+              "y": 0.008413195610046387,
+              "z": 0.7958287596702576
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": -0.0001431293785572052,
+            "pointMagnitudeSum": 0.12825098633766174
+          },
+          {
+            "self": 4,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.5820087790489197,
+              "y": 0.014614276587963104,
+              "z": 0.7448210716247559
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.014614272862672806,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 2,
+            "other": 8,
+            "collider": "forearm_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.454917311668396,
+              "y": 0.19227327406406403,
+              "z": 0.33847856521606445
+            },
+            "normal": {
+              "x": 0.394795686006546,
+              "y": 0.7136662602424622,
+              "z": 0.5786336660385132
+            },
+            "separation": 0.0005826801061630249,
+            "pointMagnitudeSum": 0
+          }
+        ],
+        "anglesBeforeAfter": {
+          "forearm_L": [
+            0.29355976961900265,
+            0.7727179771020543
+          ],
+          "forearm_R": [
+            -13.964887810018535,
+            -8.128532145377658
+          ],
+          "shank_L": [
+            102.10264692125554,
+            102.79998191475717
+          ],
+          "shank_R": [
+            0.5626821896047575,
+            -0.002454494595675867
+          ]
+        },
+        "axialAngularVelocityBeforeAfter": {
+          "forearm_L": [
+            -7.133142471313477,
+            -7.07464599609375
+          ],
+          "forearm_R": [
+            11.765613555908203,
+            11.600419998168945
+          ],
+          "shank_L": [
+            -3.4747750759124756,
+            -4.483492851257324
+          ],
+          "shank_R": [
+            -0.2168743759393692,
+            0.16441836953163147
+          ]
+        }
+      },
+      "postReleaseFrames": 300,
+      "motionSpanDeg": {
+        "forearm_L": 31.5,
+        "forearm_R": 26.35,
+        "shank_L": 109.86,
+        "shank_R": 82.39
+      }
+    }
+  },
+  "B-ankle-fold-240": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 306,
+      "meanFps": 54.96973072017532,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.800000000000182,
+      "medianDraws": 11.0,
+      "unityAllocatedBytes": 27563694,
+      "unityReservedBytes": 190971904,
+      "jsHeapBytes": 62020666
+    },
+    "result": {
+      "frames": 1216,
+      "failure": "",
+      "grip": "foot_R"
+    },
+    "physics": {
+      "mode": "B",
+      "pattern": "ankle-fold",
+      "hz": 240,
+      "dt": 0.004166666883975267,
+      "mass": 75,
+      "unity": "6000.7.1f1",
+      "finite": true,
+      "failure": "",
+      "frames": 1216,
+      "grips": [
+        {
+          "part": "foot_R",
+          "firstForce_s": 1.4041666984558105,
+          "lastForce_s": 2.562500238418579,
+          "maxClearancePelvis_m": 1.144679307937622,
+          "grabWork_J": 993.6470856050971,
+          "trapezoidGrabWork_J": 861.9899905916337
+        }
+      ],
+      "maxBodyLinear_m_s": 21.490310668945312,
+      "maxBodyAngular_rad_s": 1681.4991455078125,
+      "finalWindowMaxCOM_m_s": 0.010762939555365954,
+      "finalWindowMaxLink_m_s": 0.04265318438410759,
+      "maxPostReleaseMechanicalAddition16ms_J": 24.147238453928594,
+      "maxAdditionTick": 745,
+      "maxPostReleaseStep": {
+        "tick": 745,
+        "t_s": 3.1041667461395264,
+        "dK_J": 28.342467555691883,
+        "dU_J": -0.037127443309123986,
+        "dGravity_J": -2.5892297327518463,
+        "grabWork_J": 0,
+        "passiveWork_J": 0.038231323142260194,
+        "exactKneeLossEstimate_J": 0.012047288484639873,
+        "engineDampingEstimate_J": 0.02420757291731721,
+        "contactStaticEstimate_J": -28.927759677171707,
+        "contactSelfEstimate_J": 0,
+        "contactPropEstimate_J": -0.0005022651748731732,
+        "propReactionEstimate_J": 0.000481625203974545,
+        "elasticIntegrationDefect_J": 0.001103879833136208,
+        "unassignedWork_J": 54.67952330354635,
+        "deltaCOMVel": {
+          "x": 0.045317764282226565,
+          "y": 0.024311574300130208,
+          "z": 0.07527254740397135
+        },
+        "externalImpulse_N_s": {
+          "x": 3.4461731910705566,
+          "y": 1.2791415452957153,
+          "z": -0.00413039093837142
+        },
+        "unassignedImpulse_N_s": {
+          "x": -0.04734086990356445,
+          "y": 3.608804702758789,
+          "z": 5.649571418762207
+        },
+        "contacts": [
+          {
+            "self": 3,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 1.2791049480438232,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 1.2791049480438232,
+              "z": 0
+            },
+            "point": {
+              "x": -0.9943076968193054,
+              "y": 7.733702659606934e-06,
+              "z": -0.3604982793331146
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 7.741153240203857e-06,
+            "pointMagnitudeSum": 1.2791049480438232
+          },
+          {
+            "self": 0,
+            "other": 2,
+            "collider": "upper_trunk_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.199992299079895,
+              "y": 0.3296144902706146,
+              "z": -0.16977643966674805
+            },
+            "normal": {
+              "x": -0.8680139183998108,
+              "y": 0.4138433635234833,
+              "z": 0.274382084608078
+            },
+            "separation": 0.005678340792655945,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 6,
+            "other": -1,
+            "collider": "Foam block",
+            "prop": 0,
+            "impulse": {
+              "x": -0.005470741540193558,
+              "y": 3.659636422526091e-05,
+              "z": -0.00413039093837142
+            },
+            "rawPairImpulse": {
+              "x": 0.005470741540193558,
+              "y": -3.659636422526091e-05,
+              "z": 0.00413039093837142
+            },
+            "point": {
+              "x": -1.0223932266235352,
+              "y": 0.07402116060256958,
+              "z": 0.019016366451978683
+            },
+            "normal": {
+              "x": -0.79807049036026,
+              "y": 0.005338669288903475,
+              "z": -0.6025404930114746
+            },
+            "separation": 6.3069164752960205e-06,
+            "pointMagnitudeSum": 0.0068549602292478085
+          },
+          {
+            "self": 12,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.2191463708877563,
+              "y": 0,
+              "z": 0.750072717666626
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.0014433078467845917,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 14,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.487518072128296,
+              "y": 0.4428536593914032,
+              "z": 0.40336281061172485
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.012481875717639923,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 1,
+            "other": 4,
+            "collider": "upper_arm_L_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.1987165212631226,
+              "y": 0.28981542587280273,
+              "z": -0.1576819270849228
+            },
+            "normal": {
+              "x": -0.6140896677970886,
+              "y": 0.37881234288215637,
+              "z": -0.6923836469650269
+            },
+            "separation": 0.005737390369176865,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 13,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.4983776807785034,
+              "y": 0.4775702953338623,
+              "z": 0.29112425446510315
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.0016223341226577759,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 1,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.5,
+              "y": 0.4128079414367676,
+              "z": -0.26873475313186646
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.004007577896118164,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 0,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.5,
+              "y": 0.5410354137420654,
+              "z": -0.1725444793701172
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.016933530569076538,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 10,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.498956322669983,
+              "y": 0.14521878957748413,
+              "z": 0.2129722237586975
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.001043766736984253,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 0,
+            "other": 4,
+            "collider": "upper_arm_L_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.187188982963562,
+              "y": 0.3144024610519409,
+              "z": -0.13220101594924927
+            },
+            "normal": {
+              "x": -0.3579254448413849,
+              "y": 0.9251907467842102,
+              "z": -0.12614057958126068
+            },
+            "separation": 0.015845194458961487,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 15,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 3.451643943786621,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 3.451643943786621,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.5,
+              "y": 0.2731243371963501,
+              "z": 0.8925413489341736
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.005425199866294861,
+            "pointMagnitudeSum": 3.451643943786621
+          }
+        ],
+        "anglesBeforeAfter": {
+          "forearm_L": [
+            -105.68306623512207,
+            -104.16105420123311
+          ],
+          "forearm_R": [
+            -0.005046019861575115,
+            -0.037068894043953776
+          ],
+          "shank_L": [
+            71.66603990411475,
+            71.86527652220403
+          ],
+          "shank_R": [
+            22.087412804021167,
+            21.86354823133212
+          ]
+        },
+        "axialAngularVelocityBeforeAfter": {
+          "forearm_L": [
+            6.0079874992370605,
+            6.682786464691162
+          ],
+          "forearm_R": [
+            -0.0022938791662454605,
+            -0.20011845231056213
+          ],
+          "shank_L": [
+            0.9568361639976501,
+            0.7586612701416016
+          ],
+          "shank_R": [
+            -2.230894088745117,
+            1.1449257135391235
+          ]
+        }
+      },
+      "postReleaseFrames": 600,
+      "motionSpanDeg": {
+        "forearm_L": 138.84,
+        "forearm_R": 38.28,
+        "shank_L": 116.66,
+        "shank_R": 34.54
+      }
+    }
+  },
+  "B-ankle-fold-480": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 283,
+      "meanFps": 43.649936761575724,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 33.30000000000018,
+      "medianDraws": 11,
+      "unityAllocatedBytes": 28284590,
+      "unityReservedBytes": 367198208,
+      "jsHeapBytes": 57903859
+    },
+    "result": {
+      "frames": 2430,
+      "failure": "",
+      "grip": "foot_R"
+    },
+    "physics": {
+      "mode": "B",
+      "pattern": "ankle-fold",
+      "hz": 480,
+      "dt": 0.0020833334419876337,
+      "mass": 75,
+      "unity": "6000.7.1f1",
+      "finite": true,
+      "failure": "",
+      "frames": 2430,
+      "grips": [
+        {
+          "part": "foot_R",
+          "firstForce_s": 1.402083396911621,
+          "lastForce_s": 2.5604166984558105,
+          "maxClearancePelvis_m": 1.149444341659546,
+          "grabWork_J": 1136.0979917094387,
+          "trapezoidGrabWork_J": 1090.2493712064647
+        }
+      ],
+      "maxBodyLinear_m_s": 36.838645935058594,
+      "maxBodyAngular_rad_s": 312.0013732910156,
+      "finalWindowMaxCOM_m_s": 0.01741752187729273,
+      "finalWindowMaxLink_m_s": 0.3262234628200531,
+      "maxPostReleaseMechanicalAddition16ms_J": 1097.8665837013914,
+      "maxAdditionTick": 1823,
+      "maxPostReleaseStep": {
+        "tick": 1822,
+        "t_s": 3.7958335876464844,
+        "dK_J": 802.7122858759265,
+        "dU_J": 0.07205540524590148,
+        "dGravity_J": -0.11987685412168503,
+        "grabWork_J": 0,
+        "passiveWork_J": -0.07066961067169622,
+        "exactKneeLossEstimate_J": 0.0018393588965810448,
+        "engineDampingEstimate_J": 0.06953288654533658,
+        "contactStaticEstimate_J": -0.19315092207398266,
+        "contactSelfEstimate_J": 0,
+        "contactPropEstimate_J": 0,
+        "propReactionEstimate_J": 0,
+        "elasticIntegrationDefect_J": 0.0013857945742052624,
+        "unassignedWork_J": 802.9276017999924,
+        "deltaCOMVel": {
+          "x": 0.016209468841552735,
+          "y": -0.009412434895833334,
+          "z": -0.016781756083170573
+        },
+        "externalImpulse_N_s": {
+          "x": 0.662792444229126,
+          "y": 0.7690793871879578,
+          "z": 0
+        },
+        "unassignedImpulse_N_s": {
+          "x": 0.5529177188873291,
+          "y": 0.057277143001556396,
+          "z": -1.258631706237793
+        },
+        "contacts": [
+          {
+            "self": 8,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.7404791116714478,
+              "y": 0.006940264254808426,
+              "z": 0.9835070967674255
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.006940271705389023,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 4,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.8084468841552734,
+              "y": 0.0002512633800506592,
+              "z": 0.6951709985733032
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.0004992373287677765,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 11,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.4996325969696045,
+              "y": 0.058248523622751236,
+              "z": 0.662799596786499
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.0003674551844596863,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 10,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0.7690793871879578,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0.7690793871879578,
+              "z": 0
+            },
+            "point": {
+              "x": -1.398822546005249,
+              "y": 5.21540641784668e-08,
+              "z": 0.6483437418937683
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 5.960464477539063e-08,
+            "pointMagnitudeSum": 0.7690793871879578
+          },
+          {
+            "self": 11,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.4496326446533203,
+              "y": 0.008248485624790192,
+              "z": 0.662799596786499
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.008248500525951385,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 1,
+            "other": 5,
+            "collider": "forearm_L_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.9202890992164612,
+              "y": 0.08625886589288712,
+              "z": 0.6957936882972717
+            },
+            "normal": {
+              "x": -0.16962765157222748,
+              "y": 0.9732100963592529,
+              "z": 0.15520508587360382
+            },
+            "separation": 0.0021492838859558105,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 12,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.3821394443511963,
+              "y": 0,
+              "z": 1.0963987112045288
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 6.034970283508301e-07,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 12,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.5,
+              "y": 0.0069577693939208984,
+              "z": 1.1820329427719116
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.018452003598213196,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 1,
+            "other": 4,
+            "collider": "upper_arm_L_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.8991610407829285,
+              "y": 0.0903356671333313,
+              "z": 0.7053974270820618
+            },
+            "normal": {
+              "x": -0.07791154831647873,
+              "y": 0.9963650107383728,
+              "z": -0.03444712981581688
+            },
+            "separation": 1.5970319509506226e-05,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 3,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.5398707389831543,
+              "y": 0.009061932563781738,
+              "z": 0.7459900975227356
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.009061940014362335,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 5,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.9143521189689636,
+              "y": 0.017196517437696457,
+              "z": 0.690361499786377
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.017196517437696457,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 15,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0.662792444229126,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0.662792444229126,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.5,
+              "y": 0.586601197719574,
+              "z": 0.5206641554832458
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.0004468560218811035,
+            "pointMagnitudeSum": 0.662792444229126
+          },
+          {
+            "self": 10,
+            "other": 13,
+            "collider": "thigh_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.2969328165054321,
+              "y": 0.1174425482749939,
+              "z": 0.6356879472732544
+            },
+            "normal": {
+              "x": -0.3793822228908539,
+              "y": -0.44417524337768555,
+              "z": 0.8116511106491089
+            },
+            "separation": 0.018484920263290405,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 13,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.354438304901123,
+              "y": 3.203749656677246e-07,
+              "z": 0.4738275706768036
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 3.2782554626464844e-07,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 2,
+            "other": 8,
+            "collider": "forearm_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.6445651054382324,
+              "y": 0.18580809235572815,
+              "z": 0.8844403624534607
+            },
+            "normal": {
+              "x": -0.40003031492233276,
+              "y": 0.40294650197029114,
+              "z": -0.8231706619262695
+            },
+            "separation": 0.016496729105710983,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 9,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.8034530878067017,
+              "y": 0.003207016736268997,
+              "z": 1.0035067796707153
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.006389610469341278,
+            "pointMagnitudeSum": 0
+          }
+        ],
+        "anglesBeforeAfter": {
+          "forearm_L": [
+            -145.00445162650715,
+            -144.98372883256533
+          ],
+          "forearm_R": [
+            -22.114101768202993,
+            -22.547487516324054
+          ],
+          "shank_L": [
+            129.69898124374905,
+            129.64082901315555
+          ],
+          "shank_R": [
+            132.53763518356303,
+            132.45376046055526
+          ]
+        },
+        "axialAngularVelocityBeforeAfter": {
+          "forearm_L": [
+            0.38898590207099915,
+            -0.14224481582641602
+          ],
+          "forearm_R": [
+            -1.4976253509521484,
+            -7.0732598304748535
+          ],
+          "shank_L": [
+            -0.3647100329399109,
+            -2.12453556060791
+          ],
+          "shank_R": [
+            -1.0037107467651367,
+            1.333735704421997
+          ]
+        }
+      },
+      "postReleaseFrames": 1200,
+      "motionSpanDeg": {
+        "forearm_L": 145.01,
+        "forearm_R": 91.96,
+        "shank_L": 135.04,
+        "shank_R": 135.02
+      }
+    }
+  },
+  "B-torso-120": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [
+        [
+          "InvalidOperationException: Patch outside the valid deformation range.\n  at H3Lab.SpringPatch.Advance (H3Lab.ISurfaceMount mount, UnityEngine.Vector3 sphereWorld, System.Single radius, System.Single dt) [0x00000] in <00000000000000000000000000000000>:0 \n\n",
+          2
+        ]
+      ],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 280,
+      "meanFps": 56.947608200455576,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.800000000000182,
+      "medianDraws": 11.0,
+      "unityAllocatedBytes": 27104942,
+      "unityReservedBytes": 90308608,
+      "jsHeapBytes": 50668477
+    },
+    "result": {
+      "frames": 559,
+      "failure": "",
+      "grip": "middle_trunk"
+    },
+    "physics": {
+      "mode": "B",
+      "pattern": "torso",
+      "hz": 120,
+      "dt": 0.008333333767950535,
+      "mass": 75,
+      "unity": "6000.7.1f1",
+      "finite": true,
+      "failure": "",
+      "frames": 559,
+      "grips": [
+        {
+          "part": "middle_trunk",
+          "firstForce_s": 1.408333420753479,
+          "lastForce_s": 2.1500000953674316,
+          "maxClearancePelvis_m": 2.1556992530822754,
+          "grabWork_J": 1946.1839880029636,
+          "trapezoidGrabWork_J": 1857.5510369898893
+        }
+      ],
+      "maxBodyLinear_m_s": 38.14006423950195,
+      "maxBodyAngular_rad_s": 516.5315551757812,
+      "finalWindowMaxCOM_m_s": 0.019798013408587847,
+      "finalWindowMaxLink_m_s": 0.39345553517341614,
+      "maxPostReleaseMechanicalAddition16ms_J": 1475.593867898138,
+      "maxAdditionTick": 314,
+      "maxPostReleaseStep": {
+        "tick": 310,
+        "t_s": 2.5833334922790527,
+        "dK_J": 1344.620125924266,
+        "dU_J": 0.38624724534629973,
+        "dGravity_J": -20.699437618255615,
+        "grabWork_J": 0,
+        "passiveWork_J": -0.3748756864977605,
+        "exactKneeLossEstimate_J": 0.2662943170507117,
+        "engineDampingEstimate_J": 0.15018140191071797,
+        "contactStaticEstimate_J": 0.8820185661315918,
+        "contactSelfEstimate_J": 0,
+        "contactPropEstimate_J": 0,
+        "propReactionEstimate_J": 0,
+        "elasticIntegrationDefect_J": 0.011371558848539243,
+        "unassignedWork_J": 1323.830021145338,
+        "deltaCOMVel": {
+          "x": -0.014535675048828125,
+          "y": -0.08630533854166667,
+          "z": 0.05044509887695312
+        },
+        "externalImpulse_N_s": {
+          "x": 0,
+          "y": 0,
+          "z": 3.189647912979126
+        },
+        "unassignedImpulse_N_s": {
+          "x": -1.0901756286621094,
+          "y": -0.34374380111694336,
+          "z": 0.5937345027923584
+        },
+        "contacts": [
+          {
+            "self": 11,
+            "other": 15,
+            "collider": "foot_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.2735610008239746,
+              "y": 1.615385890007019,
+              "z": -1.135319709777832
+            },
+            "normal": {
+              "x": -0.08275598287582397,
+              "y": -0.7031384706497192,
+              "z": -0.7062207460403442
+            },
+            "separation": -0.0003913603723049164,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 12,
+            "other": -1,
+            "collider": "BackWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 3.189647912979126
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 3.189647912979126
+            },
+            "point": {
+              "x": 1.357790231704712,
+              "y": 1.5843403339385986,
+              "z": -1.2999999523162842
+            },
+            "normal": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "separation": 0.011946416459977627,
+            "pointMagnitudeSum": 3.189647912979126
+          },
+          {
+            "self": 3,
+            "other": 7,
+            "collider": "upper_arm_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 0.2514362931251526,
+              "y": 1.7145373821258545,
+              "z": -0.21684566140174866
+            },
+            "normal": {
+              "x": 0.06205816939473152,
+              "y": 0.06586315482854843,
+              "z": -0.9958970546722412
+            },
+            "separation": 0.012934252619743347,
+            "pointMagnitudeSum": 0
+          }
+        ],
+        "anglesBeforeAfter": {
+          "forearm_L": [
+            0.001160104545602358,
+            0.1950282877456185
+          ],
+          "forearm_R": [
+            -0.10883186070901293,
+            -1.6411627629691297
+          ],
+          "shank_L": [
+            55.17412468139043,
+            57.473617148501944
+          ],
+          "shank_R": [
+            101.92095705914403,
+            103.0720215192096
+          ]
+        },
+        "axialAngularVelocityBeforeAfter": {
+          "forearm_L": [
+            0.015003317967057228,
+            12.57844352722168
+          ],
+          "forearm_R": [
+            -0.11873358488082886,
+            33.51276397705078
+          ],
+          "shank_L": [
+            5.546849727630615,
+            4.775773048400879
+          ],
+          "shank_R": [
+            2.1740200519561768,
+            2.8856887817382812
+          ]
+        }
+      },
+      "postReleaseFrames": 300,
+      "motionSpanDeg": {
+        "forearm_L": 71.46,
+        "forearm_R": 93.51,
+        "shank_L": 135.02,
+        "shank_R": 104.6
+      }
+    }
+  },
+  "B-torso-240": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [
+        [
+          "InvalidOperationException: Patch outside the valid deformation range.\n  at H3Lab.SpringPatch.Advance (H3Lab.ISurfaceMount mount, UnityEngine.Vector3 sphereWorld, System.Single radius, System.Single dt) [0x00000] in <00000000000000000000000000000000>:0 \n\n",
+          1
+        ]
+      ],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 282,
+      "meanFps": 53.71223953373205,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.800000000000182,
+      "medianDraws": 11.0,
+      "unityAllocatedBytes": 27399854,
+      "unityReservedBytes": 157417472,
+      "jsHeapBytes": 57668090
+    },
+    "result": {
+      "frames": 1117,
+      "failure": "",
+      "grip": "middle_trunk"
+    },
+    "physics": {
+      "mode": "B",
+      "pattern": "torso",
+      "hz": 240,
+      "dt": 0.004166666883975267,
+      "mass": 75,
+      "unity": "6000.7.1f1",
+      "finite": true,
+      "failure": "",
+      "frames": 1117,
+      "grips": [
+        {
+          "part": "middle_trunk",
+          "firstForce_s": 1.4041666984558105,
+          "lastForce_s": 2.1500000953674316,
+          "maxClearancePelvis_m": 2.164790391921997,
+          "grabWork_J": 1906.1250347027858,
+          "trapezoidGrabWork_J": 1860.491310849438
+        }
+      ],
+      "maxBodyLinear_m_s": 43.27849578857422,
+      "maxBodyAngular_rad_s": 353.6730041503906,
+      "finalWindowMaxCOM_m_s": 0.00160953883884597,
+      "finalWindowMaxLink_m_s": 0.043239206075668335,
+      "maxPostReleaseMechanicalAddition16ms_J": 1566.0280320154056,
+      "maxAdditionTick": 611,
+      "maxPostReleaseStep": {
+        "tick": 611,
+        "t_s": 2.5458333492279053,
+        "dK_J": 1577.343519252563,
+        "dU_J": 0.008467457931641942,
+        "dGravity_J": -9.624288558959961,
+        "grabWork_J": 0,
+        "passiveWork_J": -0.007513587222201346,
+        "exactKneeLossEstimate_J": 0.10391069175734363,
+        "engineDampingEstimate_J": 0.0844986257440623,
+        "contactStaticEstimate_J": 3.0317320823669434,
+        "contactSelfEstimate_J": 0,
+        "contactPropEstimate_J": 0,
+        "propReactionEstimate_J": 0,
+        "elasticIntegrationDefect_J": 0.0009538707094405956,
+        "unassignedWork_J": 1564.88342151596,
+        "deltaCOMVel": {
+          "x": -0.09244644165039062,
+          "y": 0.010103556315104166,
+          "z": 0.07610829671223958
+        },
+        "externalImpulse_N_s": {
+          "x": 0,
+          "y": 0,
+          "z": 5.708559989929199
+        },
+        "unassignedImpulse_N_s": {
+          "x": -6.933483123779297,
+          "y": 3.822345018386841,
+          "z": -0.00043773651123046875
+        },
+        "contacts": [
+          {
+            "self": 3,
+            "other": 7,
+            "collider": "upper_arm_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 0.26472872495651245,
+              "y": 1.8992788791656494,
+              "z": -0.17861273884773254
+            },
+            "normal": {
+              "x": -0.04289547726511955,
+              "y": 0.09492349624633789,
+              "z": -0.9945599436759949
+            },
+            "separation": 0.017233461141586304,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 11,
+            "other": 15,
+            "collider": "foot_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.2873927354812622,
+              "y": 1.4643821716308594,
+              "z": -1.0674850940704346
+            },
+            "normal": {
+              "x": -0.34033435583114624,
+              "y": 0.9140345454216003,
+              "z": 0.22071093320846558
+            },
+            "separation": 0.017864927649497986,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 12,
+            "other": -1,
+            "collider": "BackWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 5.708559989929199
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 5.708559989929199
+            },
+            "point": {
+              "x": 1.4091033935546875,
+              "y": 1.518682599067688,
+              "z": -1.2999999523162842
+            },
+            "normal": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "separation": 0.0003083348274230957,
+            "pointMagnitudeSum": 5.708559989929199
+          },
+          {
+            "self": 15,
+            "other": -1,
+            "collider": "RightWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.5,
+              "y": 1.2973508834838867,
+              "z": -1.1394015550613403
+            },
+            "normal": {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 8.406490087509155e-05,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 12,
+            "other": -1,
+            "collider": "RightWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.5,
+              "y": 1.5095038414001465,
+              "z": -1.2395949363708496
+            },
+            "normal": {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.009675562381744385,
+            "pointMagnitudeSum": 0
+          }
+        ],
+        "anglesBeforeAfter": {
+          "forearm_L": [
+            -0.0022492316529901146,
+            -0.2994844784763127
+          ],
+          "forearm_R": [
+            -0.45458670866563655,
+            -1.2669105515262147
+          ],
+          "shank_L": [
+            57.404427332209714,
+            57.70389014617975
+          ],
+          "shank_R": [
+            60.57276767307104,
+            61.757081494016234
+          ]
+        },
+        "axialAngularVelocityBeforeAfter": {
+          "forearm_L": [
+            -0.004192297346889973,
+            14.468029022216797
+          ],
+          "forearm_R": [
+            -0.15005451440811157,
+            18.41556167602539
+          ],
+          "shank_L": [
+            0.6565873622894287,
+            12.866247177124023
+          ],
+          "shank_R": [
+            4.860104560852051,
+            4.986962795257568
+          ]
+        }
+      },
+      "postReleaseFrames": 600,
+      "motionSpanDeg": {
+        "forearm_L": 110.12,
+        "forearm_R": 77.83,
+        "shank_L": 135.14,
+        "shank_R": 94.55
+      }
+    }
+  },
+  "B-torso-480": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [
+        [
+          "InvalidOperationException: Patch outside the valid deformation range.\n  at H3Lab.SpringPatch.Advance (H3Lab.ISurfaceMount mount, UnityEngine.Vector3 sphereWorld, System.Single radius, System.Single dt) [0x00000] in <00000000000000000000000000000000>:0 \n\n",
+          3
+        ]
+      ],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 274,
+      "meanFps": 47.789308450335746,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.800000000000182,
+      "medianDraws": 11.0,
+      "unityAllocatedBytes": 27891374,
+      "unityReservedBytes": 266469376,
+      "jsHeapBytes": 69496874
+    },
+    "result": {
+      "frames": 2233,
+      "failure": "",
+      "grip": "middle_trunk"
+    },
+    "physics": {
+      "mode": "B",
+      "pattern": "torso",
+      "hz": 480,
+      "dt": 0.0020833334419876337,
+      "mass": 75,
+      "unity": "6000.7.1f1",
+      "finite": true,
+      "failure": "",
+      "frames": 2233,
+      "grips": [
+        {
+          "part": "middle_trunk",
+          "firstForce_s": 1.402083396911621,
+          "lastForce_s": 2.1500000953674316,
+          "maxClearancePelvis_m": 2.1692991256713867,
+          "grabWork_J": 1889.8955201168721,
+          "trapezoidGrabWork_J": 1870.3201717071784
+        }
+      ],
+      "maxBodyLinear_m_s": 35.67485427856445,
+      "maxBodyAngular_rad_s": 361.3817138671875,
+      "finalWindowMaxCOM_m_s": 0.06400984711017138,
+      "finalWindowMaxLink_m_s": 0.8616378903388977,
+      "maxPostReleaseMechanicalAddition16ms_J": 1532.1322181072048,
+      "maxAdditionTick": 1560,
+      "maxPostReleaseStep": {
+        "tick": 1560,
+        "t_s": 3.250000238418579,
+        "dK_J": 1512.136886959844,
+        "dU_J": 0.5158031324597729,
+        "dGravity_J": 0.09922115504741669,
+        "grabWork_J": 0,
+        "passiveWork_J": -0.5051011621561624,
+        "exactKneeLossEstimate_J": 0.010828717862800458,
+        "engineDampingEstimate_J": 0.2061775311510947,
+        "contactStaticEstimate_J": 91.73686357842962,
+        "contactSelfEstimate_J": 0,
+        "contactPropEstimate_J": 0,
+        "propReactionEstimate_J": 0,
+        "elasticIntegrationDefect_J": 0.01070197030361053,
+        "unassignedWork_J": 1421.221351947632,
+        "deltaCOMVel": {
+          "x": -0.9101070912679037,
+          "y": 0.4937280782063802,
+          "z": -0.45548165798187257
+        },
+        "externalImpulse_N_s": {
+          "x": -91.57086944580078,
+          "y": 54.83834457397461,
+          "z": 0
+        },
+        "unassignedImpulse_N_s": {
+          "x": 23.312835693359375,
+          "y": -16.276451110839844,
+          "z": -34.16112518310547
+        },
+        "contacts": [
+          {
+            "self": 8,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 0.6780555844306946,
+              "y": 0.014445841312408447,
+              "z": -0.14043137431144714
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.014445852488279343,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 12,
+            "other": -1,
+            "collider": "RightWall",
+            "prop": -1,
+            "impulse": {
+              "x": -0.678015410900116,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": -0.678015410900116,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.5,
+              "y": 0.5159511566162109,
+              "z": -1.1491941213607788
+            },
+            "normal": {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": -1.0907649993896484e-05,
+            "pointMagnitudeSum": 0.678015410900116
+          },
+          {
+            "self": 1,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 0.8071272373199463,
+              "y": 0,
+              "z": -0.6468970775604248
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.010240606963634491,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 9,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 0.652406632900238,
+              "y": 0.006405922584235668,
+              "z": -0.07081445306539536
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.00013679265975952148,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 10,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.1090279817581177,
+              "y": -6.183981895446777e-07,
+              "z": -1.0648980140686035
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": -6.109476089477539e-07,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 13,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0.2517847418785095,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0.2517847418785095,
+              "z": 0
+            },
+            "point": {
+              "x": 1.2642582654953003,
+              "y": -2.9802322387695312e-08,
+              "z": -0.9680778384208679
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": -2.9802322387695312e-08,
+            "pointMagnitudeSum": 0.2517847418785095
+          },
+          {
+            "self": 0,
+            "other": 2,
+            "collider": "upper_trunk_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 0.921968936920166,
+              "y": 0.17698787152767181,
+              "z": -0.6463751196861267
+            },
+            "normal": {
+              "x": 0.5305733680725098,
+              "y": -0.2878558337688446,
+              "z": -0.7972646355628967
+            },
+            "separation": 0.0006770491600036621,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 7,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 54.5865592956543,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 54.5865592956543,
+              "z": 0
+            },
+            "point": {
+              "x": 0.9282662272453308,
+              "y": 2.173706889152527e-05,
+              "z": -0.4028724431991577
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 2.1744519472122192e-05,
+            "pointMagnitudeSum": 54.5865592956543
+          },
+          {
+            "self": 15,
+            "other": -1,
+            "collider": "RightWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.5,
+              "y": 0.5253788232803345,
+              "z": -0.7578136920928955
+            },
+            "normal": {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.007051572203636169,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 0,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 0.9323078989982605,
+              "y": 0,
+              "z": -0.7612867951393127
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.0018201246857643127,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 6,
+            "other": -1,
+            "collider": "RightWall",
+            "prop": -1,
+            "impulse": {
+              "x": -90.89285278320312,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": -90.89285278320312,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.4999743700027466,
+              "y": 0.15837876498699188,
+              "z": -0.1553257554769516
+            },
+            "normal": {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 2.5600194931030273e-05,
+            "pointMagnitudeSum": 90.89285278320312
+          },
+          {
+            "self": 10,
+            "other": 13,
+            "collider": "thigh_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.1426944732666016,
+              "y": 0.07476548850536346,
+              "z": -1.0037111043930054
+            },
+            "normal": {
+              "x": -0.4809526801109314,
+              "y": -0.06808662414550781,
+              "z": -0.8740987777709961
+            },
+            "separation": 0.01928889751434326,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 3,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": 1.1292994022369385,
+              "y": 0.017822593450546265,
+              "z": -0.4030400812625885
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.01782260090112686,
+            "pointMagnitudeSum": 0
+          }
+        ],
+        "anglesBeforeAfter": {
+          "forearm_L": [
+            -7.740358834467494,
+            -16.679989604162508
+          ],
+          "forearm_R": [
+            -68.99445922158846,
+            -70.04281129691537
+          ],
+          "shank_L": [
+            82.636880994286,
+            82.35223286062572
+          ],
+          "shank_R": [
+            107.57424999365023,
+            107.46683160857343
+          ]
+        },
+        "axialAngularVelocityBeforeAfter": {
+          "forearm_L": [
+            -6.420612812042236,
+            -283.3013000488281
+          ],
+          "forearm_R": [
+            -9.709733963012695,
+            -10.747769355773926
+          ],
+          "shank_L": [
+            -1.700202465057373,
+            -2.9495601654052734
+          ],
+          "shank_R": [
+            -1.2706660032272339,
+            -0.2401948720216751
+          ]
+        }
+      },
+      "postReleaseFrames": 1200,
+      "motionSpanDeg": {
+        "forearm_L": 55.6,
+        "forearm_R": 81.7,
+        "shank_L": 104.41,
+        "shank_R": 135.03
+      }
+    }
+  },
+  "B-wrist-fold-120": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [
+        [
+          "InvalidOperationException: Patch outside the valid deformation range.\n  at H3Lab.SpringPatch.Advance (H3Lab.ISurfaceMount mount, UnityEngine.Vector3 sphereWorld, System.Single radius, System.Single dt) [0x00000] in <00000000000000000000000000000000>:0 \n\n",
+          5
+        ]
+      ],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 307,
+      "meanFps": 57.37674279520054,
+      "medianMs": 16.69999999999891,
+      "p95Ms": 16.80000000000109,
+      "medianDraws": 11,
+      "unityAllocatedBytes": 27334318,
+      "unityReservedBytes": 123863040,
+      "jsHeapBytes": 52216187
+    },
+    "result": {
+      "frames": 609,
+      "failure": "",
+      "grip": "hand_L"
+    },
+    "physics": {
+      "mode": "B",
+      "pattern": "wrist-fold",
+      "hz": 120,
+      "dt": 0.008333333767950535,
+      "mass": 75,
+      "unity": "6000.7.1f1",
+      "finite": true,
+      "failure": "",
+      "frames": 609,
+      "grips": [
+        {
+          "part": "hand_L",
+          "firstForce_s": 1.408333420753479,
+          "lastForce_s": 2.566666841506958,
+          "maxClearancePelvis_m": 1.3775687217712402,
+          "grabWork_J": 1531.7897392704972,
+          "trapezoidGrabWork_J": 1361.9181767995017
+        }
+      ],
+      "maxBodyLinear_m_s": 108.39291381835938,
+      "maxBodyAngular_rad_s": 489.35296630859375,
+      "finalWindowMaxCOM_m_s": 0.02747430555006393,
+      "finalWindowMaxLink_m_s": 0.06530505418777466,
+      "maxPostReleaseMechanicalAddition16ms_J": 7097.26955641862,
+      "maxAdditionTick": 340,
+      "maxPostReleaseStep": {
+        "tick": 340,
+        "t_s": 2.8333334922790527,
+        "dK_J": 6935.233049202456,
+        "dU_J": -1.5148479252198621,
+        "dGravity_J": -27.29569947719574,
+        "grabWork_J": 0,
+        "passiveWork_J": 2.0046191976239367,
+        "exactKneeLossEstimate_J": 0.0953913145028622,
+        "engineDampingEstimate_J": 1.4478112307545263,
+        "contactStaticEstimate_J": 0,
+        "contactSelfEstimate_J": -478.4652557373047,
+        "contactPropEstimate_J": 0,
+        "propReactionEstimate_J": 0,
+        "elasticIntegrationDefect_J": 0.4897712724040746,
+        "unassignedWork_J": 7385.941188810199,
+        "deltaCOMVel": {
+          "x": 0.2616513061523438,
+          "y": -0.054585164388020836,
+          "z": -0.18824371337890625
+        },
+        "externalImpulse_N_s": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unassignedImpulse_N_s": {
+          "x": 19.62384796142578,
+          "y": 2.035269260406494,
+          "z": -14.118278503417969
+        },
+        "contacts": [
+          {
+            "self": 3,
+            "other": 5,
+            "collider": "forearm_L_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": -22.77725601196289,
+              "y": -3.4485490322113037,
+              "z": -12.041117668151855
+            },
+            "rawPairImpulse": {
+              "x": -22.77725601196289,
+              "y": -3.4485490322113037,
+              "z": -12.041117668151855
+            },
+            "point": {
+              "x": -0.9813710451126099,
+              "y": 1.1824628114700317,
+              "z": -0.5291591286659241
+            },
+            "normal": {
+              "x": -0.8762528896331787,
+              "y": -0.13266748189926147,
+              "z": -0.4632280766963959
+            },
+            "separation": -0.07326045632362366,
+            "pointMagnitudeSum": 25.99393081665039
+          },
+          {
+            "self": 3,
+            "other": 4,
+            "collider": "upper_arm_L_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.1014087200164795,
+              "y": 1.2121307849884033,
+              "z": -0.48435652256011963
+            },
+            "normal": {
+              "x": 0.3553500771522522,
+              "y": -0.5778574347496033,
+              "z": -0.7347157597541809
+            },
+            "separation": -0.08557894825935364,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 11,
+            "other": 14,
+            "collider": "shank_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.2409934997558594,
+              "y": 0.35788044333457947,
+              "z": -1.01883065700531
+            },
+            "normal": {
+              "x": -0.3784671723842621,
+              "y": -0.10337192565202713,
+              "z": -0.9198243618011475
+            },
+            "separation": 0.006246574223041534,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 10,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.4894541501998901,
+              "y": 0.5287753939628601,
+              "z": -0.9635721445083618
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.010545909404754639,
+            "pointMagnitudeSum": 0
+          }
+        ],
+        "anglesBeforeAfter": {
+          "forearm_L": [
+            -3.2553097798933317,
+            -115.39192059310675
+          ],
+          "forearm_R": [
+            -0.30288468538336255,
+            -0.2050704534141091
+          ],
+          "shank_L": [
+            65.68093637972935,
+            65.08358852548754
+          ],
+          "shank_R": [
+            118.53399885660937,
+            120.23169701632939
+          ]
+        },
+        "axialAngularVelocityBeforeAfter": {
+          "forearm_L": [
+            1.701491117477417,
+            -460.6379699707031
+          ],
+          "forearm_R": [
+            -38.10194396972656,
+            -0.4900798797607422
+          ],
+          "shank_L": [
+            3.7154622077941895,
+            -1.2360543012619019
+          ],
+          "shank_R": [
+            4.526985168457031,
+            1.1049833297729492
+          ]
+        }
+      },
+      "postReleaseFrames": 300,
+      "motionSpanDeg": {
+        "forearm_L": 123.38,
+        "forearm_R": 63.67,
+        "shank_L": 129.66,
+        "shank_R": 135.15
+      }
+    }
+  },
+  "B-wrist-fold-240": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [
+        [
+          "InvalidOperationException: Patch outside the valid deformation range.\n  at H3Lab.SpringPatch.Advance (H3Lab.ISurfaceMount mount, UnityEngine.Vector3 sphereWorld, System.Single radius, System.Single dt) [0x00000] in <00000000000000000000000000000000>:0 \n\n",
+          1
+        ]
+      ],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 305,
+      "meanFps": 55.62242404347667,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.800000000000182,
+      "medianDraws": 11,
+      "unityAllocatedBytes": 27530926,
+      "unityReservedBytes": 157417472,
+      "jsHeapBytes": 58401077
+    },
+    "result": {
+      "frames": 1216,
+      "failure": "",
+      "grip": "hand_L"
+    },
+    "physics": {
+      "mode": "B",
+      "pattern": "wrist-fold",
+      "hz": 240,
+      "dt": 0.004166666883975267,
+      "mass": 75,
+      "unity": "6000.7.1f1",
+      "finite": true,
+      "failure": "",
+      "frames": 1216,
+      "grips": [
+        {
+          "part": "hand_L",
+          "firstForce_s": 1.4041666984558105,
+          "lastForce_s": 2.562500238418579,
+          "maxClearancePelvis_m": 1.4108664989471436,
+          "grabWork_J": 1531.9047927669344,
+          "trapezoidGrabWork_J": 1440.1770350972956
+        }
+      ],
+      "maxBodyLinear_m_s": 38.32109069824219,
+      "maxBodyAngular_rad_s": 300.9850158691406,
+      "finalWindowMaxCOM_m_s": 0.296614548284838,
+      "finalWindowMaxLink_m_s": 1.5182799100875854,
+      "maxPostReleaseMechanicalAddition16ms_J": 999.0580224182438,
+      "maxAdditionTick": 660,
+      "maxPostReleaseStep": {
+        "tick": 664,
+        "t_s": 2.766666889190674,
+        "dK_J": 796.0010025397744,
+        "dU_J": 0.08356771743132896,
+        "dGravity_J": -5.084404230117798,
+        "grabWork_J": 0,
+        "passiveWork_J": -0.07996157379273544,
+        "exactKneeLossEstimate_J": 0.06760908365230356,
+        "engineDampingEstimate_J": 0.09819250512211272,
+        "contactStaticEstimate_J": 0,
+        "contactSelfEstimate_J": 0,
+        "contactPropEstimate_J": 0,
+        "propReactionEstimate_J": 0,
+        "elasticIntegrationDefect_J": 0.0036061436385935175,
+        "unassignedWork_J": 791.1623614722238,
+        "deltaCOMVel": {
+          "x": 0.06415232340494792,
+          "y": -0.11596486409505208,
+          "z": -0.022542266845703124
+        },
+        "externalImpulse_N_s": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unassignedImpulse_N_s": {
+          "x": 4.811424255371094,
+          "y": -5.632786750793457,
+          "z": -1.6906700134277344
+        },
+        "contacts": [
+          {
+            "self": 10,
+            "other": 13,
+            "collider": "thigh_R_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.375363826751709,
+              "y": 0.8188337087631226,
+              "z": -0.561755895614624
+            },
+            "normal": {
+              "x": -0.3730852007865906,
+              "y": 0.8426592350006104,
+              "z": -0.3882433772087097
+            },
+            "separation": 0.013733312487602234,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 11,
+            "other": -1,
+            "collider": "LeftWall",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -1.4801394939422607,
+              "y": 0.8169931173324585,
+              "z": -0.6791018843650818
+            },
+            "normal": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "separation": 0.019860468804836273,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 3,
+            "other": 4,
+            "collider": "upper_arm_L_Geom",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.9438919425010681,
+              "y": 1.5056055784225464,
+              "z": -0.23937636613845825
+            },
+            "normal": {
+              "x": -0.36714601516723633,
+              "y": -0.43565666675567627,
+              "z": -0.8218315839767456
+            },
+            "separation": 0.0012565851211547852,
+            "pointMagnitudeSum": 0
+          }
+        ],
+        "anglesBeforeAfter": {
+          "forearm_L": [
+            -28.302826892124823,
+            -38.518793767678964
+          ],
+          "forearm_R": [
+            0.00357773012698404,
+            0.01798263243707399
+          ],
+          "shank_L": [
+            41.388159653095904,
+            40.43654354698388
+          ],
+          "shank_R": [
+            61.31328995269465,
+            61.82415395166576
+          ]
+        },
+        "axialAngularVelocityBeforeAfter": {
+          "forearm_L": [
+            -20.328948974609375,
+            -75.00466918945312
+          ],
+          "forearm_R": [
+            -0.02329838275909424,
+            -0.8996813893318176
+          ],
+          "shank_L": [
+            -2.2762348651885986,
+            -8.529327392578125
+          ],
+          "shank_R": [
+            3.341318368911743,
+            4.653441429138184
+          ]
+        }
+      },
+      "postReleaseFrames": 600,
+      "motionSpanDeg": {
+        "forearm_L": 101.23,
+        "forearm_R": 31.97,
+        "shank_L": 61.63,
+        "shank_R": 112.72
+      }
+    }
+  },
+  "B-wrist-fold-480": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 305,
+      "meanFps": 51.25964269508075,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.800000000000182,
+      "medianDraws": 11,
+      "unityAllocatedBytes": 28317358,
+      "unityReservedBytes": 367198208,
+      "jsHeapBytes": 57352502
+    },
+    "result": {
+      "frames": 2430,
+      "failure": "",
+      "grip": "hand_L"
+    },
+    "physics": {
+      "mode": "B",
+      "pattern": "wrist-fold",
+      "hz": 480,
+      "dt": 0.0020833334419876337,
+      "mass": 75,
+      "unity": "6000.7.1f1",
+      "finite": true,
+      "failure": "",
+      "frames": 2430,
+      "grips": [
+        {
+          "part": "hand_L",
+          "firstForce_s": 1.402083396911621,
+          "lastForce_s": 2.5604166984558105,
+          "maxClearancePelvis_m": 1.4020116329193115,
+          "grabWork_J": 1525.9051091740453,
+          "trapezoidGrabWork_J": 1477.90568496877
+        }
+      ],
+      "maxBodyLinear_m_s": 23.69072914123535,
+      "maxBodyAngular_rad_s": 269.5603942871094,
+      "finalWindowMaxCOM_m_s": 0.0008640505253800523,
+      "finalWindowMaxLink_m_s": 0.011476360261440277,
+      "maxPostReleaseMechanicalAddition16ms_J": 670.4110527061094,
+      "maxAdditionTick": 1520,
+      "maxPostReleaseStep": {
+        "tick": 1520,
+        "t_s": 3.1666667461395264,
+        "dK_J": 698.7912665966221,
+        "dU_J": 0.06010253448193037,
+        "dGravity_J": -0.20625829696655273,
+        "grabWork_J": 0,
+        "passiveWork_J": -0.055290617399452735,
+        "exactKneeLossEstimate_J": 0.06943015617513326,
+        "engineDampingEstimate_J": 0.05753472528019403,
+        "contactStaticEstimate_J": 3.7862018963787705,
+        "contactSelfEstimate_J": 0,
+        "contactPropEstimate_J": 0,
+        "propReactionEstimate_J": 0,
+        "elasticIntegrationDefect_J": 0.004811917082477635,
+        "unassignedWork_J": 694.9810619021318,
+        "deltaCOMVel": {
+          "x": -0.2615364074707031,
+          "y": 0.32094462076822916,
+          "z": -0.017284393310546875
+        },
+        "externalImpulse_N_s": {
+          "x": 0,
+          "y": 25.536447525024414,
+          "z": 0
+        },
+        "unassignedImpulse_N_s": {
+          "x": -19.615230560302734,
+          "y": 0.06668853759765625,
+          "z": -1.2963294982910156
+        },
+        "contacts": [
+          {
+            "self": 5,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.23865553736686707,
+              "y": 0.019984181970357895,
+              "z": -0.11488638818264008
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.01998419687151909,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 0,
+            "other": -1,
+            "collider": "Wood block",
+            "prop": 2,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.7268948554992676,
+              "y": 0.2013765126466751,
+              "z": -0.6088095903396606
+            },
+            "normal": {
+              "x": 0.04789680615067482,
+              "y": 0.9463533759117126,
+              "z": 0.31956416368484497
+            },
+            "separation": 0.013883024454116821,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 12,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0.004909335169941187,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0.004909335169941187,
+              "z": 0
+            },
+            "point": {
+              "x": -1.3606352806091309,
+              "y": 0,
+              "z": -0.9313374757766724
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.00011544674634933472,
+            "pointMagnitudeSum": 0.004909335169941187
+          },
+          {
+            "self": 7,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.4761846363544464,
+              "y": 0.007909506559371948,
+              "z": -0.529028594493866
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.007909510284662247,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 3,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 25.531538009643555,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 25.531538009643555,
+              "z": 0
+            },
+            "point": {
+              "x": -0.2768971025943756,
+              "y": 8.121132850646973e-07,
+              "z": -0.31022903323173523
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 8.121132850646973e-07,
+            "pointMagnitudeSum": 25.531538009643555
+          },
+          {
+            "self": 13,
+            "other": -1,
+            "collider": "Wood block",
+            "prop": 2,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.8087340593338013,
+              "y": 0.2198014259338379,
+              "z": -0.6921747922897339
+            },
+            "normal": {
+              "x": -0.6329426169395447,
+              "y": 0.7709166407585144,
+              "z": 0.07121217250823975
+            },
+            "separation": 0.0027738064527511597,
+            "pointMagnitudeSum": 0
+          },
+          {
+            "self": 2,
+            "other": -1,
+            "collider": "Floor",
+            "prop": -1,
+            "impulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rawPairImpulse": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "point": {
+              "x": -0.533500075340271,
+              "y": 0,
+              "z": -0.397896945476532
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "separation": 0.01604738086462021,
+            "pointMagnitudeSum": 0
+          }
+        ],
+        "anglesBeforeAfter": {
+          "forearm_L": [
+            -83.37682953801934,
+            -80.73999402780089
+          ],
+          "forearm_R": [
+            -1.112588083480183,
+            -2.434653799936426
+          ],
+          "shank_L": [
+            77.89661359708126,
+            77.23386668153658
+          ],
+          "shank_R": [
+            129.867632274735,
+            129.68144131796046
+          ]
+        },
+        "axialAngularVelocityBeforeAfter": {
+          "forearm_L": [
+            33.802982330322266,
+            -33.325904846191406
+          ],
+          "forearm_R": [
+            -2.7226052284240723,
+            -48.49468231201172
+          ],
+          "shank_L": [
+            -5.610633373260498,
+            -5.03599739074707
+          ],
+          "shank_R": [
+            -1.3930166959762573,
+            -0.6299951076507568
+          ]
+        }
+      },
+      "postReleaseFrames": 1200,
+      "motionSpanDeg": {
+        "forearm_L": 145.09,
+        "forearm_R": 24.42,
+        "shank_L": 107.13,
+        "shank_R": 135.09
+      }
+    }
+  }
+}
