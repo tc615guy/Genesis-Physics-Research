@@ -19,9 +19,21 @@
     "excess_mm": 127.0,
     "root_cause": "Non-overlapping end-to-end stacking of de Leva (1996) segments (trunk 0.710 m + head_neck 0.243 m)."
   },
+  "reconciled_model": {
+    "script_path": "research/HUMAN-002E/reconcile_human001_stature.py",
+    "xml_path": "research/HUMAN-002E/human001_reconciled_1750mm.xml",
+    "json_path": "research/HUMAN-002E/human001_reconciled_1750mm.json",
+    "stature_m": 1.75,
+    "mass_kg": 75.0,
+    "com_z_m": 0.9853,
+    "com_pct_stature": 56.3,
+    "torque_caps_unchanged": true
+  },
   "unblock_criteria": [
-    "Reconcile 1.877 m vs 1.750 m joint-center stack in human001.xml",
-    "Verify quiet-PD active stand parity against 20261229-phase4-v5 on local CPU MJCF",
+    "Pass REG-01-QUIET-STAND-3S on human001_reconciled_1750mm.xml",
+    "Pass REG-02-PASSIVE-0.5DEG monotonic contact parity vs e0-r2",
+    "Pass REG-03-COM-HEIGHT-AND-TORQUE-CAP and REG-04-JOINT-PIVOT-VISUAL-ALIGNMENT",
+    "Pass REG-05-PHASE4-V5-PUSH-PARITY before considering paid E1 spend",
     "Obtain explicit owner approval before any Stage E1 spend"
   ],
   "cloud_spend_authorized": false,

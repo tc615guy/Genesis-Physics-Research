@@ -3,38 +3,57 @@
   "experiment_id": "EXP-HUMAN-003-MESH-001",
   "program": "HUMAN-003",
   "created_at": "2026-12-29",
-  "status": "CONDITIONAL_GO_HOLD_PENDING_RIGHTS_AND_QUOTE",
+  "status": "FINALIZED_HOLD_PENDING_OWNER_APPROVAL_AND_LICENSE_SIGN",
   "owner": "REPLICATE_AND_BLENDER",
   "title": "Single Realistic Replicate-Generated Human Mesh (HUMAN-001/003/004 Conforming)",
-  "objective": "Generate one neutral symmetrical A-pose adult male exterior mesh (.glb + max 2K PBR) conforming to the 16-bone de Leva 1996 skeleton and watertight deformable-tissue tet-meshing gates (QA-01..QA-08). Local rigging only.",
+  "objective": "Generate one neutral symmetrical A-pose adult male exterior mesh (.glb + max 2K PBR) conforming to the reconciled 1.750 m 16-bone de Leva 1996 skeleton and watertight deformable-tissue tet-meshing gates (QA-01..QA-08). Local rigging only.",
   "spec_path": "research/HUMAN-003/HUMAN-003-REPLICATE-MESH-SPEC.md",
   "script_path": "research/HUMAN-001/replicate_single_human_job.py",
   "qa_script_path": "research/HUMAN-001/human001_blender_qa.py",
   "single_job_only": true,
   "excluded_jobs": ["uthana/create-character-v1"],
-  "candidate_models_not_yet_approved": [
-    {
-      "model": "tencent/hunyuan-3d-3.6",
-      "min_face_count": 40000,
-      "requires_blender_retopo_to_max_tris": 35000,
-      "license_caveat": "Community terms exclude EU, UK, and South Korea; verify hosted Replicate API redistribution terms."
-    },
-    {
-      "model": "firtoz/trellis",
-      "mode": "image_to_3d_only",
-      "license_note": "MIT code license; requires clean neutral A-pose input image."
-    }
-  ],
+  "recommended_candidate": {
+    "model": "firtoz/trellis",
+    "pinned_version": "e8f6c45206993f297372f5436b90350817bd9b4a0d52d2a76df50c1c8afa2b3c",
+    "version_pin_verified_readonly": true,
+    "mode": "image_to_3d_only",
+    "required_input": "Clean, rights-cleared, neutral symmetrical A-pose adult human front-view image (no background clutter, separated arms/legs).",
+    "public_cost_estimate_usd": [0.038, 0.046],
+    "live_invoice_verified": false,
+    "license_summary": "Microsoft TRELLIS core code/weights: MIT. Operator must still confirm wrapper third-party dependencies: DINOv2 (Apache 2.0) vs DINOv3 (Meta terms + attribution) and nvdiffrast/nvdiffrec (check non-commercial/redistribution clauses)."
+  },
+  "secondary_candidate_blocked": {
+    "model": "tencent/hunyuan-3d-3.6",
+    "metadata_version": "e317a3f2209d39e7f0d6298d67c53dbc7ecc78421aeede890da2438499e1d48a",
+    "versions_list_http_status": 404,
+    "min_face_count": 40000,
+    "requires_blender_retopo_to_max_tris": 35000,
+    "public_cost_estimate_usd": [0.5, 0.9],
+    "blockers": [
+      "HTTP 404 on versions endpoint (official moving endpoint — cannot version-pin cleanly)",
+      "Hosted 3.6 commercial/redistribution and EU/UK/South Korea territory terms unresolved (older Hunyuan3D-2 excludes EU/UK/SK)"
+    ]
+  },
+  "mesh_acceptance_criteria": {
+    "target_stature_m": 1.75,
+    "stature_tolerance_m": 0.005,
+    "max_triangles": 35000,
+    "uv_atlases": 1,
+    "pbr_maps": ["albedo", "normal", "roughness"],
+    "max_texture_px": 2048,
+    "joint_flexion_edge_loops": [3, 5],
+    "watertight_manifold": true,
+    "rig": "16-bone reconciled de Leva 1996 (human001_reconciled_1750mm.json), local Blender bind only"
+  },
   "cloud_spend_authorized": false,
   "authorized_spend_usd": 0.0,
   "requested_budget_cap_usd": 5.0,
   "pre_launch_blockers": [
-    "REPLICATE_API_TOKEN absent",
-    "Remove uthana/create-character-v1 from active submission list",
-    "Verify live Replicate invoice quote, pinned model version hash vs official moving endpoint, and schema",
-    "Verify commercial/redistribution and territory license terms (EU/UK/SK check for Hunyuan3D)",
+    "Supply clean rights-cleared neutral A-pose input image (for firtoz/trellis)",
+    "Confirm live wrapper license clearance (DINOv2/DINOv3 + nvdiffrast/nvdiffrec) and Replicate billing cap",
+    "Confirm live Replicate invoice estimate and single-POST guard (--submit-once, no retry)",
     "Explicit owner spend approval for EXP-HUMAN-003-MESH-001",
-    "Blender required locally for retopology (<= 35k tris), 16-bone rigging, and QA-01..QA-08"
+    "Blender locally for retopology (<= 35k tris), 16-bone binding, and QA-01..QA-08"
   ],
   "mandatory_gates": ["QA-01-SCALE", "QA-02-TOPOLOGY", "QA-03-RIG", "QA-04-JOINT-SYMMETRY", "QA-05-SKINNING", "QA-06-ORGANS", "QA-07-WATERTIGHT-TET", "QA-08-LAYER-CLEARANCE"]
 }

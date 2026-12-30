@@ -51,10 +51,10 @@
       "experiment_id": "EXP-HUMAN-003-B0-001",
       "program": "HUMAN-003",
       "title": "H3-B0 Layered Soft-Tissue Block Benchmark (Warp Damped Implicit FEM Primary vs XPBD Diagnostic)",
-      "status": "CONDITIONAL_GO_HOLD_PENDING_CPU_FIXES",
+      "status": "NO_GO_HOLD_PENDING_CANDIDATE_R7_CPU",
       "owner": "RUNPOD_GPU",
       "request_path": "research/queue/requests/EXP-HUMAN-003-B0-001.json",
-      "spec_path": "research/HUMAN-003/HUMAN-003-B0-REVISED-EXECUTION-PLAN.md",
+      "spec_path": "research/HUMAN-003/HUMAN-003-CANDIDATE-R7-SPEC.md",
       "cloud_spend_authorized": false,
       "max_cost_usd": 2.0
     },
@@ -62,7 +62,7 @@
       "experiment_id": "EXP-HUMAN-003-MESH-001",
       "program": "HUMAN-003",
       "title": "Single Realistic Replicate-Generated Human Mesh (HUMAN-001/003/004 Conforming)",
-      "status": "CONDITIONAL_GO_HOLD_PENDING_RIGHTS_AND_QUOTE",
+      "status": "FINALIZED_HOLD_PENDING_OWNER_APPROVAL_AND_LICENSE_SIGN",
       "owner": "REPLICATE_AND_BLENDER",
       "request_path": "research/queue/requests/EXP-HUMAN-003-MESH-001.json",
       "spec_path": "research/HUMAN-003/HUMAN-003-REPLICATE-MESH-SPEC.md",
@@ -83,11 +83,11 @@
     {
       "experiment_id": "EXP-HUMAN-004-INT-001",
       "program": "HUMAN-004",
-      "title": "Multi-Region One-Way Deformable Character Integration Harness (Unity WebGL)",
-      "status": "GO_LOCAL_ZERO_SPEND",
+      "title": "Playable Ragdolls V1 — Reconciled 1.750 m Rig + One-Way 8-Region Deformation (Unity WebGL)",
+      "status": "GO_PLAYABLE_V1_LOCAL_ZERO_SPEND",
       "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
       "request_path": "research/queue/requests/EXP-HUMAN-004-INT-001.json",
-      "spec_path": "research/HUMAN-004/HUMAN-004-INTEGRATION-SPEC.json",
+      "spec_path": "research/HUMAN-004/RAGDOLLS-V1-READINESS-PLAN.md",
       "cloud_spend_authorized": false,
       "max_cost_usd": 0.0
     }
@@ -111,6 +111,13 @@
       "review_path": "research/queue/reviews/PR10-INDEPENDENT-REVIEW.json",
       "pinned_commit": "973bd500d05e2d4fd1aeda984707b280aaaf765f",
       "verdict": "GO_CPU_AND_HUMAN004_CONDITIONAL_GO_B0_AND_MESH_NO_GO_002E_PAID"
+    },
+    {
+      "pr": 11,
+      "program": "HUMAN-004",
+      "review_path": "research/queue/reviews/PR11-INDEPENDENT-REVIEW.json",
+      "pinned_commit": "452b4f1a4719daedeac8331a6d8b05ccd3d6c056",
+      "verdict": "GO_R7_CPU_AND_V1_HOLD_RUNPOD_CONDITIONAL_GO_MESH_NO_GO_002E_PAID"
     }
   ]
 }

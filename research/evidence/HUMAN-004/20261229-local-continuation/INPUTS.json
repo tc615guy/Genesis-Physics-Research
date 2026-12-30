@@ -1,0 +1,33 @@
+{
+  "protocol_commit": "ac15370e2ba1b703d6ccf40cd0c17ce1b79ac431",
+  "protocol_inputs": {
+    "research/HUMAN-003/HUMAN-003-ARCHITECTURE.md": "e86a0be4816ae271fc17357ecf3c5e46ac2571916a33e9226682d3d70000c6df",
+    "research/HUMAN-003/HUMAN-003-B0-REVISED-EXECUTION-PLAN.md": "3118813ffeef99bae69673b82a604566d59432a2d2009ff804c345cb378025c1",
+    "research/HUMAN-003/HUMAN-003-REPLICATE-MESH-SPEC.md": "1d6b8eb8a9b8236a33322091e001b84bcc9155994cf73ad5f312d130b8d38697",
+    "research/HUMAN-003/HUMAN-003-RUNPOD-PLAN.md": "e5a49765bbd115ba2619623fab65876a422af23f3e9427bfec57f67cc242a138",
+    "research/HUMAN-003/HUMAN-003-SOLVER-DIAGNOSIS.md": "3614e6e07964ad89072753d98949806e9feb8cda6490ceeab67259622943ac1f",
+    "research/HUMAN-003/HUMAN-003-SPEC.json": "517222a6c4f1c9b6f060894b02bcf462bfa4498528afeee9012cf5e02810cbca",
+    "research/HUMAN-003/HUMAN-003-VERIFICATION-TESTS.py": "b518ffec27361f40dc9c5e9be4ca66e8b58fd05f89b2aea372d04914bf932347",
+    "research/HUMAN-003/requirements-h3-b0.txt": "68874772beabaf39c21418e65254b6c291c7fdaac7a19d6e59ac201a3199d851",
+    "research/HUMAN-003/runpod_h3_b0_deformable_bench.py": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417",
+    "research/HUMAN-003/validate_human003.py": "1a72f4739941b75f8a6e62dc2de977ee5fd41280bd5fecf73dba5fab142dc1be",
+    "research/HUMAN-004/HUMAN-004-INTEGRATION-PLAN.md": "a45ee23d2e93e429057e4e89c9d43910db9eb504ebc85c0a41496195cd0bde4a",
+    "research/HUMAN-004/HUMAN-004-INTEGRATION-SPEC.json": "8c35fcac79643de409d096fbe5351eb44511a7379c3dfae51eba79485a5a8495",
+    "research/queue/EXPERIMENT-QUEUE.json": "104917159a77e464bdea9c4e2ef7cc9938dfc97531c3f2a92aac1c7349637b54",
+    "research/queue/QUEUE-PROTOCOL.md": "230d1def3736e9e7254cd4780247eaf32e8616fd713e9b41bcb81043442931b1",
+    "research/queue/requests/EXP-HUMAN-002C-001.json": "b1c6dbd2d3e68ba05e0318514d9e0ad61d0b2fe5c5c6f49c39e820a8c3867116",
+    "research/queue/requests/EXP-HUMAN-002E-STUDY-001.json": "4ccc3eaf0a8a1027ba1dec1b526369a5fec2e96e152d002f6fbde5204457aa09",
+    "research/queue/requests/EXP-HUMAN-003-B0-001.json": "2e630a8847c0adb75dc1d766df791acb126d6d82d28206951eef1e65a23d9362",
+    "research/queue/requests/EXP-HUMAN-003-MESH-001.json": "55b8a3032672751479bcb42a19fb1ddbfc4ec81b5239b2d2355298a05df1d8f7",
+    "research/queue/requests/EXP-HUMAN-004-INT-001.json": "7b344f3207e07175bec4e1de90466dfa50e34a7744537b8ff807d0f344e45bba",
+    "research/queue/results/README.md": "c1f4b64ee8dbb18e2eeacdcc30abd162bb2cbfa0ab4e0891939e2c5dd75dcea6",
+    "research/queue/reviews/PR10-INDEPENDENT-REVIEW.json": "e0bc601d6cd3f04b2e32f386e70ffb24528b89022a022b07c3c64fdf02cbf3bc",
+    "research/queue/reviews/PR10-INDEPENDENT-REVIEW.md": "a0a7dc3a87bdc3a7eceaa1ae5b378e82734a35463b7737b519cf877581ac8496",
+    "research/queue/reviews/PR4-INDEPENDENT-REVIEW.json": "56686af220d00739a0dac5e814fd5df9362fe4a1d2796b5558f72d4dc14080b5",
+    "research/queue/reviews/PR4-INDEPENDENT-REVIEW.md": "0cdcfa02b8fa6dbf5de0442ef2ff1855bafe9f9bc44695581441227313519700",
+    "research/queue/reviews/PR4-REVIEW-CHECKLIST.md": "d02a39b56ec77691746385ef287e588b8d9731f52b6e88c45440f07653b83c2d",
+    "research/queue/reviews/PR6-INDEPENDENT-REVIEW.json": "3ea235d4ac3667497d0ae44baadfee1386348b8aee43a3bc53bb69ac3fdefea3",
+    "research/queue/reviews/PR6-INDEPENDENT-REVIEW.md": "9863fa434a6464d8fdc402945495622cfa8873237d10aaebe2366b133c1cbad4",
+    "research/queue/reviews/README.md": "ada60fac3ddc7b6905eb469c928bf488d1dd03c0a6fb42e5d098e8fc5e564d46"
+  }
+}

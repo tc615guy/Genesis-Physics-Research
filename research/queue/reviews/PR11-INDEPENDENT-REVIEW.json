@@ -1,0 +1,109 @@
+{
+  "schema": "genesis.independent_review.v1",
+  "review_id": "PR11-INDEPENDENT-REVIEW",
+  "date": "2026-12-29",
+  "reviewer": "GENESIS_BRAIN_OMEGA",
+  "repository": "https://github.com/tc615guy/Genesis-Physics-Research",
+  "pull_request": 11,
+  "draft": true,
+  "head_sha": "452b4f1a4719daedeac8331a6d8b05ccd3d6c056",
+  "base_sha": "ac15370e2ba1b703d6ccf40cd0c17ce1b79ac431",
+  "cloud_spend_usd": 0.0,
+  "github_write_access": false,
+  "preserved_locomotion_baseline": "20261229-phase4-v5",
+  "phase5_promoted": false,
+  "acceptance_thresholds_modified": false,
+  "evidence_verification": {
+    "downloaded_files": 76,
+    "manifest_entries": 75,
+    "sha256_verified_ok": 75,
+    "sha256_mismatches": 0,
+    "repeat_csv_byte_identical": "18/18",
+    "candidate_r6_sha256": "4b891d29d49887d1cd769108297b39f18358bccbe355abdb8e3048adf45148f5",
+    "frozen_b0_sha256": "b0c062c8a3b5c79d048fa4d9bdfe6785c4fd76b46083d026a4bf9131d30b8417"
+  },
+  "objective_1_fem_and_xpbd_audit": {
+    "verification_script": "research/HUMAN-003/HUMAN-003-CONVERGENCE-EXPERIMENTS.py",
+    "all_experiments_passed": true,
+    "fem_results": {
+      "min_det_f": 0.747505,
+      "max_positive_energy_excess_pct": 0.0,
+      "max_hom_work_err_pct": 4.3003,
+      "max_hom_finite_ramp_relax_err_pct": 2.7249,
+      "hom_16_to_20_delta_pct": 6.0669,
+      "lay_16_to_20_delta_pct": 6.2466,
+      "max_loaded_rel_residual": 0.252553,
+      "peak_load_rel_residual_20_hom": 0.001107,
+      "temporal_120_to_240_max_delta_pct": 0.612
+    },
+    "xpbd_results": {
+      "min_det_f": 0.592754,
+      "max_positive_energy_excess_pct_one_sided": 0.0,
+      "xpbd_20_hom_excess_j": -0.001588,
+      "xpbd_20_hom_work_j": 0.005167,
+      "xpbd_20_hom_u_plus_d_j": 0.003579,
+      "xpbd_20_hom_load_n_vs_proj_n": [2.5097, 1.0976],
+      "max_hom_work_err_pct": 62.8914,
+      "max_loaded_rel_residual": 0.723244,
+      "false_pass_warning": "One-sided positive energy excess (0.00%) masks a +62.89% momentum-reaction over-report caused by dumping 49.1% unconverged residual into contact normal reaction."
+    },
+    "root_causes": [
+      "Worst FEM rel residual (0.25255) occurs at t=0.0021s tiny onset load (F=0.0097 N); peak-load residual (0.001107) still exceeds 1e-4 because 24 Jacobi iterations (w=0.44) stall.",
+      "Layered grids fix n_skin=1 (dz_skin=2.50 mm) at all 3 resolutions under a 10:1 E contrast (40 kPa / 4 kPa), causing monotonic bending softening (-7.4%, -5.9%).",
+      "Homogeneous non-monotonic jump (1.4982 -> 1.6089 -> 1.5169 N) matches discrete node-ring sampling aliasing around Hertz radius a=6.325 mm.",
+      "One-sided energy balance hides XPBD over-reported reaction work; candidate-r7 must track two-sided |excess_J|/peak_work."
+    ]
+  },
+  "objective_2_stature_reconciliation": {
+    "reconciliation_script": "research/HUMAN-002E/reconcile_human001_stature.py",
+    "output_xml": "research/HUMAN-002E/human001_reconciled_1750mm.xml",
+    "output_json": "research/HUMAN-002E/human001_reconciled_1750mm.json",
+    "original_stature_m": 1.877,
+    "reconciled_stature_m": 1.75,
+    "mass_kg_preserved": 75.0,
+    "reconciled_com_z_m": 0.9853,
+    "reconciled_com_pct_stature": 56.3,
+    "torque_caps_unchanged": true,
+    "actuator_dofs": 37,
+    "pr11_visual_stub_max_pivot_offset_mm": -118.8
+  },
+  "objective_3_replicate_readiness": {
+    "primary_candidate": "firtoz/trellis",
+    "primary_version": "e8f6c45206993f297372f5436b90350817bd9b4a0d52d2a76df50c1c8afa2b3c",
+    "primary_mode": "image_to_3d_only",
+    "primary_public_est_usd": [0.038, 0.046],
+    "primary_license_notes": "Core MIT; verify deployed wrapper third-party dependencies (DINOv2 Apache 2.0 vs DINOv3 Meta terms; nvdiffrast/nvdiffrec).",
+    "secondary_candidate": "tencent/hunyuan-3d-3.6",
+    "secondary_metadata_version": "e317a3f2209d39e7f0d6298d67c53dbc7ecc78421aeede890da2438499e1d48a",
+    "secondary_versions_list_http_status": 404,
+    "secondary_license_caveat": "Hosted 3.6 commercial/redistribution and EU/UK/SK territory terms unresolved; older Hunyuan3D-2 excludes EU/UK/SK.",
+    "excluded_jobs": ["uthana/create-character-v1"],
+    "proposed_cap_usd": 5.0,
+    "authorized_spend_usd": 0.0
+  },
+  "objective_4_unity_v1_audit": {
+    "int_01_16_links_75kg_caps": true,
+    "int_02_on_off_pose_diff_m_deg": [0.0, 0.0],
+    "int_03_visual_height_m": 1.74999988,
+    "int_04_geometry_tris_renderers": [17472, 2],
+    "int_04_actual_draw_calls": null,
+    "int_05_editor_chrome_peak_diff_m": 1.648440957069397e-7,
+    "int_06_max_end_residual_m": 7.008322882029461e-6,
+    "int_07_mesh_colliders": 0,
+    "browser": "Chrome 159.0.8154.113 SwiftShader (0 JS errors)",
+    "open_v1_gaps": [
+      "Real GPU browser FPS timing (SwiftShader invalid for FPS claim)",
+      "Actual draw-call profiler count",
+      "Production PBR materials and continuous skinned mesh",
+      "Reconciled 1.750 m joint-pivot alignment"
+    ]
+  },
+  "decisions": {
+    "A_human_003_candidate_r7_cpu": { "verdict": "GO", "authorized_spend_usd": 0.0 },
+    "B_runpod_h3_b0_gpu_benchmark": { "verdict": "NO_GO_HOLD", "proposed_cap_usd": 2.0, "authorized_spend_usd": 0.0 },
+    "C_replicate_single_human_pilot": { "verdict": "CONDITIONAL_GO_HOLD_SPEND", "proposed_cap_usd": 5.0, "authorized_spend_usd": 0.0 },
+    "D_playable_ragdolls_v1_human_004": { "verdict": "GO", "authorized_spend_usd": 0.0 },
+    "E_human_002e_paid_rl_training": { "verdict": "NO_GO", "authorized_spend_usd": 0.0 }
+  },
+  "keep_issues_open": [7, 8, 9]
+}
