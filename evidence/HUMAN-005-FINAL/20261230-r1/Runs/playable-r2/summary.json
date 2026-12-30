@@ -1,0 +1,188 @@
+{
+  "F-ui-120": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 1218,
+      "meanFps": 59.998817757285565,
+      "medianMs": 16.69999999999891,
+      "p95Ms": 16.799999999999272,
+      "medianDraws": 11.0,
+      "unityAllocatedBytes": 27268782,
+      "unityReservedBytes": 74317824,
+      "jsHeapBytes": 46563248
+    },
+    "result": {
+      "interactions": [
+        {
+          "limb": "hand_L",
+          "rep": 0,
+          "inputResponseMs": 34,
+          "resetMs": 76,
+          "hold": {
+            "id": "hand_L",
+            "clearance": -7.590651512145996e-05,
+            "feedback": "Left hand"
+          },
+          "release": {
+            "clearance": -0.0005042850971221924,
+            "grabbed": false
+          },
+          "initialClearance": -6.254017353057861e-05
+        },
+        {
+          "limb": "foot_R",
+          "rep": 0,
+          "failure": "page.waitForFunction: Timeout 1500ms exceeded."
+        },
+        {
+          "limb": "upper_trunk",
+          "rep": 0,
+          "inputResponseMs": 20,
+          "resetMs": 138,
+          "hold": {
+            "id": "middle_trunk",
+            "clearance": 1.2775609493255615,
+            "feedback": "Waist"
+          },
+          "release": {
+            "clearance": -0.0001674443483352661,
+            "grabbed": false
+          },
+          "initialClearance": -6.251037120819092e-05
+        },
+        {
+          "limb": "hand_L",
+          "rep": 1,
+          "inputResponseMs": 23,
+          "resetMs": 123,
+          "hold": {
+            "id": "hand_L",
+            "clearance": 0.5412384271621704,
+            "feedback": "Left hand"
+          },
+          "release": {
+            "clearance": -0.00011998414993286133,
+            "grabbed": false
+          },
+          "initialClearance": -6.264448165893555e-05
+        },
+        {
+          "limb": "foot_R",
+          "rep": 1,
+          "failure": "page.waitForFunction: Timeout 1500ms exceeded."
+        },
+        {
+          "limb": "upper_trunk",
+          "rep": 1,
+          "inputResponseMs": 27,
+          "resetMs": 103,
+          "hold": {
+            "id": "middle_trunk",
+            "clearance": 1.5312845706939697,
+            "feedback": "Waist"
+          },
+          "release": {
+            "clearance": -7.562339305877686e-05,
+            "grabbed": false
+          },
+          "initialClearance": -6.270408630371094e-05
+        }
+      ]
+    }
+  },
+  "F-ui-240": {
+    "browser": {
+      "failure": null,
+      "consoleErrors": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 1236,
+      "meanFps": 59.80577638639564,
+      "medianMs": 16.69999999999891,
+      "p95Ms": 16.799999999999272,
+      "medianDraws": 11.0,
+      "unityAllocatedBytes": 27268782,
+      "unityReservedBytes": 74317824,
+      "jsHeapBytes": 46512837
+    },
+    "result": {
+      "interactions": [
+        {
+          "limb": "hand_L",
+          "rep": 0,
+          "inputResponseMs": 48,
+          "resetMs": 141,
+          "hold": {
+            "id": "hand_L",
+            "clearance": -6.097555160522461e-05,
+            "feedback": "Left hand"
+          },
+          "release": {
+            "clearance": -0.0002468675374984741,
+            "grabbed": false
+          },
+          "initialClearance": -1.284480094909668e-05
+        },
+        {
+          "limb": "foot_R",
+          "rep": 0,
+          "failure": "page.waitForFunction: Timeout 1500ms exceeded."
+        },
+        {
+          "limb": "upper_trunk",
+          "rep": 0,
+          "inputResponseMs": 36,
+          "resetMs": 134,
+          "hold": {
+            "id": "middle_trunk",
+            "clearance": 1.2723937034606934,
+            "feedback": "Waist"
+          },
+          "release": {
+            "clearance": -5.170702934265137e-06,
+            "grabbed": false
+          },
+          "initialClearance": -1.2755393981933594e-05
+        },
+        {
+          "limb": "hand_L",
+          "rep": 1,
+          "inputResponseMs": 32,
+          "resetMs": 107,
+          "hold": {
+            "id": "hand_L",
+            "clearance": 0.46389055252075195,
+            "feedback": "Left hand"
+          },
+          "release": {
+            "clearance": -1.6987323760986328e-05,
+            "grabbed": false
+          },
+          "initialClearance": -1.2964010238647461e-05
+        },
+        {
+          "limb": "foot_R",
+          "rep": 1,
+          "failure": "page.waitForFunction: Timeout 1500ms exceeded."
+        },
+        {
+          "limb": "upper_trunk",
+          "rep": 1,
+          "inputResponseMs": 34,
+          "resetMs": 83,
+          "hold": {
+            "id": "middle_trunk",
+            "clearance": 1.5604356527328491,
+            "feedback": "Waist"
+          },
+          "release": {
+            "clearance": -2.16066837310791e-05,
+            "grabbed": false
+          },
+          "initialClearance": -1.2755393981933594e-05
+        }
+      ]
+    }
+  }
+}
