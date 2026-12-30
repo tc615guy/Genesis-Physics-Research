@@ -1,0 +1,31 @@
+{
+  "revision": "f166d44b478fa0ba95c7b82138fa4ad7a8fbf81f",
+  "sha256": {
+    "research/HUMAN-002E/human001_reconciled_1750mm.xml": "800572875547d3a69290ef7457a7a5953cdcbd47c87315b24538c50610237033",
+    "research/HUMAN-005/HUMAN-005-REPORT.md": "68aced7207206626d6ac2bbd880ddf1c7f20248c04e6601d98dd11a08ee0aa00",
+    "research/HUMAN-005/HUMAN-005-RESULTS.json": "ae227b044ef19b920228df81a11bd1362870645ef010bfbd86b4779a609536f6",
+    "research/HUMAN-005/HUMAN-005-VV-PROTOCOL.json": "88477e36c55787f2f97b2d5651cbd4c584c15a203f815b624b885892704e77bc",
+    "research/HUMAN-005/external/stanfordnmbl/DigitizedPassiveMoments_Silder2007.mat": "8e71b6a66c4853e75360713541a435b757906b8fcf6b7258458e9949b2edde8f",
+    "research/HUMAN-005/external/stanfordnmbl/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "research/HUMAN-005/external/stanfordnmbl/PROVENANCE.json": "69d7fa7ca4004110ab1369f5e63179d691d95392d025abc904e35159e0d4942f",
+    "research/HUMAN-005/external/stanfordnmbl/PassiveCalibration.m": "dfefb55684389bdf49bd4ba61df22b3eb6f3d9482fd8cee61646c3fc9e472c23",
+    "research/HUMAN-005/external/stanfordnmbl/PreviousResults/CompliantTendon_LaiUhlrich2022/Settings_PassiveCal.m": "659db9f0163ddb567c075c99d07febea6632233206cb46023cdc6b1d8222ae33",
+    "research/HUMAN-005/external/stanfordnmbl/PreviousResults/RigidTendon_LaiUhlrich2022/Settings_PassiveCal.m": "d2645a26b9a7b81779181b3ed6a4107aa7f7705ecd899e314d23ce75ca940351",
+    "research/HUMAN-005/external/stanfordnmbl/README.md": "3deb345e561beda229f79f739c67538ccc067f2f0db5690131636f1515a5b5c3",
+    "research/HUMAN-005/external/stanfordnmbl/helperFunctions/CostPassiveCalibration.m": "a7579d6f5b04417abf04ad3c858dee0a04e0a3d43bb2aa7a2876044690853813",
+    "research/HUMAN-005/external/stanfordnmbl/helperFunctions/NonlinConstraints.m": "e1fecbb2177df2e26e50d27d332729cb8800a9a5fdbdf7b27eb28f4d67bca2cc",
+    "research/HUMAN-005/external/stanfordnmbl/helperFunctions/computeModelPassiveMoments.m": "5075d85d07f5edddda5ee43d52434caa79a9b0a4d983fa0f30b0f7d2d85348ed",
+    "research/HUMAN-005/external/stanfordnmbl/helperFunctions/computeModelPassiveMoments_theSlowWay.m": "9e0f56c6f6cb666f2ef55333416625ab91da5565385260d57da1521ddfaeb671",
+    "research/HUMAN-005/external/stanfordnmbl/helperFunctions/computeNewPassiveParams.m": "7e9cd2ff57dc72409391336a63725e9d1936c7768a9e021d8cafa4c34cf8c834",
+    "research/HUMAN-005/external/stanfordnmbl/helperFunctions/loadSilderPassiveMoments.m": "eda1a69bfd6f44b9da393bd26e380de9166a7f8afb0ec8e9a3a7562bd04411f8",
+    "research/HUMAN-005/external/stanfordnmbl/helperFunctions/updateAndSaveModel.m": "3209014fd405a0c75867080f6bff71991a182a19f382e751825fbf9bf288c0ee",
+    "research/HUMAN-005/external/stanfordnmbl/silder2007_csv/silder2007_ankle.csv": "ce903f5cc584380c486e291aab9cd0cc428360aee782c52f400ec62f0dc626f6",
+    "research/HUMAN-005/external/stanfordnmbl/silder2007_csv/silder2007_hip.csv": "ae7b41e8ea8fc306437f8e0971ef1e8e2e32562025537d4aed5715d55b3454c4",
+    "research/HUMAN-005/external/stanfordnmbl/silder2007_csv/silder2007_knee.csv": "08d27b441177efa60954f94c5db3428e2e97b63f32481ab810b760351cc1b16a",
+    "research/HUMAN-005/run_human005_validation.py": "206c3dcf5bb4a0e05e01577d54168a3d5419e8a78951b764e8cbf183e2daf16b",
+    "research/evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r1/human001.xml": "ead92f1705fee0dd6352ec49199c54bc53118aee4849efd1cc56841bb3382aca",
+    "research/evidence/HUMAN-004/20261229-local-continuation/Source/Assets/HUMAN-004/Phase4Archive/Human002DBalance.cs": "65ec8c2b4c6f3493f37f1ac5a78ce1a79f58ebd91dd706ecdf10e9a205e35683",
+    "research/queue/EXPERIMENT-QUEUE.json": "ec21c634b365d3b4e2a296576fe2cd37e6084ef1df83963b55bac36fef24f5df",
+    "research/queue/requests/EXP-HUMAN-005-001.json": "ba19ae54fb9723138fddd9eefc547b77eed654ea6de4d4baeeaa37f4befcaccb"
+  }
+}

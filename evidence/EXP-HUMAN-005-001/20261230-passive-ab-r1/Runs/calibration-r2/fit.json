@@ -1,0 +1,223 @@
+{
+  "formula": "potential exponential in signed joint combination, tangent continuation above observed stretch",
+  "optimizerCost": 12.769582671603066,
+  "optimizerEvaluations": 33,
+  "optimizerConverged": true,
+  "parameters": {
+    "terms": [
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "logAmplitude": -0.8099957009783832,
+        "slope": 1.970286949014388,
+        "maxStretch": 1.3962634015954636
+      },
+      {
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "logAmplitude": 1.8847047474113277,
+        "slope": 5.347833439430783,
+        "maxStretch": 0.2617993877991494
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "logAmplitude": -8.49602564721452,
+        "slope": 4.779772049619769,
+        "maxStretch": 2.0943951023931953
+      },
+      {
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "logAmplitude": 1.339309791036749,
+        "slope": 11.01196945517335,
+        "maxStretch": 0.0
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "logAmplitude": 0.7278575281968748,
+        "slope": 4.2168541469134615,
+        "maxStretch": 0.3490658503988659
+      },
+      {
+        "axis": [
+          -1.0,
+          0.5550994626477805,
+          0.0
+        ],
+        "logAmplitude": -0.3273303713838659,
+        "slope": 2.9892597364697537,
+        "maxStretch": 1.4243969837097554
+      },
+      {
+        "axis": [
+          1.0,
+          -1.4999999999999998,
+          0.0
+        ],
+        "logAmplitude": -2.710882583467277,
+        "slope": 6.275576285361559,
+        "maxStretch": 1.0035643198967394
+      },
+      {
+        "axis": [
+          0.0,
+          -0.5401422502220392,
+          1.0
+        ],
+        "logAmplitude": 1.4361761625754972,
+        "slope": 5.737685926202519,
+        "maxStretch": 0.3490658503988659
+      }
+    ],
+    "inertias": [
+      {
+        "segment": "head_neck",
+        "radii": [
+          30.3,
+          31.5,
+          26.1
+        ]
+      },
+      {
+        "segment": "upper_trunk",
+        "radii": [
+          50.5,
+          32.0,
+          46.5
+        ]
+      },
+      {
+        "segment": "middle_trunk",
+        "radii": [
+          48.2,
+          38.3,
+          46.8
+        ]
+      },
+      {
+        "segment": "pelvis",
+        "radii": [
+          61.5,
+          55.1,
+          58.7
+        ]
+      },
+      {
+        "segment": "upper_arm",
+        "radii": [
+          28.5,
+          26.9,
+          15.8
+        ]
+      },
+      {
+        "segment": "forearm",
+        "radii": [
+          27.6,
+          26.5,
+          12.1
+        ]
+      },
+      {
+        "segment": "hand",
+        "radii": [
+          62.8,
+          51.3,
+          40.1
+        ]
+      },
+      {
+        "segment": "thigh",
+        "radii": [
+          32.9,
+          32.9,
+          14.9
+        ]
+      },
+      {
+        "segment": "shank",
+        "radii": [
+          25.1,
+          24.6,
+          10.2
+        ]
+      },
+      {
+        "segment": "foot",
+        "radii": [
+          25.7,
+          24.5,
+          12.4
+        ]
+      }
+    ],
+    "kneeDamping": 1.0
+  },
+  "heldout": {
+    "hip": {
+      "calibration": {
+        "n": 192,
+        "rmse_Nm": 0.15589055442775154,
+        "max_abs_Nm": 0.6498925810699632,
+        "zero_torque_rmse_Nm": 13.14117248204905
+      },
+      "heldout": {
+        "n": 192,
+        "rmse_Nm": 0.5747949843789448,
+        "max_abs_Nm": 2.2975847154568303,
+        "zero_torque_rmse_Nm": 14.802027706431723
+      },
+      "threshold_Nm": 6.0,
+      "pass": true
+    },
+    "knee": {
+      "calibration": {
+        "n": 242,
+        "rmse_Nm": 0.23759082880558446,
+        "max_abs_Nm": 0.6718517860188733,
+        "zero_torque_rmse_Nm": 9.764336755906891
+      },
+      "heldout": {
+        "n": 242,
+        "rmse_Nm": 1.3019907938016675,
+        "max_abs_Nm": 11.761956008708589,
+        "zero_torque_rmse_Nm": 5.632949166905831
+      },
+      "threshold_Nm": 3.4,
+      "pass": true
+    },
+    "ankle": {
+      "calibration": {
+        "n": 102,
+        "rmse_Nm": 0.2659141097373429,
+        "max_abs_Nm": 0.5412019917789124,
+        "zero_torque_rmse_Nm": 10.080923863695359
+      },
+      "heldout": {
+        "n": 102,
+        "rmse_Nm": 0.47613516637230247,
+        "max_abs_Nm": 1.0063100932351339,
+        "zero_torque_rmse_Nm": 5.897765814189233
+      },
+      "threshold_Nm": 1.8,
+      "pass": true
+    }
+  }
+}
