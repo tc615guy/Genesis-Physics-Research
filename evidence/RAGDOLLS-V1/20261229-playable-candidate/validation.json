@@ -1,0 +1,485 @@
+﻿{
+  "editor": {
+    "platform": "WindowsEditor",
+    "quiet_standing_drift_mm": 2.718329429626465,
+    "quiet_standing_pass": true,
+    "trials": [
+      {
+        "scenario": "Level stance",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.46645450592041016,
+        "end_pelvis_m": 0.46998101472854614,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": null,
+        "estimated_max_torque_Nm": 150.0,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Weight shift",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.4742060899734497,
+        "end_pelvis_m": 0.49120038747787476,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": null,
+        "estimated_max_torque_Nm": 150.0,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Gentle push",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.6179965734481812,
+        "end_pelvis_m": 0.6922725439071655,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": null,
+        "estimated_max_torque_Nm": 150.0,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Voluntary left",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.46749281883239746,
+        "end_pelvis_m": 0.49582070112228394,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": false,
+        "estimated_max_torque_Nm": 150.0,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Voluntary right",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.3390580415725708,
+        "end_pelvis_m": 0.33931344747543335,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": false,
+        "estimated_max_torque_Nm": 169.38636779785156,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Passive transition",
+        "controller_status": "PASS",
+        "minimum_pelvis_m": 0.16763079166412354,
+        "end_pelvis_m": 0.17001351714134216,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": null,
+        "estimated_max_torque_Nm": 87.48788452148438,
+        "pose_equal_on_off": true
+      }
+    ],
+    "height_m": 1.75,
+    "com_m": 0.9852837920188904,
+    "mass_kg": 75.0,
+    "rotational_coordinates": 37,
+    "hip90_pivot_error_m": 5.2452087118126656e-09,
+    "knee90_pivot_error_m": 1.788151848813868e-10,
+    "visual_height": 1.75,
+    "triangles": 18496,
+    "peak_depth_mm": [
+      5.133343860507011,
+      7.670156192034483,
+      7.689590100198984,
+      7.678508758544922,
+      4.142824560403824,
+      4.140345845371485,
+      5.129869561642408,
+      5.130839068442583
+    ],
+    "release_depth_mm": [
+      0.07808574446244165,
+      0.008254179192590527,
+      0.0017389054391969694,
+      0.021874631784157827,
+      0.042401767132105306,
+      0.005274823706713505,
+      0.04301679291529581,
+      0.0
+    ]
+  },
+  "web": {
+    "platform": "WebGLPlayer",
+    "quiet_standing_drift_mm": 2.7237534523010254,
+    "quiet_standing_pass": true,
+    "trials": [
+      {
+        "scenario": "Level stance",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.4709070920944214,
+        "end_pelvis_m": 0.491653174161911,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": null,
+        "estimated_max_torque_Nm": 150,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Weight shift",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.4410082995891571,
+        "end_pelvis_m": 0.4410082995891571,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": null,
+        "estimated_max_torque_Nm": 150,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Gentle push",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.6182425022125244,
+        "end_pelvis_m": 0.6947147250175476,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": null,
+        "estimated_max_torque_Nm": 150,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Voluntary left",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.46699467301368713,
+        "end_pelvis_m": 0.4876183867454529,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": false,
+        "estimated_max_torque_Nm": 150,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Voluntary right",
+        "controller_status": "FAIL",
+        "minimum_pelvis_m": 0.3573998808860779,
+        "end_pelvis_m": 0.3574581444263458,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": false,
+        "estimated_max_torque_Nm": 170.1597900390625,
+        "pose_equal_on_off": true
+      },
+      {
+        "scenario": "Passive transition",
+        "controller_status": "PASS",
+        "minimum_pelvis_m": 0.1987099051475525,
+        "end_pelvis_m": 0.1999136358499527,
+        "attempted": 0,
+        "landed": 0,
+        "sustained_step": null,
+        "estimated_max_torque_Nm": 86.5414047241211,
+        "pose_equal_on_off": true
+      }
+    ],
+    "height_m": 1.75,
+    "com_m": 0.9852837324142456,
+    "mass_kg": 75,
+    "rotational_coordinates": 37,
+    "hip90_pivot_error_m": 0,
+    "knee90_pivot_error_m": 0,
+    "visual_height": 1.75,
+    "triangles": 18496,
+    "peak_depth_mm": [
+      5.133369006216526,
+      7.673641666769981,
+      7.682374212890863,
+      7.677868939936161,
+      4.1436487808823586,
+      4.143977537751198,
+      5.133855156600475,
+      5.1329610869288445
+    ],
+    "release_depth_mm": [
+      0,
+      0.009976686669688206,
+      0.00011265888133493718,
+      0.0004085920863872161,
+      0,
+      0.0012545680192488362,
+      0,
+      0.007140452908060979
+    ]
+  },
+  "peak_depth_max_platform_difference_m": 7.2158873081207275e-06,
+  "desktop": {
+    "scene": {
+      "trials": [
+        {
+          "name": "",
+          "status": "",
+          "recoverySuccess": false,
+          "attemptedSteps": 0,
+          "landedSteps": 0,
+          "maxSwingClearance": 0,
+          "minimumPelvisHeight": 10,
+          "maxJointDegrees": 0,
+          "positiveWorkJ": 0,
+          "maxTorqueNm": 0,
+          "contactFraction": 0,
+          "samples": []
+        },
+        {
+          "name": "",
+          "status": "",
+          "recoverySuccess": false,
+          "attemptedSteps": 0,
+          "landedSteps": 0,
+          "maxSwingClearance": 0,
+          "minimumPelvisHeight": 10,
+          "maxJointDegrees": 0,
+          "positiveWorkJ": 0,
+          "maxTorqueNm": 0,
+          "contactFraction": 0,
+          "samples": []
+        },
+        {
+          "name": "",
+          "status": "",
+          "recoverySuccess": false,
+          "attemptedSteps": 0,
+          "landedSteps": 0,
+          "maxSwingClearance": 0,
+          "minimumPelvisHeight": 10,
+          "maxJointDegrees": 0,
+          "positiveWorkJ": 0,
+          "maxTorqueNm": 0,
+          "contactFraction": 0,
+          "samples": []
+        },
+        {
+          "name": "",
+          "status": "",
+          "recoverySuccess": false,
+          "attemptedSteps": 0,
+          "landedSteps": 0,
+          "maxSwingClearance": 0,
+          "minimumPelvisHeight": 10,
+          "maxJointDegrees": 0,
+          "positiveWorkJ": 0,
+          "maxTorqueNm": 0,
+          "contactFraction": 0,
+          "samples": []
+        },
+        {
+          "name": "",
+          "status": "",
+          "recoverySuccess": false,
+          "attemptedSteps": 0,
+          "landedSteps": 0,
+          "maxSwingClearance": 0,
+          "minimumPelvisHeight": 10,
+          "maxJointDegrees": 0,
+          "positiveWorkJ": 0,
+          "maxTorqueNm": 0,
+          "contactFraction": 0,
+          "samples": []
+        },
+        {
+          "name": "",
+          "status": "",
+          "recoverySuccess": false,
+          "attemptedSteps": 0,
+          "landedSteps": 0,
+          "maxSwingClearance": 0,
+          "minimumPelvisHeight": 10,
+          "maxJointDegrees": 0,
+          "positiveWorkJ": 0,
+          "maxTorqueNm": 0,
+          "contactFraction": 0,
+          "samples": []
+        }
+      ],
+      "mass": 75,
+      "height": 1.75,
+      "comHeight": 0.9852837324142456,
+      "anchorError": 0,
+      "visualHeight": 1.75,
+      "bindError": 0,
+      "hip90AnchorError": 0,
+      "knee90AnchorError": 0,
+      "links": 16,
+      "coordinates": 37,
+      "triangles": 18496,
+      "meshColliders": 0,
+      "platform": "WebGLPlayer",
+      "unity": "6000.7.1f1",
+      "deformation": true,
+      "poseHashes": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "peakDepth": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "releaseDepth": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quietThreeSeconds": false,
+      "quietDriftM": 0
+    },
+    "liftHeight": 0.2994914650917053,
+    "originalHeight": 0.12500010430812836,
+    "probe": {
+      "observationLatencyMs": 164,
+      "statsPollMs": 250,
+      "depthMm": 3.243406295776367
+    },
+    "idle": {
+      "recorded": 171,
+      "drawn": 171,
+      "frameMs": {
+        "median": 16.699999999999818,
+        "p95": 16.800000000000182
+      },
+      "draws": {
+        "median": 11,
+        "max": 12
+      }
+    },
+    "underLoad": {
+      "recorded": 181,
+      "drawn": 181,
+      "frameMs": {
+        "median": 16.69999999999891,
+        "p95": 16.799999999999272
+      },
+      "draws": {
+        "median": 11,
+        "max": 11
+      }
+    },
+    "character": {
+      "recorded": 121,
+      "drawn": 121,
+      "frameMs": {
+        "median": 16.700000000000728,
+        "p95": 16.80000000000109
+      },
+      "draws": {
+        "median": 4,
+        "max": 4
+      }
+    },
+    "memory": {
+      "jsHeap": 45982929,
+      "unityAllocated": 27465390,
+      "unityReserved": 74317824
+    },
+    "beforeOrbit": {
+      "x": 679.8866748809814,
+      "y": 293.033447265625
+    },
+    "afterOrbit": {
+      "x": 680.2520227432251,
+      "y": 286.42784118652344
+    },
+    "commands": [
+      "grab",
+      "lift",
+      "release",
+      "push",
+      "press",
+      "recovery",
+      "pause",
+      "resume",
+      "slow",
+      "replay",
+      "reset",
+      "gravity",
+      "friction",
+      "orbit",
+      "recenter",
+      "zoom"
+    ]
+  },
+  "device": {
+    "browser": "159.0.8154.113",
+    "renderer": {
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "vendor": "Google Inc. (AMD)"
+    },
+    "hardware": true,
+    "gpu": {
+      "devices": [
+        {
+          "vendorId": 4098,
+          "deviceId": 4372,
+          "subSysId": 225447976,
+          "revision": 194,
+          "vendorString": "",
+          "deviceString": "AMD Radeon(TM) 860M Graphics",
+          "driverVendor": "AMD",
+          "driverVersion": "32.0.31028.1003"
+        },
+        {
+          "vendorId": 5140,
+          "deviceId": 140,
+          "subSysId": 0,
+          "revision": 0,
+          "vendorString": "",
+          "deviceString": "Microsoft Basic Render Driver",
+          "driverVendor": "Microsoft",
+          "driverVersion": "10.0.26100.10248"
+        }
+      ],
+      "featureStatus": {
+        "2d_canvas": "enabled",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "enabled",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "enabled_on",
+        "rasterization": "enabled",
+        "skia_graphite": "enabled_on",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "enabled",
+        "video_encode": "enabled",
+        "webgl": "enabled",
+        "webgpu": "enabled",
+        "webnn": "disabled_off"
+      }
+    }
+  },
+  "mobile": {
+    "platform": "touch emulation on the laptop",
+    "tests": [
+      "tap nudge",
+      "hold press",
+      "release recovery",
+      "drag and lift prop"
+    ],
+    "touchLiftY": 0.259554922580719,
+    "startY": 0.12500010430812836,
+    "render": {
+      "recorded": 120,
+      "drawn": 119,
+      "frameMs": {
+        "median": 16.699999999999818,
+        "p95": 16.800000000000182
+      },
+      "draws": {
+        "median": 11,
+        "max": 22
+      }
+    }
+  },
+  "errors": []
+}

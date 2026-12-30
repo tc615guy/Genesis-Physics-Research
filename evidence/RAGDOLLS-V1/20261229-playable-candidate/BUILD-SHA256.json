@@ -1,0 +1,22 @@
+{
+  "index.html": {
+    "sha256": "174cd316230687af58616ee5454cbda0bd1f6488af50997f929ebd311ece09fb",
+    "bytes": 9015
+  },
+  "Build/1af18149a8e79121eeaed115463bd15d.loader.js": {
+    "sha256": "61e76e705d0e544e873d3da64f1670a1d7c8b76f2621a267e8327d440ae7d96a",
+    "bytes": 26969
+  },
+  "Build/8df552ae8e4596fc9a98d3b34ec36861.wasm": {
+    "sha256": "1a9542b78ad8428a4ea611d49a4bd9b5b2e844d0334e1fa4e5e9e731f37396c9",
+    "bytes": 24149707
+  },
+  "Build/9d01c74cc18c9bdf4cc1eb6a65fb626f.data": {
+    "sha256": "60bf9ee90521c405220e0edc2a8bfe3e673a3572efef3a3ea1f4a3976ae0296d",
+    "bytes": 13010470
+  },
+  "Build/a4607653e213389a36b746c667a1e08e.framework.js": {
+    "sha256": "208905f9c8a317f3a093855cc4c488357f0f983ad9292e2d2e967312ba992dd2",
+    "bytes": 356363
+  }
+}

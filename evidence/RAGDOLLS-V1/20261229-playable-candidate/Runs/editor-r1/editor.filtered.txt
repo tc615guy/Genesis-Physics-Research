@@ -1,0 +1,7 @@
+Assets\RagdollsV1\Sandbox.cs(254,26): error CS0029: Cannot implicitly convert type 'UnityEngine.GameObject' to 'UnityEngine.Transform'
+Assets\RagdollsV1\Sandbox.cs(270,36): error CS1061: 'Transform' does not contain a definition for 'AddComponent' and no accessible extension method 'AddComponent' accepting a first argument of type 'Transform' could be found (are you missing a using directive or an assembly reference?)
+Assets\RagdollsV1\Sandbox.cs(254,26): error CS0029: Cannot implicitly convert type 'UnityEngine.GameObject' to 'UnityEngine.Transform'
+Assets\RagdollsV1\Sandbox.cs(270,36): error CS1061: 'Transform' does not contain a definition for 'AddComponent' and no accessible extension method 'AddComponent' accepting a first argument of type 'Transform' could be found (are you missing a using directive or an assembly reference?)
+Assets\RagdollsV1\Sandbox.cs(254,26): error CS0029: Cannot implicitly convert type 'UnityEngine.GameObject' to 'UnityEngine.Transform'
+Assets\RagdollsV1\Sandbox.cs(270,36): error CS1061: 'Transform' does not contain a definition for 'AddComponent' and no accessible extension method 'AddComponent' accepting a first argument of type 'Transform' could be found (are you missing a using directive or an assembly reference?)
+Original SHA-256 5af84e51dd015cf2d89f0e89be0ebb713092213ce121f6fcedbbcf97ecd8c5ec

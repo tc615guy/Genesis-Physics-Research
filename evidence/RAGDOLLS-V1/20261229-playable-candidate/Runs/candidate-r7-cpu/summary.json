@@ -1,0 +1,160 @@
+{
+  "scope": "CPU FEM candidate-r7",
+  "cases": [
+    {
+      "grid": [
+        20,
+        20,
+        10
+      ],
+      "layered": false,
+      "status": "PARTIAL",
+      "steps": 75,
+      "error": "Nonlinear iteration limit reached",
+      "seconds": 35.98399999999674,
+      "min_J": 0.8173781193024937,
+      "peak_N": 0.8288252564015296,
+      "max_loaded_residual": 0.0,
+      "peak_ramp_residual": 0.0,
+      "work_J": 0.001055051736035841,
+      "outer_iterations": {
+        "min": 3,
+        "median": 5.0,
+        "max": 50
+      },
+      "max_abs_balance_fraction": 0.0021088765398974752,
+      "max_positive_excess_fraction": 9.177582508488406e-08
+    },
+    {
+      "grid": [
+        20,
+        20,
+        10
+      ],
+      "layered": true,
+      "status": "PARTIAL",
+      "steps": 56,
+      "error": "Nonlinear iteration limit reached",
+      "seconds": 40.375,
+      "min_J": 0.8467038641821918,
+      "peak_N": 0.25429078997415033,
+      "max_loaded_residual": 0.0,
+      "peak_ramp_residual": 0.0,
+      "work_J": 0.00025685468703890194,
+      "outer_iterations": {
+        "min": 3,
+        "median": 5.0,
+        "max": 60
+      },
+      "max_abs_balance_fraction": 0.001065699660151485,
+      "max_positive_excess_fraction": 0.0007367023646491605
+    },
+    {
+      "grid": [
+        24,
+        24,
+        12
+      ],
+      "layered": false,
+      "status": "PARTIAL",
+      "steps": 62,
+      "error": "Nonlinear iteration limit reached",
+      "seconds": 42.125,
+      "min_J": 0.8350286933833708,
+      "peak_N": 0.6037874979611053,
+      "max_loaded_residual": 0.0,
+      "peak_ramp_residual": 0.0,
+      "work_J": 0.0006541741738618844,
+      "outer_iterations": {
+        "min": 3,
+        "median": 5.5,
+        "max": 59
+      },
+      "max_abs_balance_fraction": 0.002195931009541272,
+      "max_positive_excess_fraction": 7.045655027165259e-08
+    },
+    {
+      "grid": [
+        24,
+        24,
+        12
+      ],
+      "layered": true,
+      "status": "PARTIAL",
+      "steps": 47,
+      "error": "Nonlinear iteration limit reached",
+      "seconds": 52.53200000000652,
+      "min_J": 0.8822173094497405,
+      "peak_N": 0.17483508096999126,
+      "max_loaded_residual": 0.0,
+      "peak_ramp_residual": 0.0,
+      "work_J": 0.00015038446084400363,
+      "outer_iterations": {
+        "min": 3,
+        "median": 5.0,
+        "max": 51
+      },
+      "max_abs_balance_fraction": 0.0026658517373098077,
+      "max_positive_excess_fraction": 2.7585779161777783e-06
+    },
+    {
+      "grid": [
+        32,
+        32,
+        16
+      ],
+      "layered": false,
+      "status": "PARTIAL",
+      "steps": 50,
+      "error": "Nonlinear iteration limit reached",
+      "seconds": 108.46799999999348,
+      "min_J": 0.856410976739169,
+      "peak_N": 0.44318979480124177,
+      "max_loaded_residual": 0.0,
+      "peak_ramp_residual": 0.0,
+      "work_J": 0.00037397554316261224,
+      "outer_iterations": {
+        "min": 3,
+        "median": 6.5,
+        "max": 49
+      },
+      "max_abs_balance_fraction": 0.0023627197421229817,
+      "max_positive_excess_fraction": 0.0
+    },
+    {
+      "grid": [
+        32,
+        32,
+        16
+      ],
+      "layered": true,
+      "status": "PARTIAL",
+      "steps": 41,
+      "error": "Nonlinear iteration limit reached",
+      "seconds": 120.0,
+      "min_J": 0.8917522712751738,
+      "peak_N": 0.1400383000253146,
+      "max_loaded_residual": 0.0,
+      "peak_ramp_residual": 0.0,
+      "work_J": 0.00010584787634644466,
+      "outer_iterations": {
+        "min": 4,
+        "median": 6.0,
+        "max": 55
+      },
+      "max_abs_balance_fraction": 0.0027414906597675185,
+      "max_positive_excess_fraction": 2.9421632761652635e-06
+    }
+  ],
+  "requested_steps": 288,
+  "thresholds": {
+    "min_j": 0,
+    "absolute_energy": 0.01,
+    "work": 0.25,
+    "ramp": 0.1,
+    "mesh": 0.05,
+    "residual": 0.0001
+  },
+  "source_sha256": "ee4c3989054ffa0261c8cc0b3a77c3c3713c4a1e09f2ee0a86ccdae989e173e9",
+  "grid_deltas": {}
+}
