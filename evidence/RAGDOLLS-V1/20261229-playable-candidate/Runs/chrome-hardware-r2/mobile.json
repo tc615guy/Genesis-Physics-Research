@@ -1,0 +1,23 @@
+{
+  "platform": "touch emulation on the laptop",
+  "tests": [
+    "tap nudge",
+    "hold press",
+    "release recovery",
+    "drag and lift prop"
+  ],
+  "touchLiftY": 0.259554922580719,
+  "startY": 0.12500010430812836,
+  "render": {
+    "recorded": 120,
+    "drawn": 119,
+    "frameMs": {
+      "median": 16.699999999999818,
+      "p95": 16.800000000000182
+    },
+    "draws": {
+      "median": 11,
+      "max": 22
+    }
+  }
+}

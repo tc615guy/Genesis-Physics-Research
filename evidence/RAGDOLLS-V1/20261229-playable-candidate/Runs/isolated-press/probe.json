@@ -1,0 +1,88 @@
+{
+  "renderer": {
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (AMD)"
+  },
+  "before": {
+    "label": "75 kg · 37 axes · 18,496 tris",
+    "depthMm": 0.012615757994353771,
+    "inputMs": 0,
+    "sceneStepMs": 0.9999275207519531,
+    "propY": 0.19591374695301056,
+    "gravity": 1,
+    "friction": 0.699999988079071,
+    "rate": 1,
+    "inputs": 0,
+    "grabs": 0,
+    "nudges": 0,
+    "allocated": 27399925,
+    "reserved": 73793536,
+    "replay": false,
+    "paused": false,
+    "grabbed": false,
+    "chest": [
+      0.5000070929527283,
+      0.6670663356781006
+    ],
+    "prop": [
+      0.688072144985199,
+      0.22049656510353088
+    ]
+  },
+  "after": {
+    "label": "75 kg · 37 axes · 18,496 tris",
+    "depthMm": 4.5634894371032715,
+    "inputMs": 0.9999275207519531,
+    "sceneStepMs": 1.9998550415039062,
+    "propY": 0.12500010430812836,
+    "gravity": 1,
+    "friction": 0.699999988079071,
+    "rate": 1,
+    "inputs": 1,
+    "grabs": 0,
+    "nudges": 0,
+    "allocated": 27399854,
+    "reserved": 74055680,
+    "replay": false,
+    "paused": false,
+    "grabbed": false,
+    "chest": [
+      0.5011630654335022,
+      0.6671373248100281
+    ],
+    "prop": [
+      0.6892125606536865,
+      0.1845877766609192
+    ]
+  },
+  "released": {
+    "label": "75 kg · 37 axes · 18,496 tris",
+    "depthMm": 0.03228139877319336,
+    "inputMs": 0,
+    "sceneStepMs": 1.9998550415039062,
+    "propY": 0.12500010430812836,
+    "gravity": 1,
+    "friction": 0.699999988079071,
+    "rate": 1,
+    "inputs": 1,
+    "grabs": 0,
+    "nudges": 0,
+    "allocated": 27399854,
+    "reserved": 74055680,
+    "replay": false,
+    "paused": false,
+    "grabbed": false,
+    "chest": [
+      0.5036647319793701,
+      0.6665141582489014
+    ],
+    "prop": [
+      0.6892125606536865,
+      0.1845877766609192
+    ]
+  },
+  "observedMs": 325,
+  "observedReleaseMs": 613,
+  "telemetryPollingMs": 250,
+  "errors": []
+}

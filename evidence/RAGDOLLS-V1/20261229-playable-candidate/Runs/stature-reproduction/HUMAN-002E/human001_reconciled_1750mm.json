@@ -1,0 +1,307 @@
+{
+  "schema": "genesis.human001_stature_reconciliation.v1",
+  "source_xml": "evidence\\EXP-HUMAN-002E-STUDY-001\\20261229-local-v1\\e0-r1\\human001.xml",
+  "source_xml_sha256": "ead92f1705fee0dd6352ec49199c54bc53118aee4849efd1cc56841bb3382aca",
+  "output_xml": "HUMAN-002E\\human001_reconciled_1750mm.xml",
+  "original": {
+    "mass_kg": 75.0,
+    "foot_bottom_z_m": 0.002,
+    "head_top_z_m": 1.879,
+    "stature_m": 1.877,
+    "com_z_m": 1.051031
+  },
+  "reconciled": {
+    "mass_kg": 75.0,
+    "foot_bottom_z_m": 0.0,
+    "head_top_z_m": 1.75,
+    "stature_m": 1.75,
+    "com_z_m": 0.985284,
+    "com_pct_stature": 56.3,
+    "hip_height_m": 0.912,
+    "pelvis_center_z_m": 0.992,
+    "actuator_count": 37,
+    "torque_caps_unchanged": true
+  },
+  "primary_discrepancy_source": "Pelvis box (0.252 m) + mid/upper trunk (0.458 m) + head_neck (0.243 m) = 0.953 m end-to-end stack; reduced by 127.0 mm total (pelvis -92 mm, thigh -7 mm, shank -5 mm, mid_trunk -4 mm, upper_trunk -14 mm, head_neck -5 mm) to hit 1.7500 m exact with zero visual-vs-physical joint drift.",
+  "segments": [
+    {
+      "segment": "pelvis",
+      "mass_kg": 8.3775,
+      "orig_length_m": 0.252,
+      "reconciled_length_m": 0.16,
+      "delta_mm": -92.0,
+      "orig_joint_z_m": 1.052,
+      "reconciled_joint_z_m": 0.992,
+      "orig_Ixx_kgm2": 0.072259,
+      "reconciled_Ixx_kgm2": 0.045797,
+      "Ixx_delta_pct": -36.62,
+      "reconciled_inertia_diag_kgm2": [
+        0.045797,
+        0.080703,
+        0.090756
+      ]
+    },
+    {
+      "segment": "middle_trunk",
+      "mass_kg": 12.2475,
+      "orig_length_m": 0.216,
+      "reconciled_length_m": 0.212,
+      "delta_mm": -4.0,
+      "orig_joint_z_m": 1.178,
+      "reconciled_joint_z_m": 1.072,
+      "orig_Ixx_kgm2": 0.088443,
+      "reconciled_Ixx_kgm2": 0.086696,
+      "Ixx_delta_pct": -1.98,
+      "reconciled_inertia_diag_kgm2": [
+        0.086696,
+        0.137727,
+        0.132681
+      ]
+    },
+    {
+      "segment": "upper_trunk",
+      "mass_kg": 11.97,
+      "orig_length_m": 0.242,
+      "reconciled_length_m": 0.228,
+      "delta_mm": -14.0,
+      "orig_joint_z_m": 1.394,
+      "reconciled_joint_z_m": 1.284,
+      "orig_Ixx_kgm2": 0.106697,
+      "reconciled_Ixx_kgm2": 0.100133,
+      "Ixx_delta_pct": -6.15,
+      "reconciled_inertia_diag_kgm2": [
+        0.100133,
+        0.167165,
+        0.16359
+      ]
+    },
+    {
+      "segment": "head_neck",
+      "mass_kg": 5.205,
+      "orig_length_m": 0.243,
+      "reconciled_length_m": 0.238,
+      "delta_mm": -5.0,
+      "orig_joint_z_m": 1.636,
+      "reconciled_joint_z_m": 1.512,
+      "orig_Ixx_kgm2": 0.042963,
+      "reconciled_Ixx_kgm2": 0.041919,
+      "Ixx_delta_pct": -2.43,
+      "reconciled_inertia_diag_kgm2": [
+        0.041919,
+        0.038623,
+        0.031404
+      ]
+    },
+    {
+      "segment": "upper_arm_L",
+      "mass_kg": 2.0325,
+      "orig_length_m": 0.282,
+      "reconciled_length_m": 0.266,
+      "delta_mm": -16.0,
+      "orig_joint_z_m": 1.61664,
+      "reconciled_joint_z_m": 1.49376,
+      "orig_Ixx_kgm2": 0.014841,
+      "reconciled_Ixx_kgm2": 0.013356,
+      "Ixx_delta_pct": -10.01,
+      "reconciled_inertia_diag_kgm2": [
+        0.013356,
+        0.013356,
+        0.002744
+      ]
+    },
+    {
+      "segment": "forearm_L",
+      "mass_kg": 1.215,
+      "orig_length_m": 0.27,
+      "reconciled_length_m": 0.254,
+      "delta_mm": -16.0,
+      "orig_joint_z_m": 1.33464,
+      "reconciled_joint_z_m": 1.22776,
+      "orig_Ixx_kgm2": 0.007877,
+      "reconciled_Ixx_kgm2": 0.007028,
+      "Ixx_delta_pct": -10.78,
+      "reconciled_inertia_diag_kgm2": [
+        0.007028,
+        0.007028,
+        0.000992
+      ]
+    },
+    {
+      "segment": "hand_L",
+      "mass_kg": 0.4575,
+      "orig_length_m": 0.086,
+      "reconciled_length_m": 0.086,
+      "delta_mm": 0.0,
+      "orig_joint_z_m": 1.06464,
+      "reconciled_joint_z_m": 0.97376,
+      "orig_Ixx_kgm2": 0.000343,
+      "reconciled_Ixx_kgm2": 0.000343,
+      "Ixx_delta_pct": 0.0,
+      "reconciled_inertia_diag_kgm2": [
+        0.000343,
+        0.000419,
+        0.000198
+      ]
+    },
+    {
+      "segment": "upper_arm_R",
+      "mass_kg": 2.0325,
+      "orig_length_m": 0.282,
+      "reconciled_length_m": 0.266,
+      "delta_mm": -16.0,
+      "orig_joint_z_m": 1.61664,
+      "reconciled_joint_z_m": 1.49376,
+      "orig_Ixx_kgm2": 0.014841,
+      "reconciled_Ixx_kgm2": 0.013356,
+      "Ixx_delta_pct": -10.01,
+      "reconciled_inertia_diag_kgm2": [
+        0.013356,
+        0.013356,
+        0.002744
+      ]
+    },
+    {
+      "segment": "forearm_R",
+      "mass_kg": 1.215,
+      "orig_length_m": 0.27,
+      "reconciled_length_m": 0.254,
+      "delta_mm": -16.0,
+      "orig_joint_z_m": 1.33464,
+      "reconciled_joint_z_m": 1.22776,
+      "orig_Ixx_kgm2": 0.007877,
+      "reconciled_Ixx_kgm2": 0.007028,
+      "Ixx_delta_pct": -10.78,
+      "reconciled_inertia_diag_kgm2": [
+        0.007028,
+        0.007028,
+        0.000992
+      ]
+    },
+    {
+      "segment": "hand_R",
+      "mass_kg": 0.4575,
+      "orig_length_m": 0.086,
+      "reconciled_length_m": 0.086,
+      "delta_mm": 0.0,
+      "orig_joint_z_m": 1.06464,
+      "reconciled_joint_z_m": 0.97376,
+      "orig_Ixx_kgm2": 0.000343,
+      "reconciled_Ixx_kgm2": 0.000343,
+      "Ixx_delta_pct": 0.0,
+      "reconciled_inertia_diag_kgm2": [
+        0.000343,
+        0.000419,
+        0.000198
+      ]
+    },
+    {
+      "segment": "thigh_L",
+      "mass_kg": 10.62,
+      "orig_length_m": 0.422,
+      "reconciled_length_m": 0.415,
+      "delta_mm": -7.0,
+      "orig_joint_z_m": 0.926,
+      "reconciled_joint_z_m": 0.912,
+      "orig_Ixx_kgm2": 0.17495,
+      "reconciled_Ixx_kgm2": 0.169765,
+      "Ixx_delta_pct": -2.96,
+      "reconciled_inertia_diag_kgm2": [
+        0.169765,
+        0.169765,
+        0.034692
+      ]
+    },
+    {
+      "segment": "shank_L",
+      "mass_kg": 3.2475,
+      "orig_length_m": 0.432,
+      "reconciled_length_m": 0.427,
+      "delta_mm": -5.0,
+      "orig_joint_z_m": 0.504,
+      "reconciled_joint_z_m": 0.497,
+      "orig_Ixx_kgm2": 0.053211,
+      "reconciled_Ixx_kgm2": 0.052049,
+      "Ixx_delta_pct": -2.18,
+      "reconciled_inertia_diag_kgm2": [
+        0.052049,
+        0.052049,
+        0.005413
+      ]
+    },
+    {
+      "segment": "foot_L",
+      "mass_kg": 1.0275,
+      "orig_length_m": 0.07,
+      "reconciled_length_m": 0.07,
+      "delta_mm": 0.0,
+      "orig_joint_z_m": 0.072,
+      "reconciled_joint_z_m": 0.07,
+      "orig_Ixx_kgm2": 0.005771,
+      "reconciled_Ixx_kgm2": 0.005771,
+      "Ixx_delta_pct": 0.0,
+      "reconciled_inertia_diag_kgm2": [
+        0.005771,
+        0.001276,
+        0.006208
+      ]
+    },
+    {
+      "segment": "thigh_R",
+      "mass_kg": 10.62,
+      "orig_length_m": 0.422,
+      "reconciled_length_m": 0.415,
+      "delta_mm": -7.0,
+      "orig_joint_z_m": 0.926,
+      "reconciled_joint_z_m": 0.912,
+      "orig_Ixx_kgm2": 0.17495,
+      "reconciled_Ixx_kgm2": 0.169765,
+      "Ixx_delta_pct": -2.96,
+      "reconciled_inertia_diag_kgm2": [
+        0.169765,
+        0.169765,
+        0.034692
+      ]
+    },
+    {
+      "segment": "shank_R",
+      "mass_kg": 3.2475,
+      "orig_length_m": 0.432,
+      "reconciled_length_m": 0.427,
+      "delta_mm": -5.0,
+      "orig_joint_z_m": 0.504,
+      "reconciled_joint_z_m": 0.497,
+      "orig_Ixx_kgm2": 0.053211,
+      "reconciled_Ixx_kgm2": 0.052049,
+      "Ixx_delta_pct": -2.18,
+      "reconciled_inertia_diag_kgm2": [
+        0.052049,
+        0.052049,
+        0.005413
+      ]
+    },
+    {
+      "segment": "foot_R",
+      "mass_kg": 1.0275,
+      "orig_length_m": 0.07,
+      "reconciled_length_m": 0.07,
+      "delta_mm": 0.0,
+      "orig_joint_z_m": 0.072,
+      "reconciled_joint_z_m": 0.07,
+      "orig_Ixx_kgm2": 0.005771,
+      "reconciled_Ixx_kgm2": 0.005771,
+      "Ixx_delta_pct": 0.0,
+      "reconciled_inertia_diag_kgm2": [
+        0.005771,
+        0.001276,
+        0.006208
+      ]
+    }
+  ],
+  "required_locomotion_regression_tests": [
+    "REG-01-QUIET-STAND-3S: Zero external perturbation, active PD + ankle strategy, pelvis height drift <= 15 mm, zero fall over 3.0 s",
+    "REG-02-PASSIVE-0.5DEG: Uncontrolled drop/tilt parity vs e0-r2 (verify smooth monotonic time steps and contact stability)",
+    "REG-03-COM-HEIGHT-AND-TORQUE-CAP: Verify 75.0000 kg mass, COM ~55-58% stature (~0.97-1.01 m), and unchanged 35/100/150/220 Nm caps",
+    "REG-04-JOINT-PIVOT-VISUAL-ALIGNMENT: Bind HUMAN-004 visual mesh directly to reconciled bone pivots (0.0 mm joint drift during 90 deg knee/hip flexion)",
+    "REG-05-PHASE4-V5-PUSH-PARITY: Run 25 N*s Level stance trial in Unity ArticulationBody before considering HUMAN-002E E1 RL spend"
+  ]
+}

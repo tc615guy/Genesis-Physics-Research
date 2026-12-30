@@ -1,0 +1,209 @@
+{
+  "scene": {
+    "trials": [
+      {
+        "name": "",
+        "status": "",
+        "recoverySuccess": false,
+        "attemptedSteps": 0,
+        "landedSteps": 0,
+        "maxSwingClearance": 0,
+        "minimumPelvisHeight": 10,
+        "maxJointDegrees": 0,
+        "positiveWorkJ": 0,
+        "maxTorqueNm": 0,
+        "contactFraction": 0,
+        "samples": []
+      },
+      {
+        "name": "",
+        "status": "",
+        "recoverySuccess": false,
+        "attemptedSteps": 0,
+        "landedSteps": 0,
+        "maxSwingClearance": 0,
+        "minimumPelvisHeight": 10,
+        "maxJointDegrees": 0,
+        "positiveWorkJ": 0,
+        "maxTorqueNm": 0,
+        "contactFraction": 0,
+        "samples": []
+      },
+      {
+        "name": "",
+        "status": "",
+        "recoverySuccess": false,
+        "attemptedSteps": 0,
+        "landedSteps": 0,
+        "maxSwingClearance": 0,
+        "minimumPelvisHeight": 10,
+        "maxJointDegrees": 0,
+        "positiveWorkJ": 0,
+        "maxTorqueNm": 0,
+        "contactFraction": 0,
+        "samples": []
+      },
+      {
+        "name": "",
+        "status": "",
+        "recoverySuccess": false,
+        "attemptedSteps": 0,
+        "landedSteps": 0,
+        "maxSwingClearance": 0,
+        "minimumPelvisHeight": 10,
+        "maxJointDegrees": 0,
+        "positiveWorkJ": 0,
+        "maxTorqueNm": 0,
+        "contactFraction": 0,
+        "samples": []
+      },
+      {
+        "name": "",
+        "status": "",
+        "recoverySuccess": false,
+        "attemptedSteps": 0,
+        "landedSteps": 0,
+        "maxSwingClearance": 0,
+        "minimumPelvisHeight": 10,
+        "maxJointDegrees": 0,
+        "positiveWorkJ": 0,
+        "maxTorqueNm": 0,
+        "contactFraction": 0,
+        "samples": []
+      },
+      {
+        "name": "",
+        "status": "",
+        "recoverySuccess": false,
+        "attemptedSteps": 0,
+        "landedSteps": 0,
+        "maxSwingClearance": 0,
+        "minimumPelvisHeight": 10,
+        "maxJointDegrees": 0,
+        "positiveWorkJ": 0,
+        "maxTorqueNm": 0,
+        "contactFraction": 0,
+        "samples": []
+      }
+    ],
+    "mass": 75,
+    "height": 1.75,
+    "comHeight": 0.9852837324142456,
+    "anchorError": 0,
+    "visualHeight": 1.75,
+    "bindError": 0,
+    "hip90AnchorError": 0,
+    "knee90AnchorError": 0,
+    "links": 16,
+    "coordinates": 37,
+    "triangles": 18496,
+    "meshColliders": 0,
+    "platform": "WebGLPlayer",
+    "unity": "6000.7.1f1",
+    "deformation": true,
+    "poseHashes": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "peakDepth": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "releaseDepth": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "quietThreeSeconds": false,
+    "quietDriftM": 0
+  },
+  "liftHeight": 0.2994914650917053,
+  "originalHeight": 0.12500010430812836,
+  "probe": {
+    "observationLatencyMs": 164,
+    "statsPollMs": 250,
+    "depthMm": 3.243406295776367
+  },
+  "idle": {
+    "recorded": 171,
+    "drawn": 171,
+    "frameMs": {
+      "median": 16.699999999999818,
+      "p95": 16.800000000000182
+    },
+    "draws": {
+      "median": 11,
+      "max": 12
+    }
+  },
+  "underLoad": {
+    "recorded": 181,
+    "drawn": 181,
+    "frameMs": {
+      "median": 16.69999999999891,
+      "p95": 16.799999999999272
+    },
+    "draws": {
+      "median": 11,
+      "max": 11
+    }
+  },
+  "character": {
+    "recorded": 121,
+    "drawn": 121,
+    "frameMs": {
+      "median": 16.700000000000728,
+      "p95": 16.80000000000109
+    },
+    "draws": {
+      "median": 4,
+      "max": 4
+    }
+  },
+  "memory": {
+    "jsHeap": 45982929,
+    "unityAllocated": 27465390,
+    "unityReserved": 74317824
+  },
+  "beforeOrbit": {
+    "x": 679.8866748809814,
+    "y": 293.033447265625
+  },
+  "afterOrbit": {
+    "x": 680.2520227432251,
+    "y": 286.42784118652344
+  },
+  "commands": [
+    "grab",
+    "lift",
+    "release",
+    "push",
+    "press",
+    "recovery",
+    "pause",
+    "resume",
+    "slow",
+    "replay",
+    "reset",
+    "gravity",
+    "friction",
+    "orbit",
+    "recenter",
+    "zoom"
+  ]
+}
