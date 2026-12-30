@@ -1,0 +1,84 @@
+{
+  "schema": "genesis.human005_vv_protocol.v1",
+  "study_id": "HUMAN-005",
+  "title": "Empirical Passive Human Biomechanics Validation (Frozen Passive Rig Baseline)",
+  "date": "2026-12-29",
+  "author": "GENESIS_BRAIN_OMEGA",
+  "cloud_spend_usd": 0.0,
+  "frozen_baseline_preserved": true,
+  "frozen_baseline_files": [
+    "research/evidence/EXP-HUMAN-002E-STUDY-001/20261229-local-v1/e0-r1/human001.xml",
+    "research/evidence/HUMAN-004/20261229-local-continuation/Source/Assets/HUMAN-004/Phase4Archive/Human002DBalance.cs"
+  ],
+  "methodology_reference": "Hicks JL, Uchida TK, Seth A, Rajagopal A, Delp SL (2015). Is My Model Good Enough? Best Practices for Verification and Validation of Musculoskeletal Models and Simulations of Movement. J Biomech Eng. PMCID: PMC4321112.",
+  "experimental_datasets": {
+    "silder_2007_via_stanfordnmbl": {
+      "citation": "Silder A, Whittington B, Heiderscheit B, Thelen DG (2007). Identification of passive elastic joint moment-angle relationships in the lower extremity. J Biomech 40(12):2628-2635.",
+      "source_repo": "https://github.com/stanfordnmbl/PassiveMuscleForceCalibration",
+      "pinned_commit": "5244f7d32abb2399d065a741479bbe4323586b45",
+      "license": "Apache-2.0",
+      "file": "DigitizedPassiveMoments_Silder2007.mat",
+      "sha256": "8e71b6a66c4853e75360713541a435b757906b8fcf6b7258458e9949b2edde8f",
+      "data_points": { "hip": 384, "knee": 484, "ankle": 204, "total": 1072 },
+      "limitation_note": "Digitized cohort-mean curves only; per-subject SD arrays are NOT contained inside the .mat file. Published Silder 2007 model-fit RMS errors (mean +/- SD) are Hip 2.5 +/- 0.5 Nm, Knee 1.4 +/- 0.3 Nm, Ankle 0.7 +/- 0.2 Nm.",
+      "calibration_validation_split": {
+        "hip_calibration_knee_deg": [15, 90],
+        "hip_validation_knee_deg": [60, 110],
+        "knee_calibration_hip_ankle_deg": [[-15, 20], [0, -15]],
+        "knee_validation_hip_ankle_deg": [[0, 20], [45, 0]],
+        "ankle_calibration_knee_deg": [0, 60],
+        "ankle_validation_knee_deg": [15, 110]
+      }
+    },
+    "de_leva_1996_table4_male": {
+      "citation": "de Leva P (1996). Adjustments to Zatsiorsky-Seluyanov's segment inertia parameters. J Biomech 29(9):1223-1230.",
+      "reference_stature_m": 1.741,
+      "reference_mass_kg": 73.0,
+      "data_type": "Published population-mean anthropometric BSIP table (no per-subject SD inside table)"
+    },
+    "knee_pendulum_literature": {
+      "citations": [
+        "Bajd T, Vodovnik L (1984). Pendulum testing of spasticity. J Biomed Eng.",
+        "Stillman B, McMeeken J (1995). A video-based version of the pendulum test: technique and normal response. Arch Phys Med Rehabil.",
+        "Fowler EG, Nwigwe AI, Ho TW (2000). Sensitivity of the pendulum test for assessing spasticity in persons with cerebral palsy. Dev Med Child Neurol."
+      ],
+      "data_status": "QUALITATIVE_AND_RANGE_ONLY_NO_RAW_TIME_SERIES_RETRIEVED",
+      "note": "Exact cohort raw angle-time traces were NOT retrieved into this container. Specific sub-metrics lacking verified cohort mean+/-SD are marked UNVALIDATED."
+    },
+    "elbow_pendulum_literature": {
+      "citations": [
+        "Lin CC, Ju MS, Lin CW (2003). The pendulum test for evaluating spasticity of the elbow joint. Arch Phys Med Rehabil."
+      ],
+      "data_status": "UNVALIDATED_RAW_DATA_UNAVAILABLE",
+      "note": "Exact healthy cohort mean+/-SD damping ratio, stiffness, and natural frequency depend on apparatus inertia compensation and were NOT retrieved directly from full-text tables. Marked UNVALIDATED."
+    }
+  },
+  "pre_registered_tolerances": {
+    "T1_mass_pct_abs_error_max": 2.0,
+    "T1_radius_of_gyration_pct_sl_abs_error_max": 5.0,
+    "T2_passive_moment_rmse_max_Nm": {
+      "hip": 6.0,
+      "knee": 3.4,
+      "ankle": 1.8,
+      "rationale": "2.0 x upper bound of published Silder et al. (2007) RMS fit error (2.5+0.5=3.0, 1.4+0.3=1.7, 0.7+0.2=0.9 Nm), pre-registered BEFORE running tests."
+    },
+    "T3_analytical_pendulum_period_rel_error_max": 0.005,
+    "T4_healthy_knee_damping_ratio_range": [0.08, 0.15],
+    "T4_healthy_knee_visible_swings_range": [5, 8],
+    "T5_rom_limit_abs_error_max_deg": 10.0,
+    "T6_undamped_energy_drift_rel_max": 1e-4,
+    "T6_damped_energy_excess_max_J": 1e-9,
+    "T7_rk4_temporal_convergence_120_to_480_max": 0.001
+  },
+  "separation_of_vv": {
+    "analytical_verification": ["T3_small_angle_period", "T6_energy_and_momentum", "T7_rk4_convergence_and_contact"],
+    "empirical_human_validation": ["T1_de_leva_1996_bsip", "T2_silder_2007_passive_moments", "T4_healthy_knee_pendulum_damping_swings", "T5_anatomical_rom"],
+    "unvalidated_behaviors": [
+      "Healthy-human elbow pendulum exact cohort mean +/- SD damping/frequency (Lin et al. 2003 full-text table not retrieved)",
+      "Exact inter-subject SD envelopes for Silder et al. 2007 passive moment curves (cohort-mean only inside .mat file)",
+      "Passive frontal/transverse hip, shoulder, ankle, spine, and neck joint stiffness curves (not in Silder 2007 sagittal dataset)",
+      "Viscoelastic hysteresis / stress-relaxation loops during cyclic passive human joint mobilization",
+      "Soft-tissue wobbling mass coupling during rapid impact"
+    ]
+  }
+}

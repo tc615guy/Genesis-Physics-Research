@@ -1,0 +1,28 @@
+{
+  "schema": "genesis.experiment_request.v1",
+  "experiment_id": "EXP-HUMAN-005-001",
+  "program": "HUMAN-005",
+  "created_at": "2026-12-29",
+  "status": "REQUESTED_ISOLATED_BRANCH_ZERO_SPEND",
+  "blocks_playable_v1": false,
+  "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+  "title": "Experimental Passive Biomechanics Upgrade (Explicit de Leva Inertia, Anatomical ROM, Silder 2007 Passive Torques)",
+  "objective": "In an isolated research branch (keeping the frozen playable V1 rig unmodified), add explicit de Leva (1996) principal inertia tensors, anatomical ROM limits, and optional Silder et al. (2007) uni-/bi-articular passive elastic torques + physiological damping (zeta ~ 0.11), then re-run HUMAN-005 Tests T1-T7.",
+  "protocol_path": "research/HUMAN-005/HUMAN-005-VV-PROTOCOL.json",
+  "validation_script_path": "research/HUMAN-005/run_human005_validation.py",
+  "results_path": "research/HUMAN-005/HUMAN-005-RESULTS.json",
+  "report_path": "research/HUMAN-005/HUMAN-005-REPORT.md",
+  "preserved_baseline_run": "20261229-phase4-v5",
+  "cloud_spend_authorized": false,
+  "authorized_spend_usd": 0.0,
+  "max_cost_usd": 0.0,
+  "acceptance_gates": {
+    "T1_mass_pct_err_max": 2.0,
+    "T1_r_gyr_err_pct_sl_max": 5.0,
+    "T2_silder2007_heldout_rmse_max_Nm": { "hip": 6.0, "knee": 3.4, "ankle": 1.8 },
+    "T4_knee_damping_ratio_range": [0.08, 0.15],
+    "T4_knee_visible_swings_range": [5, 8],
+    "T5_rom_limit_err_max_deg": 10.0,
+    "T6_damped_step_energy_excess_max_J": 1e-9
+  }
+}

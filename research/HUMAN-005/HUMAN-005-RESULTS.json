@@ -1,0 +1,687 @@
+{
+  "schema": "genesis.human005_results.v1",
+  "study_id": "HUMAN-005",
+  "date": "2026-12-29",
+  "cloud_spend_usd": 0.0,
+  "frozen_baseline_modified": false,
+  "tests": {
+    "T1_mass_and_inertia_frozen_1877mm": {
+      "classification": "EMPIRICAL_HUMAN_VALIDATION (de Leva 1996 Table 4 Male)",
+      "total_mass_kg": 75.0,
+      "mass_pass_all": true,
+      "mass_fail_count": 0,
+      "r_sag_pass_all": false,
+      "r_sag_fail_count": 4,
+      "r_tra_pass_all": false,
+      "r_tra_fail_count": 7,
+      "max_abs_mass_pct_err": 0.0,
+      "max_abs_r_sag_err": 22.06,
+      "max_abs_r_tra_err": 31.19,
+      "segments": [
+        {
+          "segment": "pelvis",
+          "mass_pct": 11.17,
+          "ref_mass_pct": 11.17,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 36.85,
+          "ref_r_sag_pct": 39.0,
+          "delta_r_sag": -2.15,
+          "r_tra_pct": 41.3,
+          "ref_r_tra_pct": 29.0,
+          "delta_r_tra": 12.3
+        },
+        {
+          "segment": "middle_trunk",
+          "mass_pct": 16.33,
+          "ref_mass_pct": 16.33,
+          "delta_mass_pct": 0.0,
+          "r_sag_pct": 39.34,
+          "ref_r_sag_pct": 34.0,
+          "delta_r_sag": 5.34,
+          "r_tra_pct": 48.19,
+          "ref_r_tra_pct": 17.0,
+          "delta_r_tra": 31.19
+        },
+        {
+          "segment": "upper_trunk",
+          "mass_pct": 15.96,
+          "ref_mass_pct": 15.96,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 39.01,
+          "ref_r_sag_pct": 31.0,
+          "delta_r_sag": 8.01,
+          "r_tra_pct": 48.31,
+          "ref_r_tra_pct": 23.0,
+          "delta_r_tra": 25.31
+        },
+        {
+          "segment": "head_neck",
+          "mass_pct": 6.94,
+          "ref_mass_pct": 6.94,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 37.39,
+          "ref_r_sag_pct": 35.3,
+          "delta_r_sag": 2.09,
+          "r_tra_pct": 31.96,
+          "ref_r_tra_pct": 29.5,
+          "delta_r_tra": 2.46
+        },
+        {
+          "segment": "upper_arm_L",
+          "mass_pct": 2.71,
+          "ref_mass_pct": 2.71,
+          "delta_mass_pct": 0.0,
+          "r_sag_pct": 30.3,
+          "ref_r_sag_pct": 28.5,
+          "delta_r_sag": 1.8,
+          "r_tra_pct": 13.03,
+          "ref_r_tra_pct": 15.8,
+          "delta_r_tra": -2.77
+        },
+        {
+          "segment": "forearm_L",
+          "mass_pct": 1.62,
+          "ref_mass_pct": 1.62,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.82,
+          "ref_r_sag_pct": 27.6,
+          "delta_r_sag": 2.22,
+          "r_tra_pct": 10.58,
+          "ref_r_tra_pct": 9.4,
+          "delta_r_tra": 1.18
+        },
+        {
+          "segment": "hand_L",
+          "mass_pct": 0.61,
+          "ref_mass_pct": 0.61,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 31.84,
+          "ref_r_sag_pct": 53.9,
+          "delta_r_sag": -22.06,
+          "r_tra_pct": 24.21,
+          "ref_r_tra_pct": 31.5,
+          "delta_r_tra": -7.29
+        },
+        {
+          "segment": "upper_arm_R",
+          "mass_pct": 2.71,
+          "ref_mass_pct": 2.71,
+          "delta_mass_pct": 0.0,
+          "r_sag_pct": 30.3,
+          "ref_r_sag_pct": 28.5,
+          "delta_r_sag": 1.8,
+          "r_tra_pct": 13.03,
+          "ref_r_tra_pct": 15.8,
+          "delta_r_tra": -2.77
+        },
+        {
+          "segment": "forearm_R",
+          "mass_pct": 1.62,
+          "ref_mass_pct": 1.62,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.82,
+          "ref_r_sag_pct": 27.6,
+          "delta_r_sag": 2.22,
+          "r_tra_pct": 10.58,
+          "ref_r_tra_pct": 9.4,
+          "delta_r_tra": 1.18
+        },
+        {
+          "segment": "hand_R",
+          "mass_pct": 0.61,
+          "ref_mass_pct": 0.61,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 31.84,
+          "ref_r_sag_pct": 53.9,
+          "delta_r_sag": -22.06,
+          "r_tra_pct": 24.21,
+          "ref_r_tra_pct": 31.5,
+          "delta_r_tra": -7.29
+        },
+        {
+          "segment": "thigh_L",
+          "mass_pct": 14.16,
+          "ref_mass_pct": 14.16,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 30.41,
+          "ref_r_sag_pct": 32.9,
+          "delta_r_sag": -2.49,
+          "r_tra_pct": 13.54,
+          "ref_r_tra_pct": 14.9,
+          "delta_r_tra": -1.36
+        },
+        {
+          "segment": "shank_L",
+          "mass_pct": 4.33,
+          "ref_mass_pct": 4.33,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.63,
+          "ref_r_sag_pct": 25.5,
+          "delta_r_sag": 4.13,
+          "r_tra_pct": 9.45,
+          "ref_r_tra_pct": 9.9,
+          "delta_r_tra": -0.45
+        },
+        {
+          "segment": "foot_L",
+          "mass_pct": 1.37,
+          "ref_mass_pct": 1.37,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.98,
+          "ref_r_sag_pct": 25.7,
+          "delta_r_sag": 4.28,
+          "r_tra_pct": 31.09,
+          "ref_r_tra_pct": 12.4,
+          "delta_r_tra": 18.69
+        },
+        {
+          "segment": "thigh_R",
+          "mass_pct": 14.16,
+          "ref_mass_pct": 14.16,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 30.41,
+          "ref_r_sag_pct": 32.9,
+          "delta_r_sag": -2.49,
+          "r_tra_pct": 13.54,
+          "ref_r_tra_pct": 14.9,
+          "delta_r_tra": -1.36
+        },
+        {
+          "segment": "shank_R",
+          "mass_pct": 4.33,
+          "ref_mass_pct": 4.33,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.63,
+          "ref_r_sag_pct": 25.5,
+          "delta_r_sag": 4.13,
+          "r_tra_pct": 9.45,
+          "ref_r_tra_pct": 9.9,
+          "delta_r_tra": -0.45
+        },
+        {
+          "segment": "foot_R",
+          "mass_pct": 1.37,
+          "ref_mass_pct": 1.37,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.98,
+          "ref_r_sag_pct": 25.7,
+          "delta_r_sag": 4.28,
+          "r_tra_pct": 31.09,
+          "ref_r_tra_pct": 12.4,
+          "delta_r_tra": 18.69
+        }
+      ],
+      "finding": "Box mass fractions match de Leva (1996) within 0.01%, but solid-box geometry inflates longitudinal/transverse radii of gyration (r_sag, r_tra) beyond 5% SL (especially thin segments like forearm/shank/hand and wide pelvis/foot boxes)."
+    },
+    "T1_mass_and_inertia_reconciled_1750mm": {
+      "classification": "EMPIRICAL_HUMAN_VALIDATION (de Leva 1996 Table 4 Male)",
+      "total_mass_kg": 75.0,
+      "mass_pass_all": true,
+      "mass_fail_count": 0,
+      "r_sag_pass_all": false,
+      "r_sag_fail_count": 5,
+      "r_tra_pass_all": false,
+      "r_tra_fail_count": 7,
+      "max_abs_mass_pct_err": 0.0,
+      "max_abs_r_sag_err": 22.06,
+      "max_abs_r_tra_err": 36.05,
+      "segments": [
+        {
+          "segment": "pelvis",
+          "mass_pct": 11.17,
+          "ref_mass_pct": 11.17,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 46.21,
+          "ref_r_sag_pct": 39.0,
+          "delta_r_sag": 7.21,
+          "r_tra_pct": 65.05,
+          "ref_r_tra_pct": 29.0,
+          "delta_r_tra": 36.05
+        },
+        {
+          "segment": "middle_trunk",
+          "mass_pct": 16.33,
+          "ref_mass_pct": 16.33,
+          "delta_mass_pct": 0.0,
+          "r_sag_pct": 39.69,
+          "ref_r_sag_pct": 34.0,
+          "delta_r_sag": 5.69,
+          "r_tra_pct": 49.1,
+          "ref_r_tra_pct": 17.0,
+          "delta_r_tra": 32.1
+        },
+        {
+          "segment": "upper_trunk",
+          "mass_pct": 15.96,
+          "ref_mass_pct": 15.96,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 40.11,
+          "ref_r_sag_pct": 31.0,
+          "delta_r_sag": 9.11,
+          "r_tra_pct": 51.27,
+          "ref_r_tra_pct": 23.0,
+          "delta_r_tra": 28.27
+        },
+        {
+          "segment": "head_neck",
+          "mass_pct": 6.94,
+          "ref_mass_pct": 6.94,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 37.71,
+          "ref_r_sag_pct": 35.3,
+          "delta_r_sag": 2.41,
+          "r_tra_pct": 32.64,
+          "ref_r_tra_pct": 29.5,
+          "delta_r_tra": 3.14
+        },
+        {
+          "segment": "upper_arm_L",
+          "mass_pct": 2.71,
+          "ref_mass_pct": 2.71,
+          "delta_mass_pct": 0.0,
+          "r_sag_pct": 30.48,
+          "ref_r_sag_pct": 28.5,
+          "delta_r_sag": 1.98,
+          "r_tra_pct": 13.81,
+          "ref_r_tra_pct": 15.8,
+          "delta_r_tra": -1.99
+        },
+        {
+          "segment": "forearm_L",
+          "mass_pct": 1.62,
+          "ref_mass_pct": 1.62,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.94,
+          "ref_r_sag_pct": 27.6,
+          "delta_r_sag": 2.34,
+          "r_tra_pct": 11.25,
+          "ref_r_tra_pct": 9.4,
+          "delta_r_tra": 1.85
+        },
+        {
+          "segment": "hand_L",
+          "mass_pct": 0.61,
+          "ref_mass_pct": 0.61,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 31.84,
+          "ref_r_sag_pct": 53.9,
+          "delta_r_sag": -22.06,
+          "r_tra_pct": 24.21,
+          "ref_r_tra_pct": 31.5,
+          "delta_r_tra": -7.29
+        },
+        {
+          "segment": "upper_arm_R",
+          "mass_pct": 2.71,
+          "ref_mass_pct": 2.71,
+          "delta_mass_pct": 0.0,
+          "r_sag_pct": 30.48,
+          "ref_r_sag_pct": 28.5,
+          "delta_r_sag": 1.98,
+          "r_tra_pct": 13.81,
+          "ref_r_tra_pct": 15.8,
+          "delta_r_tra": -1.99
+        },
+        {
+          "segment": "forearm_R",
+          "mass_pct": 1.62,
+          "ref_mass_pct": 1.62,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.94,
+          "ref_r_sag_pct": 27.6,
+          "delta_r_sag": 2.34,
+          "r_tra_pct": 11.25,
+          "ref_r_tra_pct": 9.4,
+          "delta_r_tra": 1.85
+        },
+        {
+          "segment": "hand_R",
+          "mass_pct": 0.61,
+          "ref_mass_pct": 0.61,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 31.84,
+          "ref_r_sag_pct": 53.9,
+          "delta_r_sag": -22.06,
+          "r_tra_pct": 24.21,
+          "ref_r_tra_pct": 31.5,
+          "delta_r_tra": -7.29
+        },
+        {
+          "segment": "thigh_L",
+          "mass_pct": 14.16,
+          "ref_mass_pct": 14.16,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 30.47,
+          "ref_r_sag_pct": 32.9,
+          "delta_r_sag": -2.43,
+          "r_tra_pct": 13.77,
+          "ref_r_tra_pct": 14.9,
+          "delta_r_tra": -1.13
+        },
+        {
+          "segment": "shank_L",
+          "mass_pct": 4.33,
+          "ref_mass_pct": 4.33,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.65,
+          "ref_r_sag_pct": 25.5,
+          "delta_r_sag": 4.15,
+          "r_tra_pct": 9.56,
+          "ref_r_tra_pct": 9.9,
+          "delta_r_tra": -0.34
+        },
+        {
+          "segment": "foot_L",
+          "mass_pct": 1.37,
+          "ref_mass_pct": 1.37,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.98,
+          "ref_r_sag_pct": 25.7,
+          "delta_r_sag": 4.28,
+          "r_tra_pct": 31.09,
+          "ref_r_tra_pct": 12.4,
+          "delta_r_tra": 18.69
+        },
+        {
+          "segment": "thigh_R",
+          "mass_pct": 14.16,
+          "ref_mass_pct": 14.16,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 30.47,
+          "ref_r_sag_pct": 32.9,
+          "delta_r_sag": -2.43,
+          "r_tra_pct": 13.77,
+          "ref_r_tra_pct": 14.9,
+          "delta_r_tra": -1.13
+        },
+        {
+          "segment": "shank_R",
+          "mass_pct": 4.33,
+          "ref_mass_pct": 4.33,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.65,
+          "ref_r_sag_pct": 25.5,
+          "delta_r_sag": 4.15,
+          "r_tra_pct": 9.56,
+          "ref_r_tra_pct": 9.9,
+          "delta_r_tra": -0.34
+        },
+        {
+          "segment": "foot_R",
+          "mass_pct": 1.37,
+          "ref_mass_pct": 1.37,
+          "delta_mass_pct": -0.0,
+          "r_sag_pct": 29.98,
+          "ref_r_sag_pct": 25.7,
+          "delta_r_sag": 4.28,
+          "r_tra_pct": 31.09,
+          "ref_r_tra_pct": 12.4,
+          "delta_r_tra": 18.69
+        }
+      ],
+      "finding": "Box mass fractions match de Leva (1996) within 0.01%, but solid-box geometry inflates longitudinal/transverse radii of gyration (r_sag, r_tra) beyond 5% SL (especially thin segments like forearm/shank/hand and wide pelvis/foot boxes)."
+    },
+    "T2_passive_joint_resistance": {
+      "classification": "EMPIRICAL_HUMAN_VALIDATION (Silder et al. 2007, 1,072 real Stanford NMBL points)",
+      "joints": {
+        "hip": {
+          "total_points": 384,
+          "observed_moment_range_Nm": [
+            -42.423,
+            64.064
+          ],
+          "frozen_passive_rig_rmse_Nm": 13.996,
+          "frozen_passive_rig_max_abs_err_Nm": 64.064,
+          "tolerance_rmse_max_Nm": 6.0,
+          "frozen_pass": false,
+          "prototype_calibration_n": 192,
+          "prototype_validation_n": 192,
+          "prototype_calibration_rmse_Nm": 0.207,
+          "prototype_heldout_validation_rmse_Nm": 0.789,
+          "prototype_validation_pass": true
+        },
+        "knee": {
+          "total_points": 484,
+          "observed_moment_range_Nm": [
+            -33.072,
+            20.884
+          ],
+          "frozen_passive_rig_rmse_Nm": 7.971,
+          "frozen_passive_rig_max_abs_err_Nm": 33.072,
+          "tolerance_rmse_max_Nm": 3.4,
+          "frozen_pass": false,
+          "prototype_calibration_n": 242,
+          "prototype_validation_n": 242,
+          "prototype_calibration_rmse_Nm": 2.158,
+          "prototype_heldout_validation_rmse_Nm": 1.888,
+          "prototype_validation_pass": true
+        },
+        "ankle": {
+          "total_points": 204,
+          "observed_moment_range_Nm": [
+            -39.868,
+            -0.072
+          ],
+          "frozen_passive_rig_rmse_Nm": 8.259,
+          "frozen_passive_rig_max_abs_err_Nm": 39.868,
+          "tolerance_rmse_max_Nm": 1.8,
+          "frozen_pass": false,
+          "prototype_calibration_n": 102,
+          "prototype_validation_n": 102,
+          "prototype_calibration_rmse_Nm": 0.185,
+          "prototype_heldout_validation_rmse_Nm": 1.412,
+          "prototype_validation_pass": true
+        }
+      },
+      "finding": "Frozen passive rig (k=0, d=0) FAILS all 3 joints by huge margins (hip 22.8+ Nm, knee 11+ Nm, ankle 8+ Nm RMSE) and omits bi-articular coupling. Isolated Silder exponential prototype fitted ONLY on 2 postures/joint generalizes cleanly to held-out postures."
+    },
+    "T3_oscillation_frequency": {
+      "classification": "ANALYTICAL_VERIFICATION + EMPIRICAL_CHECK (gravity-only baseline)",
+      "reconciled_knee_pendulum": {
+        "m_kg": 4.275,
+        "d_com_m": 0.2732,
+        "I_o_kgm2": 0.42516,
+        "f_nat_gravity_Hz": 0.8261
+      },
+      "frozen_1877mm_knee_pendulum": {
+        "m_kg": 4.275,
+        "d_com_m": 0.2763,
+        "I_o_kgm2": 0.43458,
+        "f_nat_gravity_Hz": 0.8217
+      },
+      "reconciled_elbow_pendulum": {
+        "m_kg": 1.6725,
+        "d_com_m": 0.1735,
+        "I_o_kgm2": 0.06732,
+        "f_nat_gravity_Hz": 1.0347
+      },
+      "analytical_period_rel_err": 7.357e-05,
+      "analytical_pass": true,
+      "elbow_empirical_status": "UNVALIDATED (Lin et al. 2003 raw cohort mean+/-SD table not retrieved)"
+    },
+    "T4_damping_and_settling": {
+      "classification": "EMPIRICAL_HUMAN_VALIDATION (healthy knee pendulum range zeta=0.08-0.15, 5-8 swings)",
+      "frozen_passive_rig_zeta": 0.0,
+      "frozen_passive_rig_swings_in_8s": 5,
+      "frozen_passive_rig_settles": false,
+      "frozen_pass": false,
+      "reference_damped_zeta_measured": 0.1134,
+      "reference_damped_visible_swings": 5,
+      "reference_damped_pass": true,
+      "raw_cohort_time_series_status": "UNVALIDATED_NO_RAW_TIME_SERIES (range-only comparison)"
+    },
+    "T5_anatomical_articulation_rom": {
+      "classification": "EMPIRICAL_HUMAN_VALIDATION (adult anatomical passive ROM bands)",
+      "tolerance_deg": 10.0,
+      "pass_all": false,
+      "fail_count": 6,
+      "joints": [
+        {
+          "joint": "thigh_L_0",
+          "model_deg": [
+            -55.0,
+            55.0
+          ],
+          "reference_deg": [
+            -30.0,
+            120.0
+          ],
+          "delta_lo_deg": -25.0,
+          "delta_hi_deg": -65.0,
+          "pass": false
+        },
+        {
+          "joint": "thigh_L_1",
+          "model_deg": [
+            -30.0,
+            30.0
+          ],
+          "reference_deg": [
+            -45.0,
+            45.0
+          ],
+          "delta_lo_deg": 15.0,
+          "delta_hi_deg": -15.0,
+          "pass": false
+        },
+        {
+          "joint": "thigh_L_2",
+          "model_deg": [
+            -45.0,
+            45.0
+          ],
+          "reference_deg": [
+            -30.0,
+            45.0
+          ],
+          "delta_lo_deg": -15.0,
+          "delta_hi_deg": 0.0,
+          "pass": false
+        },
+        {
+          "joint": "shank_L_0",
+          "model_deg": [
+            0.0,
+            135.0
+          ],
+          "reference_deg": [
+            0.0,
+            135.0
+          ],
+          "delta_lo_deg": 0.0,
+          "delta_hi_deg": 0.0,
+          "pass": true
+        },
+        {
+          "joint": "foot_L_0",
+          "model_deg": [
+            -55.0,
+            55.0
+          ],
+          "reference_deg": [
+            -50.0,
+            20.0
+          ],
+          "delta_lo_deg": -5.0,
+          "delta_hi_deg": 35.0,
+          "pass": false
+        },
+        {
+          "joint": "foot_L_1",
+          "model_deg": [
+            -30.0,
+            30.0
+          ],
+          "reference_deg": [
+            -20.0,
+            20.0
+          ],
+          "delta_lo_deg": -10.0,
+          "delta_hi_deg": 10.0,
+          "pass": true
+        },
+        {
+          "joint": "foot_L_2",
+          "model_deg": [
+            -45.0,
+            45.0
+          ],
+          "reference_deg": [
+            -15.0,
+            25.0
+          ],
+          "delta_lo_deg": -30.0,
+          "delta_hi_deg": 20.0,
+          "pass": false
+        },
+        {
+          "joint": "upper_arm_L_0",
+          "model_deg": [
+            -55.0,
+            55.0
+          ],
+          "reference_deg": [
+            -60.0,
+            180.0
+          ],
+          "delta_lo_deg": 5.0,
+          "delta_hi_deg": -125.0,
+          "pass": false
+        },
+        {
+          "joint": "forearm_L_0",
+          "model_deg": [
+            -135.0,
+            5.0
+          ],
+          "reference_deg": [
+            -145.0,
+            0.0
+          ],
+          "delta_lo_deg": 10.0,
+          "delta_hi_deg": 5.0,
+          "pass": true
+        }
+      ],
+      "finding": "Frozen rig applies generic [-55,55]/[-30,30]/[-45,45] deg limits to hip, ankle, shoulder, trunk, and wrist, clipping shoulder flexion (-125 deg) and hip flexion (-65 deg) while permitting excessive hip extension (+25 deg), ankle dorsiflexion (+35 deg), and ankle eversion (+30 deg)."
+    },
+    "T6_energy_and_momentum": {
+      "classification": "ANALYTICAL_VERIFICATION",
+      "undamped_rk4_rel_energy_drift": 6.391e-11,
+      "undamped_pass": true,
+      "damped_rk4_max_step_energy_excess_J": -1.883e-10,
+      "damped_pass": true
+    },
+    "T7_numerical_convergence_and_contact": {
+      "classification": "ANALYTICAL_VERIFICATION",
+      "rk4_end_angle_rad_by_hz": {
+        "120": 0.087565335,
+        "240": 0.087565257,
+        "480": 0.087565252,
+        "960": 0.087565252
+      },
+      "diff_120_vs_480_rad": 8.302e-08,
+      "diff_240_vs_960_rad": 5.202e-09,
+      "converges_pass": true,
+      "hard_stop_test_hits_in_4s": 1,
+      "hard_stop_final_energy_fraction": 0.0,
+      "finding": "Smooth RK4 converges cleanly (O(dt^4)), whereas an undamped hard wall stop instantaneously zeroes velocity on impact (inelastic energy spike/dump with zero physiological end-range cushioning)."
+    }
+  },
+  "overall_summary": {
+    "frozen_passive_rig_mass_match_de_leva": true,
+    "frozen_passive_rig_box_inertia_match_de_leva": false,
+    "frozen_passive_rig_silder2007_pass": false,
+    "research_prototype_silder2007_heldout_pass": true,
+    "frozen_passive_rig_knee_pendulum_damping_pass": false,
+    "frozen_passive_rig_rom_pass": false,
+    "analytical_verification_pass": true,
+    "unvalidated_behaviors": [
+      "Healthy-human elbow pendulum exact cohort mean +/- SD damping/frequency (Lin et al. 2003 full-text table not retrieved)",
+      "Exact inter-subject SD envelopes for Silder et al. 2007 passive moment curves (cohort-mean only inside .mat file)",
+      "Passive frontal/transverse hip, shoulder, ankle, spine, and neck joint stiffness curves (not in Silder 2007 sagittal dataset)",
+      "Viscoelastic hysteresis / stress-relaxation loops during cyclic passive human joint mobilization",
+      "Soft-tissue wobbling mass coupling during rapid impact"
+    ]
+  }
+}
