@@ -1,0 +1,79 @@
+{
+  "schema": "genesis.pr_independent_review.v1",
+  "pr": 14,
+  "program": "HUMAN-005",
+  "review_date": "2026-12-29",
+  "repository": "https://github.com/tc615guy/Genesis-Physics-Research",
+  "branch": "evidence/human005-passive-ab-20261230",
+  "pinned_commit": "f46bccbfe68cf5b680763ffb9d0157ed7972f961",
+  "cloud_spend_usd": 0.0,
+  "frozen_baseline_untouched": true,
+  "original_thresholds_preserved": true,
+  "evidence_integrity": {
+    "local_dir": "research/evidence/EXP-HUMAN-005-001/20261230-passive-ab-r1",
+    "files_retrieved": 121,
+    "manifest_entries": 120,
+    "manifest_verified": 120,
+    "mismatches": 0
+  },
+  "verdict": "HOLD_PROMOTION_DIAGNOSED_NO_THRESHOLD_CHANGES",
+  "diagnostic_script": "research/HUMAN-005/diagnose_pr14_energy_pendulum.py",
+  "diagnostic_results": "research/HUMAN-005/pr14_diagnostic_results.json",
+  "root_cause_classification": {
+    "measurement_or_accounting": [
+      "T6 damped check uses raw max(E_{n+1} - E_n) without viscous, angularDamping, or 135-deg stop dissipation ledgers.",
+      "At 480 Hz, viscous damping (-b*v^2*dt) masks a +0.09512 J explicit-torque work-injection spike at t=0.0708 s (step 34), leaving only 1.299e-5 J visible at t=6.938 s.",
+      "T4 zeta_estimate pairs peaks[0] (clipped at 135 deg) with peaks[1]; unclipped zeta(1->2) is 0.2138 @ 120 Hz and 0.2131 @ 480 Hz.",
+      "Unity energy readout (link.linearVelocity / worldCenterOfMass) exceeds reduced-coordinate idealEnergy by 0.086%-0.102% in 480 Hz small-angle fixtures."
+    ],
+    "numerical_integration_error": [
+      "85%-89% of small-angle 480 Hz undamped drift (0.544%-0.682% in idealEnergy) matches the exact analytical symplectic Euler shadow-Hamiltonian bound 0.5*w0*dt (0.5390%-0.6776%). Python RK4 at 480 Hz gives 8.37e-9%-3.30e-8%.",
+      "~94% (+1.0994 J predicted vs +1.1011 J dIdeal, +1.1690 J dE) of B knee release (no viscous, 120 Hz) spike comes from explicit-lagged elastic torque (Fixtures.cs:256,264) held constant as tau drops 36.11 -> 14.22 Nm in 8.33 ms.",
+      "A knee release @ 120 Hz (+0.01726 J at t=0.350 s, tau=0, b=0) is pure symplectic Euler O(w*dt) gravity work oscillation."
+    ],
+    "unity_constraint_solver_behavior": [
+      "Single inelastic 135-deg flexion-stop collision dissipates ~6.0 J (A knee release), ~29.2 J (B no viscous), and ~8.9-9.1 J (B b=1.0).",
+      "ArticulationBody.angularDamping=0.09 scales with COM inertia rather than pivot inertia (I_cm/I_pivot ~ 0.253 for A, 0.223 for B), yielding zeta(1->2)=0.00198 (A) and 0.00175 (B no-visc) vs 0.0076 pivot-scaled.",
+      "Undocumented defect: fullBodyMappingObserved.x (hip probe in Fixtures.cs:95-138) returns 0.0 in both Editor and WebGL, while isolated probe returns +2.478 deg on all 3 axes."
+    ],
+    "biomechanical_model_implementation": [
+      "Fixtures.cs:256 tests hip=90 deg, knee=0 deg, ankle=0 deg — 45 deg beyond Silder (2007) knee dataset (hip in [-15, 0, 45] deg, max measured knee moment +20.88 Nm, +8.07 Nm at hip=45/knee=0). Extrapolated hamstring term[6] (maxStretch=1.0036 rad from silder2007_hip.csv at 80/15 deg) yields +60.28 Nm and 32.57 J potential (unclamped exp would be +1911 Nm).",
+      "In-envelope boundary posture (hip=45 deg, knee=0 deg, ankle=0 deg) is overestimated by the shared-energy fit: +19.83 Nm predicted vs +8.07 Nm observed (11.76 Nm max_abs_Nm in fit.json).",
+      "kneeDamping=1.0 N*m*s/rad (from Koopman et al. 2016 LOPES MIMO perturbations on elderly subjects) produces analytical zeta_total=0.2228 (zeta_b=0.2148, zeta_ad=0.0080), exceeding the 0.15 ceiling even with angularDamping=0."
+    ]
+  },
+  "damping_range_audit": {
+    "preregistered_zeta_range": [0.08, 0.15],
+    "preregistered_swings_range": [5, 8],
+    "verdict": "UNVALIDATED_DATA_BLOCKED_KEEP_THRESHOLD",
+    "koopman_2016_applicable_to_wartenberg_pendulum": false,
+    "b_visc_needed_for_preregistered_zeta_Nms_rad": {
+      "with_angular_damping_0_09": [0.3353, 0.6612],
+      "with_angular_damping_0_00": [0.3724, 0.6982]
+    },
+    "notes": "Classic healthy-adult Wartenberg literature (Bajd & Vodovnik 1984; Stillman & McMeeken 1995) confirms underdamped multi-swing decay (R2 >= 1.6), not open raw zeta trajectory tables. Do not weaken [0.08, 0.15] or substitute Koopman 2016."
+  },
+  "offline_editor_webgl_parity": {
+    "offline_vs_heldout_csv_max_diff_Nm": 3.553e-15,
+    "heldout_rmse_Nm": {
+      "hip": {"n": 192, "editor": 0.574795, "webgl": 0.574795, "gate": 6.0, "pass": true},
+      "knee": {"n": 242, "editor": 1.301991, "webgl": 1.301991, "gate": 3.4, "pass": true},
+      "ankle": {"n": 102, "editor": 0.476135, "webgl": 0.476135, "gate": 1.8, "pass": true}
+    },
+    "t1_mass_max_error_pct": {"editor": 5.595e-7, "webgl": 5.595e-7, "pass": true},
+    "t1_corrected_de_leva_radii_error_pct_sl": {"editor": 2.894e-6, "webgl": 2.894e-6, "pass": true},
+    "t5_rom_pass": {"A": "6/18", "B": "18/18", "editor_webgl_identical": true},
+    "t7_convergence_120_to_480_at_4s_rad": {"editor": 0.0005677, "webgl": 0.0005677, "gate": 0.001, "pass": true},
+    "de_leva_1996_prior_export_error_confirmed": true,
+    "full_body_mapping_observed_x": {"editor": 0.0, "webgl": 0.0, "status": "UNRESOLVED_PROBE_DEFECT"},
+    "chrome_webgl_perf": {"median_frame_ms_A": 16.7, "p95_frame_ms_A": 16.9, "median_frame_ms_B": 16.7, "p95_frame_ms_B": 17.2, "draw_commands": 11, "errors": 0}
+  },
+  "minimal_corrections_recommended": [
+    "Add compensated energy ledger (dE_corr = dE + W_visc + W_angDamp + W_ext) and explicit 135-deg stop-step tagging in Fixtures.cs/summarize.py while preserving idealEnergy alongside Unity energy.",
+    "Preserve T6 strict 0.01% / 1e-9 J gates; enforce them on the RK4 reference integrator and report PhysX 480 Hz first-order symplectic drift separately without loosening thresholds.",
+    "Substep or midpoint-evaluate conservative elastic torques in the knee release fixture to eliminate the +1.25 J (120 Hz) / +0.095 J (480 Hz) explicit-lagged work injection.",
+    "Add an in-envelope Silder (2007) knee-release posture (e.g., hip=20 deg or hip=45 deg, q0=45 deg) without removing archived hip=90 deg runs; compute zeta on unclipped peaks and log R2.",
+    "Diagnose fullBodyMappingObserved.x == 0.0 in Fixtures.cs:ProbeAxes before promoting full-body hip passive torques.",
+    "Adopt verified de Leva (1996) Table 4 radii in future HUMAN-005 scripts while keeping archived HUMAN-005-RESULTS.json untouched and kneeDamping marked UNVALIDATED."
+  ]
+}

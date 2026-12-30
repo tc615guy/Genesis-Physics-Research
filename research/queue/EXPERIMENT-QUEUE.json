@@ -95,10 +95,11 @@
       "experiment_id": "EXP-HUMAN-005-001",
       "program": "HUMAN-005",
       "title": "Empirical Passive Human Biomechanics Validation & Isolated Upgrade Branch",
-      "status": "REQUESTED_ISOLATED_BRANCH_ZERO_SPEND",
+      "status": "REVIEWED_PR14_HOLD_PROMOTION_ZERO_SPEND",
       "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
       "request_path": "research/queue/requests/EXP-HUMAN-005-001.json",
       "spec_path": "research/HUMAN-005/HUMAN-005-REPORT.md",
+      "review_output_path": "research/queue/reviews/PR14-INDEPENDENT-REVIEW.json",
       "cloud_spend_authorized": false,
       "max_cost_usd": 0.0
     }
@@ -129,6 +130,13 @@
       "review_path": "research/queue/reviews/PR11-INDEPENDENT-REVIEW.json",
       "pinned_commit": "452b4f1a4719daedeac8331a6d8b05ccd3d6c056",
       "verdict": "GO_R7_CPU_AND_V1_HOLD_RUNPOD_CONDITIONAL_GO_MESH_NO_GO_002E_PAID"
+    },
+    {
+      "pr": 14,
+      "program": "HUMAN-005",
+      "review_path": "research/queue/reviews/PR14-INDEPENDENT-REVIEW.json",
+      "pinned_commit": "f46bccbfe68cf5b680763ffb9d0157ed7972f961",
+      "verdict": "HOLD_PROMOTION_DIAGNOSED_NO_THRESHOLD_CHANGES"
     }
   ]
 }
