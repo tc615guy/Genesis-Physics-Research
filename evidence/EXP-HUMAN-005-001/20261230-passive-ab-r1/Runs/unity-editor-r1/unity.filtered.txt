@@ -1,0 +1,3 @@
+InvalidOperationException: Expected 37 articulated coordinates.
+InvalidOperationException: Unable to identify the native twist coordinate for foot_L
+Original SHA-256 9f661ca029736245ecd746c8b2d7e6762adcb27de918e9bfdf185adaeea69031
