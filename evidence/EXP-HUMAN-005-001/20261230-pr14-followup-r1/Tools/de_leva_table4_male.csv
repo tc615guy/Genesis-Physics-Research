@@ -1,0 +1,11 @@
+segment,table_row,origin,distal,reference_length_mm,mass_pct,r_sag_pct,r_transverse_pct,r_longitudinal_pct
+head_neck,Head alternative,VERT,CERV,242.9,6.94,30.3,31.5,26.1
+upper_trunk,UPT alternative,CERV,XYPH,242.4,15.96,50.5,32.0,46.5
+middle_trunk,MPT,XYPH,OMPH,213.5,16.33,48.2,38.3,46.8
+pelvis,LPT,OMPH,MIDH,145.7,11.17,61.5,55.1,58.7
+upper_arm,Upper arm,SJC,EJC,281.7,2.71,28.5,26.9,15.8
+forearm,Forearm,EJC,WJC,268.9,1.62,27.6,26.5,12.1
+hand,Hand,WJC,MET3,86.2,0.61,62.8,51.3,40.1
+thigh,Thigh,HJC,KJC,422.2,14.16,32.9,32.9,14.9
+shank,Shank alternative,KJC,AJC,440.3,4.33,25.1,24.6,10.2
+foot,Foot,HEEL,TTIP,258.1,1.37,25.7,24.5,12.4
