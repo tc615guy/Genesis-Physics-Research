@@ -1,0 +1,57 @@
+{
+  "research_review_commit": "853759192e64769fbbdb0db9e98635d815fc5237",
+  "controller_source_commit": null,
+  "source_commit_note": "Unity workspace has no Git repository; exact source snapshots and SHA-256 manifest provided.",
+  "runs": [
+    "20261229-phase1-v1",
+    "20261229-phase1-v2",
+    "20261229-phase1-v3",
+    "20261229-phase1-v4",
+    "20261229-phase2-v1",
+    "20261229-phase2-v2",
+    "20261229-phase3-v1",
+    "20261229-phase4-v1",
+    "20261229-phase4-v2",
+    "20261229-phase4-v3",
+    "20261229-phase4-v4",
+    "20261229-phase4-v5",
+    "20261229-phase5-r1",
+    "20261229-phase5-v2-r1",
+    "20261229-phase5-v2-r2",
+    "20261229-phase5-v2-r3",
+    "20261229-webgl-phase5"
+  ],
+  "raw_trace_compression": "gzip level 6, deterministic mtime=0; decompress and compare against RAW-TRACE-SHA256.json. No raw values altered.",
+  "csv": "derived flattening of actual fixed-step values; 8-corner minimum is derived from measured pose and documented reference geometry, not new execution data.",
+  "physicsEvidenceCategory": "configured from included source; per-frame settings header unavailable; actual frame times preserved",
+  "physics": {
+    "fixedDeltaTime": 0.008333333333333333,
+    "articulationSolverIterations": 24,
+    "articulationVelocityIterations": 12,
+    "globalSolverIterations": 12,
+    "globalVelocityIterations": 4,
+    "gravity": [
+      0,
+      -9.80665,
+      0
+    ]
+  },
+  "caps_Nm": {
+    "ankle": 100,
+    "leg": 220,
+    "torso": 150
+  },
+  "cloud_spend_usd": 0,
+  "excluded": [
+    "Unity caches",
+    "WebGL build binaries",
+    "credentials",
+    "unlicensed assets"
+  ],
+  "missing": [
+    "before-run source snapshot for exploratory phase1-v1",
+    "direct solver actuator torque",
+    "metabolic cost",
+    "new independent review of HUMAN-002D"
+  ]
+}
