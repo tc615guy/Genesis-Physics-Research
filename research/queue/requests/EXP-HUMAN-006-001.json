@@ -1,0 +1,47 @@
+{
+  "schema": "genesis.experiment_request.v1",
+  "experiment_id": "EXP-HUMAN-006-001",
+  "program": "HUMAN-006",
+  "title": "Active Musculoskeletal Control Prototype (Isolated Unity PGS @ 120 Hz + H6-001..H6-015)",
+  "created_at": "2026-12-30",
+  "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+  "status": "REQUESTED_ZERO_SPEND",
+  "cloud_spend_authorized": false,
+  "max_cost_usd": 0.0,
+  "baseline": {
+    "program": "HUMAN-005-FINAL",
+    "pr": 17,
+    "pinned_commit": "a56d4e7a09fe1bf1db4aa80c29b46207762fbab5",
+    "preserve_archived_builds": true,
+    "preserve_original_thresholds": true
+  },
+  "spec_paths": [
+    "research/HUMAN-006/HUMAN-006-SPEC.json",
+    "research/HUMAN-006/HUMAN-006-CONTROL-ARCHITECTURE.md",
+    "research/HUMAN-006/HUMAN-006-EXPERIMENTS.json",
+    "research/HUMAN-006/HUMAN-006-UNITY-INTEGRATION.md",
+    "research/HUMAN-006/HUMAN-006-PARAMETERS.csv",
+    "research/HUMAN-006/HUMAN-006-EVIDENCE-LEDGER.json"
+  ],
+  "mandatory_blocker_gates": [
+    "H6-001: Explicitly assert m_SolverType=0 (PGS), 120 Hz, 24/12 iters, 1.0 m/s per-link depenetration cap, self-contact ON (override DynamicsManager.asset TGS/10 m/s default)",
+    "H6-005: Implement floor-only foot contact, 4-corner sole clearance, GRF, and COP sensors strictly isolated from self-contact",
+    "H6-011: Log maxAdditionTick separately from maxPostReleaseStep(dK) and enforce PGS @ 120 Hz active-impact energy/penetration audit"
+  ],
+  "required_tests": [
+    "H6-001", "H6-002", "H6-003", "H6-004", "H6-005",
+    "H6-006", "H6-007", "H6-008", "H6-009", "H6-010",
+    "H6-011", "H6-012", "H6-013", "H6-014", "H6-015"
+  ],
+  "isolated_scene": "Assets/HUMAN-006/Scenes/Human006ActiveLab.unity",
+  "forbidden_mechanisms": [
+    "Hidden world-space pinning or upright springs",
+    "Invisible stabilizing forces or gravity cancellation",
+    "Root teleportation or direct transform pose overrides",
+    "Mixing self-contact into floor GRF/COP/support polygon",
+    "Disabling self-contact"
+  ],
+  "expected_results_dir": "research/queue/results/EXP-HUMAN-006-001/",
+  "review_output_path": "research/queue/reviews/EXP-HUMAN-006-001.review.json",
+  "runpod_gpu_hold": true
+}

@@ -1,0 +1,48 @@
+parameter,value,units,scope,source,provenance_tag,validation_status
+stature,1.750,m,full_body,human001_reconciled_1750mm.xml (PR #17),VERIFIED_BASELINE_XML,PASS_H6_001
+total_mass,75.000,kg,full_body,human001_reconciled_1750mm.xml (PR #17),VERIFIED_BASELINE_XML,PASS_H6_001
+segments,16,count,full_body,human001_reconciled_1750mm.xml (PR #17),VERIFIED_BASELINE_XML,PASS_H6_001
+rotational_coordinates,37,dof,full_body,human001_reconciled_1750mm.xml (PR #17),VERIFIED_BASELINE_XML,PASS_H6_001
+motors,37,count,full_body,human001_reconciled_1750mm.xml (PR #17),VERIFIED_BASELINE_XML,PASS_H6_001
+com_height_standing,0.985284,m,full_body,human001_reconciled_1750mm.xml (PR #17),VERIFIED_BASELINE_XML,PASS_H6_001
+I_ankle_sagittal,84.816675,kg*m^2,full_body_about_ankle,human001_reconciled_1750mm.xml parallel-axis,VERIFIED_BASELINE_XML,PASS_H6_001
+mgh_gravitational_gradient,724.674847,N*m/rad,full_body_about_ankle,75.0 * 9.80665 * 0.985284,VERIFIED_BASELINE_XML,PASS_H6_001
+gravity,9.80665,m/s^2,world,SI standard,PHYSICAL_CONSTANT,VERIFIED
+foot_bos_y_min,-0.070,m,ankle_frame_AP,human001_reconciled_1750mm.xml (PR #17),VERIFIED_BASELINE_XML,PASS_H6_001
+foot_bos_y_max,0.180,m,ankle_frame_AP,human001_reconciled_1750mm.xml (PR #17),VERIFIED_BASELINE_XML,PASS_H6_001
+physics_rate,120,Hz,unity_pgs_solver,HUMAN-005-FINAL PR #17 PGS F,VERIFIED_BASELINE_PR17,CONDITIONAL_ACTIVE_IMPACT_GATE
+fixed_dt,0.008333333,s,unity_pgs_solver,1 / 120 Hz,VERIFIED_BASELINE_PR17,CONDITIONAL_ACTIVE_IMPACT_GATE
+solver_type,0 (PGS),enum,unity_pgs_solver,HUMAN-005-FINAL PR #17 (override asset default 1=TGS),VERIFIED_BASELINE_PR17,BLOCKING_STARTUP_ASSERTION
+solver_iterations,24,count,unity_pgs_solver,HUMAN-005-FINAL PR #17 PGS F,VERIFIED_BASELINE_PR17,VERIFIED_PASSIVE_ONLY
+solver_velocity_iterations,12,count,unity_pgs_solver,HUMAN-005-FINAL PR #17 PGS F,VERIFIED_BASELINE_PR17,VERIFIED_PASSIVE_ONLY
+max_depenetration_velocity,1.0,m/s,per_link_cap,PassiveStability.cs PR #17,VERIFIED_BASELINE_PR17,BLOCKING_STARTUP_ASSERTION
+self_contact_enabled,true,bool,full_body,HUMAN-005-FINAL PR #17 (disabling worsened 240Hz ankle),VERIFIED_BASELINE_PR17,LOCKED_ON
+grab_integrator,BackwardEulerImplicit,enum,user_grab,ISOLATED-GRAB-CHECK.json PR #17,VERIFIED_BASELINE_PR17,VERIFIED_1D_AND_PASSIVE
+grab_kp,3600.0,N/m,user_grab,PR #17 implicit grab,VERIFIED_BASELINE_PR17,VERIFIED_PASSIVE_ONLY
+grab_kd,155.0,N*s/m,user_grab,PR #17 implicit grab,VERIFIED_BASELINE_PR17,VERIFIED_PASSIVE_ONLY
+grab_force_cap,1500.0,N,user_grab,PR #17 implicit grab,VERIFIED_BASELINE_PR17,VERIFIED_PASSIVE_ONLY
+torque_cap_hip,220.0,N*m,unilateral_hip,human001_reconciled_1750mm.xml ctrlrange,ENGINEERING_BOUND_XML,MVIC_TABLE_UNPINNED
+torque_cap_knee,220.0,N*m,unilateral_knee,human001_reconciled_1750mm.xml ctrlrange,ENGINEERING_BOUND_XML,MVIC_TABLE_UNPINNED
+torque_cap_ankle,100.0,N*m,unilateral_ankle,human001_reconciled_1750mm.xml ctrlrange,ENGINEERING_BOUND_XML,MVIC_TABLE_UNPINNED
+torque_cap_ankle_bilateral,200.0,N*m,bilateral_ankles,2 * ankle ctrlrange,ENGINEERING_BOUND_XML,MVIC_TABLE_UNPINNED
+torque_cap_trunk,150.0,N*m,trunk_joint,human001_reconciled_1750mm.xml ctrlrange,ENGINEERING_BOUND_XML,MVIC_TABLE_UNPINNED
+torque_cap_arm_hand_neck,35.0,N*m,upper_limb_and_head_neck,human001_reconciled_1750mm.xml ctrlrange,ENGINEERING_BOUND_XML,MVIC_TABLE_UNPINNED
+tau_act,0.010,s,muscle_activation,Thelen (2003),PEER_REVIEWED_LITERATURE,PASS_H6_002_003_1D
+tau_deact,0.040,s,muscle_activation,Thelen (2003),PEER_REVIEWED_LITERATURE,PASS_H6_002_003_1D
+hill_fv_eccentric_cap,1.4,ratio,hill_force_velocity,Zajac (1989) / Thelen (2003),PEER_REVIEWED_LITERATURE,SCREENED_1D_ONLY
+hill_fv_concentric_af,0.25,unitless,hill_force_velocity,Thelen (2003),PEER_REVIEWED_LITERATURE,SCREENED_1D_ONLY
+sensorimotor_delay,0.150,s,postural_feedback,Peterka (2002) / Maurer & Peterka (2005),PEER_REVIEWED_LITERATURE,SCREENED_1D_ONLY
+sensorimotor_delay_ticks,18,ticks_at_120Hz,postural_feedback,round(0.150 / (1/120)),DERIVED_FROM_LITERATURE,SCREENED_1D_ONLY
+intrinsic_ankle_stiffness_fit,0.15,ratio_mgh,bilateral_ankle_1D_screen,Peterka (2002) neural-feedback model,PEER_REVIEWED_LITERATURE,SCREENED_1D_ONLY
+intrinsic_ankle_stiffness_direct,0.91,ratio_mgh,bilateral_ankle_sensitivity,Loram & Lakie (2002) (+/- 0.23 SD),PEER_REVIEWED_LITERATURE,SENSITIVITY_CHECK_PENDING
+intrinsic_ankle_viscosity_1d,12.0,N*m*s/rad,bilateral_ankle_1D_screen,HUMAN-006-VALIDATION.py,ENGINEERING_APPROXIMATION_PROPOSED,NEEDS_37DOF_CALIBRATION
+passive_knee_damping_pr14,1.0,N*m*s/rad,knee_passive_PR17,Human005Profile.json (PR #14 finding),ENGINEERING_APPROXIMATION_PROPOSED,UNVALIDATED_COHORT_DATA
+active_kp,1.45,ratio_mgh,ACTIVE_mode_1D,Peterka (2002) range / HUMAN-006 screen,ENGINEERING_APPROXIMATION_PROPOSED,PASS_H6_007_1D_ONLY
+active_kd,0.42,ratio_mgh,ACTIVE_mode_1D,Peterka (2002) range / HUMAN-006 screen,ENGINEERING_APPROXIMATION_PROPOSED,PASS_H6_007_1D_ONLY
+active_u_base,0.12,norm_0_1,ACTIVE_mode_1D,HUMAN-006-VALIDATION.py,ENGINEERING_APPROXIMATION_PROPOSED,SCREENED_1D_ONLY
+relaxed_kp,0.90,ratio_mgh,RELAXED_mode_1D,HUMAN-006-VALIDATION.py (k_p+k_int=1.05*mgh),ENGINEERING_APPROXIMATION_PROPOSED,RETUNE_IF_SLUMP_DESIRED
+relaxed_kd,0.25,ratio_mgh,RELAXED_mode_1D,HUMAN-006-VALIDATION.py,ENGINEERING_APPROXIMATION_PROPOSED,SCREENED_1D_ONLY
+relaxed_u_base,0.05,norm_0_1,RELAXED_mode_1D,HUMAN-006-VALIDATION.py,ENGINEERING_APPROXIMATION_PROPOSED,SCREENED_1D_ONLY
+passive_u_base,0.00,norm_0_1,PASSIVE_mode_1D,HUMAN-006-VALIDATION.py,DEFINITION,PASS_H6_006_1D
+cop_mean_velocity_young_adult,6.0-8.0,mm/s,quiet_standing_reference,Prieto et al. (1996) secondary summary,EMPIRICAL_RANGE_UNPINNED,VERIFY_PRIMARY_TABLE_PDF
+max_floor_slope_angle,25.0,deg,floor_contact_filter,PR #4 review criterion,ENGINEERING_APPROXIMATION_PROPOSED,REQUIRED_FOR_UNITY_H6_005

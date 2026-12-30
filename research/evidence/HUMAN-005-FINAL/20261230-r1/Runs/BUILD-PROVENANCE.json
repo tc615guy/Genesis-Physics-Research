@@ -1,0 +1,48 @@
+{
+  "Unity": "6000.7.1f1",
+  "archivePR": 15,
+  "foundationCommit": "1cc8613ff37b8d585baeeaf6c41445c3cc016c32",
+  "restoredDynamicsSha256": "03fb1fdbeefbd287eb4f880e96821b142bd53b542175a35246c3c7e07cb1a439",
+  "restoredFileSource": "Tools/HUMAN-002/GenesisHandoff/Source/ProjectSettings/DynamicsManager.asset",
+  "editorReserializedSha256": "e718a84832bcbdeb1bb7336bd58c7f44c41f7c9a9a0d8a9ee67942e20ac28706",
+  "buildAttempts": {
+    "build-contact-r3": {
+      "unfilteredLogSha256": "e7d5cc2219b2d455838960b4f54ef0e91c4e32d779528050a1eda7650dc1dd5b",
+      "localBytes": 65807,
+      "results": [
+        "HUMAN-005 FINAL WEB Failed Builds/HUMAN005Final-ContactAudit solver=project TGS"
+      ],
+      "failure": "Editor/player serialized layout mismatch"
+    },
+    "build-contact-r4": {
+      "unfilteredLogSha256": "b323006f896817b2f65d1ab20f08bc6f188fbcc75be17645c2ee8a282c50bbe5",
+      "localBytes": 67518,
+      "results": [
+        "HUMAN-005 FINAL WEB Succeeded Builds/HUMAN005Final-ContactAudit solver=project TGS"
+      ],
+      "failure": null
+    },
+    "build-r1": {
+      "unfilteredLogSha256": "eb82fcdae056e5769e8c9ac8c12206869676254f0bf186973c86f0099a5a1c3e",
+      "localBytes": 152988,
+      "results": [
+        "HUMAN-005 FINAL WEB Succeeded"
+      ],
+      "failure": null
+    },
+    "build-solvers-r2": {
+      "unfilteredLogSha256": "d884c045c721a2286632bd27724668dba1eff6970d432c43b995c0aebdaf94b9",
+      "localBytes": 243330,
+      "results": [
+        "HUMAN-005 FINAL WEB Succeeded Builds/HUMAN005Final-PGS solver=PGS",
+        "HUMAN-005 FINAL WEB Succeeded Builds/HUMAN005Final-CCD solver=project TGS"
+      ],
+      "failure": null
+    }
+  },
+  "selectedBuild": "Builds/HUMAN005FinalPlayable-r2",
+  "selectedHz": 120,
+  "selectedVariant": "F",
+  "selectedSolver": "Projected Gauss-Seidel, discrete body colliders",
+  "cloudUSD": 0.0
+}

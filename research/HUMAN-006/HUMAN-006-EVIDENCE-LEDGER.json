@@ -1,0 +1,74 @@
+{
+  "schema": "genesis.human006_evidence_ledger.v1",
+  "program": "HUMAN-006",
+  "date": "2026-12-30",
+  "cloud_spend_usd": 0.0,
+  "paid_gpu_authorized": false,
+  "archived_baselines_untouched": true,
+  "original_thresholds_preserved": true,
+  "upstream_evidence": [
+    {
+      "id": "PR17-HUMAN-005-FINAL",
+      "pr": 17,
+      "pinned_commit": "a56d4e7a09fe1bf1db4aa80c29b46207762fbab5",
+      "local_dir": "research/evidence/HUMAN-005-FINAL/20261230-r1",
+      "manifest_path": "research/evidence/HUMAN-005-FINAL/20261230-r1/SHA256-MANIFEST.json",
+      "manifest_sha256": "fa67b1246c2e7d7d3acd95bb9846c8e4cd998974cb5f21de383dc767e0c63d04",
+      "manifest_verified_entries": "189/189",
+      "mismatches": 0,
+      "key_file_sha256": {
+        "human001_reconciled_1750mm.xml": "800572875547d3a69290ef7457a7a5953cdcbd47c87315b24538c50610237033",
+        "Human005Profile.json": "689f769427096c265c984043f9d30b5e634cb3a32bf670c5ffff23e25728164e",
+        "DynamicsManager.asset": "03fb1fdbeefbd287eb4f880e96821b142bd53b542175a35246c3c7e07cb1a439"
+      },
+      "review_json_sha256": "35f850af5755c98a54775ca8ee062a55f4429232ab814d10e60d937b41b8e4fc",
+      "review_md_sha256": "c097af7844cd16f5e4c54f4a7b2b3e80810fa6c7320b3ed12c95db2caee7ee94",
+      "verdict": "CONDITIONAL_GO_FOR_HUMAN006_DESIGN_AND_CPU_PROTOTYPING"
+    },
+    {
+      "id": "PR14-EXP-HUMAN-005-001",
+      "pr": 14,
+      "pinned_commit": "f46bccbfe68cf5b680763ffb9d0157ed7972f961",
+      "local_dir": "research/evidence/EXP-HUMAN-005-001/20261230-passive-ab-r1",
+      "manifest_path": "research/evidence/EXP-HUMAN-005-001/20261230-passive-ab-r1/SHA256-MANIFEST.json",
+      "manifest_sha256": "e165be77610834119e04f7fea61412370cfc8a1e4930e5b096c5d21b8a15ce8c",
+      "manifest_verified_entries": "120/120",
+      "mismatches": 0,
+      "review_json_sha256": "895d4b823f6f3fc2542789fb38e6473be8b1953093e250c37b8c5369ba58d138",
+      "review_md_sha256": "c49bafd732b6271de8cf6dbdc63127a49e7aa0f76232875d8812e56d08f2fdf0",
+      "verdict": "HOLD_PROMOTION_DIAGNOSED_NO_THRESHOLD_CHANGES"
+    }
+  ],
+  "preserved_human005_protocol_files": {
+    "research/HUMAN-005/HUMAN-005-RESULTS.json": "ae227b044ef19b920228df81a11bd1362870645ef010bfbd86b4779a609536f6",
+    "research/HUMAN-005/HUMAN-005-VV-PROTOCOL.json": "88477e36c55787f2f97b2d5651cbd4c584c15a203f815b624b885892704e77bc",
+    "research/HUMAN-005/pr14_diagnostic_results.json": "3016b72bdcebd4ef1fb03364215121d87f49fbe2ba2d207cd8be2cf000200402"
+  },
+  "human006_validation_run": {
+    "script_path": "research/HUMAN-006/HUMAN-006-VALIDATION.py",
+    "script_sha256": "20043b789d24bb462f877979efe8ad203274c50aceccc2aa1eb986f0bb1c7528",
+    "results_path": "research/HUMAN-006/HUMAN-006-VALIDATION-RESULTS.json",
+    "results_sha256": "d9ff0ead9df6ed3be9b491b7be92d6581b7da8d522bcb3660d564778538875d8",
+    "scope": "REDUCED_ORDER_CPU_PRESCREENING_ONLY_NOT_37DOF_UNITY_RUNTIME",
+    "summary_pass": {
+      "H6_001_baseline_exact": true,
+      "H6_002_003_activation": true,
+      "H6_004_antagonist": true,
+      "H6_006_passive_falls_as_expected": true,
+      "H6_007_active_60s_standing": true,
+      "H6_009_gentle_12Ns_recovered": true,
+      "H6_009_30Ns_signals_step_needed": true,
+      "H6_012_active_to_passive_falls_smoothly": true
+    },
+    "prior_defect_fixed_and_rerun": "Initial draft had inverted-pendulum PE sign error (1-cos instead of cos-1) and start-of-step work quadrature lag (-0.883 J @ 60 s); fixed to exact cos-1 PE and RK4-stage work integration, yielding 0.0 J residual across all runs."
+  },
+  "open_blockers_and_gaps": [
+    "Unity 37-DOF PGS @ 120 Hz runtime implementation of H6-001..H6-015 not yet executed",
+    "PR #17 active-impact PGS stability envelope & repeats-r2 maxAdditionTick audit (H6-011)",
+    "PR #4-style floor-only foot contact, 4-corner sole clearance, GRF, and COP isolation (H6-005)",
+    "Explicit PGS (0) and 1.0 m/s depenetration startup assertion overriding DynamicsManager.asset (TGS / 10 m/s)",
+    "Primary PDF table verification pending for Prieto (1996) COP bounds, Anderson (2007) MVIC coefficients, and Danneskiold-Samsoe (2009) percentiles",
+    "Empirical kneeDamping=1.0 cohort validation and Silder (2007) hip > 45 deg extrapolation (separate non-blocking track)",
+    "Full-body wrist suspension verification at 120 Hz (separate non-blocking track)"
+  ]
+}

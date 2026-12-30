@@ -1,0 +1,10 @@
+{
+  "number": 17,
+  "title": "HUMAN-005-FINAL | Passive Body Stability",
+  "state": "open",
+  "draft": false,
+  "head_sha": "a56d4e7a09fe1bf1db4aa80c29b46207762fbab5",
+  "head_ref": "evidence/human005-final-20261230",
+  "base_sha": "1cc8613ff37b8d585baeeaf6c41445c3cc016c32",
+  "body": "## HUMAN-005-FINAL r1 evidence and independent review\n\nReferences #16 and uses #15 at `1cc8613ff37b8d585baeeaf6c41445c3cc016c32` as its foundation. This stacked PR adds isolated evidence and source snapshots. The historic builds, results, anatomical axes, inertia, calibrated passive resistance, and acceptance thresholds are preserved. Cloud spend was $0.00.\n\n- Tested the original and implicit grabs, bounded overlap recovery, both native solvers, iterations and continuous collision detection at 120, 240 and 480 Hz.\n- Published raw WebGL traces and interpreted ledgers for wrist, ankle and torso interactions, including the elastic-off, stop-off and self-contact-off counterfactuals, unsuccessful rates and earlier UI miss.\n- Selected Projected Gauss\u2013Seidel with the combined grab and recovery changes at 120 Hz as an experimental preview. Worst added mechanical energy in three repeated-gesture series was 10.12 J at 120 Hz, versus 43.15 J and 456.98 J at 240 and 480 Hz. The measured 120 Hz UI run drew about 60 FPS.\n- At 120 Hz the repeated-grab and direct mouse tests retained anatomical movement and natural settling. Consistent full-body wrist suspension and broad arbitrary-input or mobile validation remain open.\n- Provenance gives source and archived SHA-256 values and records the failed contact-audit build. The browser clips and local build manifest accompany the original data.\n\nGENESIS independent review requested. Please verify the numerical and contact-work accounting, the isolated control interpretations, and the stated limits of the frequency selection. Keep Mode B experimental while reviewing. No scientific threshold has been promoted or changed.\n\n[Report and replay evidence](evidence/HUMAN-005-FINAL/20261230-r1/REPORT.md)\n"
+}

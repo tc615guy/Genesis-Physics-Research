@@ -1,0 +1,971 @@
+{
+  "frozenBuilds": {
+    "RagdollsV1Passive": {
+      "matching": 8,
+      "files": {
+        "Build/40edb153c876c1062484a5b9ceefabc6.loader.js": "2491b42b2a52aafba52e2f90f79c49e41de061f78fdf12620f9f20738530e4af",
+        "Build/97d1b852daef3bf7d96998163c860442.wasm": "bbca55c45c11ea6435a549041f5287b562e4a7175a1a7bb6412a94c9d37ae428",
+        "Build/a4607653e213389a36b746c667a1e08e.framework.js": "208905f9c8a317f3a093855cc4c488357f0f983ad9292e2d2e967312ba992dd2",
+        "Build/e386bb241817ad1807dfc383655e42a3.data": "b8802c4bd2271564ab0410e3b4c81f66887441cd02d8619c8f023d78f5efc278",
+        "index.html": "5f8fa5467412d898cb973c94c1e3771e857bd56207f774429a84c1705551c53f",
+        "Playtest/after.webm": "f8fff6317e1fa9d72f47515b2c981d1c30d5fea7ba04fdc5cd646e7efef864f9",
+        "Playtest/before.webm": "95d038ef8410c341d8493a71127570a305e6086b72f72b2e5ba402353d8ed8ca",
+        "Playtest/touch-wrist.png": "c414cd4093c23bcdd4b731e2aa1e44e4fab24452c21c72d5c9e4ff7828583276"
+      }
+    },
+    "HUMAN005": {
+      "matching": 5,
+      "files": {
+        "Build/4d150aad14a8909f22bef08b264f1058.loader.js": "63a5e6bd636f7e3eb79f8b637052035a6376e13b0120b37dfe68270c7974ae1c",
+        "Build/bbde3419dcf3a5f4ec7e09918f470671.data": "e3b2d278ee6f2d36c170c6e074cdf9daec4533f688cca8a4f18cf28c195cc9e6",
+        "Build/cde1ab28afa3f840f542ae8c3c4e6a6c.wasm": "8405927861e4c0ccb4c743442ba1a3a76124502a8ea7aacd5e799db505e0f13d",
+        "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+        "index.html": "df366dee0a00d862709b1a05b01865994dd566ee463ed676e4108bda05c22a65"
+      }
+    },
+    "HUMAN005Followup": {
+      "matching": 5,
+      "files": {
+        "Build/0c13609151e1f0405d88da644780b9c0.data": "4ec756a29a79309ce4bf3cdb01673fb13cca5b4060bce5a1d7cd626910176638",
+        "Build/3c0b9ad07f48bea462e7645befdd688d.loader.js": "750ab9f875e957c1a9fd97aa5f868585e949e3e2d39b930672bfdf66fbb6c32e",
+        "Build/82f50aab8b15b942a247a1f2762b5755.wasm": "ccd8254406f26f301dfd63b21e616d3e855db3ddb118cfad3c001c1966726d3b",
+        "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+        "index.html": "32b09038bd42f2146d8182f51c046c4d14a7bdde58c79b5ab038f38fb1f6be90"
+      }
+    }
+  },
+  "traceChecks": {
+    "baseline-r1/B-ankle-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "baseline-r1/B-ankle-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "baseline-r1/B-ankle-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "baseline-r1/B-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "baseline-r1/B-torso-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "baseline-r1/B-torso-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "baseline-r1/B-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "baseline-r1/B-wrist-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "baseline-r1/B-wrist-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "candidate-r1/F-ankle-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "candidate-r1/F-ankle-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "candidate-r1/F-ankle-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "candidate-r1/F-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "candidate-r1/F-torso-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "candidate-r1/F-torso-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "candidate-r1/F-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "candidate-r1/F-wrist-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "candidate-r1/F-wrist-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-ankle-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-ankle-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-ankle-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-torso-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-torso-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-wrist-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/D-wrist-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-ankle-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-ankle-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-ankle-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-torso-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-torso-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-wrist-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "ccd-r2/S-wrist-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-no-self-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-no-self-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-no-self-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-no-self-wrist-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-no-self-wrist-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-wrist-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "contacts-r4/B-wrist-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "isolation-r1/B-zero-elastic-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "isolation-r1/B-zero-elastic-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "isolation-r1/B-zero-elastic-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "isolation-r1/F-no-stops-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "isolation-r1/F-no-stops-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "isolation-r1/F-no-stops-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "isolation-r1/F-zero-elastic-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "isolation-r1/F-zero-elastic-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "isolation-r1/F-zero-elastic-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "iterations-r1/I-ankle-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "iterations-r1/I-ankle-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "iterations-r1/I-ankle-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "iterations-r1/I-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "iterations-r1/I-torso-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "iterations-r1/I-torso-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "iterations-r1/I-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "iterations-r1/I-wrist-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "iterations-r1/I-wrist-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-controls-r2/B-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-controls-r2/B-ankle-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-controls-r2/B-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-controls-r2/B-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-controls-r2/C-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-controls-r2/C-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-controls-r2/G-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-controls-r2/G-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-ankle-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-ankle-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-ankle-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-torso-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-torso-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-wrist-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/D-wrist-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-ankle-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-ankle-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-ankle-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-torso-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-torso-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-torso-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-wrist-fold-120.json": {
+      "frames": 609,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 308,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-wrist-fold-240.json": {
+      "frames": 1216,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 615,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "pgs-r2/F-wrist-fold-480.json": {
+      "frames": 2430,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1229,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "repeats-r2/F-ankle-repeat-120.json": {
+      "frames": 1327,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 1026,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "repeats-r2/F-ankle-repeat-240.json": {
+      "frames": 2653,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 2052,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "repeats-r2/F-ankle-repeat-480.json": {
+      "frames": 5305,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 4104,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "repeats-r2/F-torso-repeat-120.json": {
+      "frames": 1327,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 1026,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "repeats-r2/F-torso-repeat-240.json": {
+      "frames": 2653,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 2052,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "repeats-r2/F-torso-repeat-480.json": {
+      "frames": 5305,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 4104,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "repeats-r2/F-wrist-repeat-120.json": {
+      "frames": 1327,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 1026,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "repeats-r2/F-wrist-repeat-240.json": {
+      "frames": 2653,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 2052,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "repeats-r2/F-wrist-repeat-480.json": {
+      "frames": 5305,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 4104,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/B-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/B-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/B-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/C-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/C-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/C-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/F-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/F-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/F-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/G-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/G-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/G-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/I-ankle-120.json": {
+      "frames": 559,
+      "samePhysicalParameters": true,
+      "firstForceTick": 169,
+      "lastForceTick": 258,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/I-ankle-240.json": {
+      "frames": 1117,
+      "samePhysicalParameters": true,
+      "firstForceTick": 337,
+      "lastForceTick": 516,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "screen-r1/I-ankle-480.json": {
+      "frames": 2233,
+      "samePhysicalParameters": true,
+      "firstForceTick": 673,
+      "lastForceTick": 1032,
+      "device": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  },
+  "newBuildHashes": {
+    "HUMAN005Final": {
+      "Build/10f72e6922c0bcc054c6af413dbb6e4a.data": "dfef84c6f9c9b41193b2e5da9343f6d1086ef9192f4abfbca3ed6ea0b35f2995",
+      "Build/33a6222285334b858b7df7400b4e2f45.wasm": "4a4cff8f64db32745c072cb12869c40f3f2e374112e8f5e49f0b2b7ea04661fa",
+      "Build/f26a73fa0ae44bb02173c6a603f82d27.loader.js": "59d8502edb547266e56aaf148fc72eba23f23a1bdc30e48d1a34d9b428a21701",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "c2dee5ca2fc45cd051c45247e2e3fcd247a2b9efe9141cb65c34bb71a84c3e1c",
+      "stability-rate.js": "46329b3b240c57986abf587fc9e11308c7d39796b9b9aacb66f9a64f73763b9b"
+    },
+    "HUMAN005Final-PGS": {
+      "Build/2a761b3c9797ffef7bce282f066f46a1.data": "d6ec8fdc3b8196960cae2fb6670012049bbc1634dd23f56b6fae092c76ab6130",
+      "Build/7a986c5c8d39e42eaa72d5436295e219.wasm": "7340fa65eee72defb6f15634426670e40abaec2f7ac90218ce9b23632b012957",
+      "Build/c3a9eec6d0e377a09eb94ae622abb0c4.loader.js": "6ddbb43225693b6c89207b3827902df9c0710b7e525bea0497fe09238569094e",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "05511f1e44b68213c50c7eb5f0e625b858bfeb9a8f420f5f8893197ea32e0a57",
+      "stability-rate.js": "e81fff8c5653b4f3eb6e7cfd36bf6c984e1b3cfa022b7e044ed2a1f94076cd20"
+    },
+    "HUMAN005Final-CCD": {
+      "Build/2e3ac0d0656ce72769c039b4aa17924f.data": "9523c6c507d5c4ee39b1c04eb86e238d64d4557c5b27099121b1cc50c368e655",
+      "Build/7a986c5c8d39e42eaa72d5436295e219.wasm": "7340fa65eee72defb6f15634426670e40abaec2f7ac90218ce9b23632b012957",
+      "Build/c3a9eec6d0e377a09eb94ae622abb0c4.loader.js": "6ddbb43225693b6c89207b3827902df9c0710b7e525bea0497fe09238569094e",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "1ee3bb0473d89ec43e1f46012689da6b1173c28f8f7a1a85467e6fc4dc38ef5c",
+      "stability-rate.js": "e81fff8c5653b4f3eb6e7cfd36bf6c984e1b3cfa022b7e044ed2a1f94076cd20"
+    },
+    "HUMAN005FinalPlayable": {
+      "Build/2a761b3c9797ffef7bce282f066f46a1.data": "d6ec8fdc3b8196960cae2fb6670012049bbc1634dd23f56b6fae092c76ab6130",
+      "Build/7a986c5c8d39e42eaa72d5436295e219.wasm": "7340fa65eee72defb6f15634426670e40abaec2f7ac90218ce9b23632b012957",
+      "Build/c3a9eec6d0e377a09eb94ae622abb0c4.loader.js": "6ddbb43225693b6c89207b3827902df9c0710b7e525bea0497fe09238569094e",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "dd2647473d49552cde7fdcb5f8aabd4bec40834258d73e87110e9ce6f7e9b8a8",
+      "stability-rate.js": "e3d335f91c05344f8422623a5b989df49d3cd45f7e8b274adaab5a16e64e610b"
+    },
+    "HUMAN005FinalPlayable-r2": {
+      "Build/2a761b3c9797ffef7bce282f066f46a1.data": "d6ec8fdc3b8196960cae2fb6670012049bbc1634dd23f56b6fae092c76ab6130",
+      "Build/7a986c5c8d39e42eaa72d5436295e219.wasm": "7340fa65eee72defb6f15634426670e40abaec2f7ac90218ce9b23632b012957",
+      "Build/c3a9eec6d0e377a09eb94ae622abb0c4.loader.js": "6ddbb43225693b6c89207b3827902df9c0710b7e525bea0497fe09238569094e",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "c08149c0fb89a09c402c7f62569e8a3fcb283e7849a169730dc1428c6d410882",
+      "stability-rate.js": "e3d335f91c05344f8422623a5b989df49d3cd45f7e8b274adaab5a16e64e610b"
+    },
+    "HUMAN005Final-ContactAudit": {
+      "Build/66e3759a97ac8d63ba99d60ca9781325.data": "2cceea7eee08574456c30c29814e575fdf55f2d76317d5a7b96c2470a3eadbcc",
+      "Build/8ba824dc561146b739ed79a34dad228c.wasm": "bad45bc0495aa2931f370359ae3f223a8c8a55d4e13edaf0a872d17d6c7722fd",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "Build/fdd3853c2dcca3af93d6e8c7e103bc82.loader.js": "3d9d212a008855878d7d371bcda61654bd4a61c7e38c01b4ad6f965395b93e08",
+      "index.html": "99feec21a8cb6f870f0d731afec2496133c20f132acaaebb1e19b72b499160ab",
+      "stability-rate.js": "46329b3b240c57986abf587fc9e11308c7d39796b9b9aacb66f9a64f73763b9b"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": "genesis.experiment_queue_index.v1",
   "repository": "Genesis Physics Research",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "github_sync_status": "PENDING_USER_GITHUB_CONNECTION",
   "total_credits_spent_usd": 0.0,
   "experiments": [
@@ -102,6 +102,19 @@
       "review_output_path": "research/queue/reviews/PR14-INDEPENDENT-REVIEW.json",
       "cloud_spend_authorized": false,
       "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-006-001",
+      "program": "HUMAN-006",
+      "title": "Active Musculoskeletal Control Prototype (Isolated Unity PGS @ 120 Hz + H6-001..H6-015)",
+      "status": "REQUESTED_ZERO_SPEND",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "request_path": "research/queue/requests/EXP-HUMAN-006-001.json",
+      "spec_path": "research/HUMAN-006/HUMAN-006-EXECUTIVE-REPORT.md",
+      "expected_results_dir": "research/queue/results/EXP-HUMAN-006-001/",
+      "review_output_path": "research/queue/reviews/EXP-HUMAN-006-001.review.json",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
     }
   ],
   "completed_independent_reviews": [
@@ -137,6 +150,13 @@
       "review_path": "research/queue/reviews/PR14-INDEPENDENT-REVIEW.json",
       "pinned_commit": "f46bccbfe68cf5b680763ffb9d0157ed7972f961",
       "verdict": "HOLD_PROMOTION_DIAGNOSED_NO_THRESHOLD_CHANGES"
+    },
+    {
+      "pr": 17,
+      "program": "HUMAN-005-FINAL",
+      "review_path": "research/queue/reviews/PR17-INDEPENDENT-REVIEW.json",
+      "pinned_commit": "a56d4e7a09fe1bf1db4aa80c29b46207762fbab5",
+      "verdict": "CONDITIONAL_GO_FOR_HUMAN006_DESIGN_AND_CPU_PROTOTYPING"
     }
   ]
 }
