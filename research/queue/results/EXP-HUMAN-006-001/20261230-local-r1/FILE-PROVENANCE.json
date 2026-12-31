@@ -1,0 +1,2834 @@
+{
+  "source/Assets/RagdollsV1/Sandbox.cs": {
+    "originalPath": "Assets/RagdollsV1/Sandbox.cs",
+    "originalBytes": 27758,
+    "originalSha256": "5ca5bf595702d9e166dfddfbdf9b3795d6d8070b6ccba6b613e37fcabda80cce",
+    "artifactSha256": "5ca5bf595702d9e166dfddfbdf9b3795d6d8070b6ccba6b613e37fcabda80cce"
+  },
+  "source/Assets/RagdollsV1/ReconciledBody.cs": {
+    "originalPath": "Assets/RagdollsV1/ReconciledBody.cs",
+    "originalBytes": 9505,
+    "originalSha256": "08c78ec738bed52b068cd83c8036191a858870474bdc3c645e9d4bf9278debd3",
+    "artifactSha256": "08c78ec738bed52b068cd83c8036191a858870474bdc3c645e9d4bf9278debd3"
+  },
+  "source/Assets/HUMAN-005-Final/PassiveStability.cs": {
+    "originalPath": "Assets/HUMAN-005-Final/PassiveStability.cs",
+    "originalBytes": 5261,
+    "originalSha256": "d2eb2044ddb95307c4a8bfb085809c2f0bb3a7e1498b1846b784ff454a8c2b06",
+    "artifactSha256": "d2eb2044ddb95307c4a8bfb085809c2f0bb3a7e1498b1846b784ff454a8c2b06"
+  },
+  "source/Assets/HUMAN-005-Followup/AnatomicalJointFrames.cs": {
+    "originalPath": "Assets/HUMAN-005-Followup/AnatomicalJointFrames.cs",
+    "originalBytes": 1940,
+    "originalSha256": "c60840eb744bc6d31d3d9b5ebf08b585c45c0e9f7c87b32beacf42ddfc43797a",
+    "artifactSha256": "c60840eb744bc6d31d3d9b5ebf08b585c45c0e9f7c87b32beacf42ddfc43797a"
+  },
+  "source/Assets/HUMAN-005/ComparisonLab.cs": {
+    "originalPath": "Assets/HUMAN-005/ComparisonLab.cs",
+    "originalBytes": 7199,
+    "originalSha256": "3a1970687eace2d83bc932a8e0a41375f928759a84d9ed1d9b06f4d74b13f44f",
+    "artifactSha256": "3a1970687eace2d83bc932a8e0a41375f928759a84d9ed1d9b06f4d74b13f44f"
+  },
+  "source/Assets/HUMAN-005/PassiveProfile.cs": {
+    "originalPath": "Assets/HUMAN-005/PassiveProfile.cs",
+    "originalBytes": 4928,
+    "originalSha256": "4ca2b7ff182e1c91b7b1d95dc6c8880b8a7c7c044f723ef9e337a19c2fbb069d",
+    "artifactSha256": "4ca2b7ff182e1c91b7b1d95dc6c8880b8a7c7c044f723ef9e337a19c2fbb069d"
+  },
+  "source/Assets/HUMAN-005-ThrowProbe/ThrowDriver.cs": {
+    "originalPath": "Assets/HUMAN-005-ThrowProbe/ThrowDriver.cs",
+    "originalBytes": 4538,
+    "originalSha256": "ace6439855debebc68f33f97c7bce6a7feb1249bb11f44f1b555db78906f2380",
+    "artifactSha256": "ace6439855debebc68f33f97c7bce6a7feb1249bb11f44f1b555db78906f2380"
+  },
+  "source/Assets/HUMAN-005-ThrowProbe/ThrowRecorder.cs": {
+    "originalPath": "Assets/HUMAN-005-ThrowProbe/ThrowRecorder.cs",
+    "originalBytes": 19229,
+    "originalSha256": "cbf7a9e5539d1b85610c75258750df20b3dca3d6b455dba0dc65d9d6be63ef18",
+    "artifactSha256": "cbf7a9e5539d1b85610c75258750df20b3dca3d6b455dba0dc65d9d6be63ef18"
+  },
+  "source/Assets/WebGLTemplates/Human006/index.html": {
+    "originalPath": "Assets/WebGLTemplates/Human006/index.html",
+    "originalBytes": 14050,
+    "originalSha256": "c6f8f6f75e754272fe823256b3f81fb9f6ee715df56b797efed5944fa884d472",
+    "artifactSha256": "c6f8f6f75e754272fe823256b3f81fb9f6ee715df56b797efed5944fa884d472"
+  },
+  "source/Assets/HUMAN-006/Editor.meta": {
+    "originalPath": "Assets/HUMAN-006/Editor.meta",
+    "originalBytes": 172,
+    "originalSha256": "85fc1297cba5cb2aa903361edf8e76d0fb6e4773e1dbe0b6c88e87dfba3acd0a",
+    "artifactSha256": "85fc1297cba5cb2aa903361edf8e76d0fb6e4773e1dbe0b6c88e87dfba3acd0a"
+  },
+  "source/Assets/HUMAN-006/Reference.meta": {
+    "originalPath": "Assets/HUMAN-006/Reference.meta",
+    "originalBytes": 172,
+    "originalSha256": "458aba07319b927c4193af5e0a21e9f3ca518c94dc66d3f36385ba6ba12ad154",
+    "artifactSha256": "458aba07319b927c4193af5e0a21e9f3ca518c94dc66d3f36385ba6ba12ad154"
+  },
+  "source/Assets/HUMAN-006/Scenes.meta": {
+    "originalPath": "Assets/HUMAN-006/Scenes.meta",
+    "originalBytes": 172,
+    "originalSha256": "ee44bc85c903f1616e3af4c66149129091ec3647a934ec6bffb8019d21451e34",
+    "artifactSha256": "ee44bc85c903f1616e3af4c66149129091ec3647a934ec6bffb8019d21451e34"
+  },
+  "source/Assets/HUMAN-006/Scripts.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts.meta",
+    "originalBytes": 172,
+    "originalSha256": "ffa29d39febef483ec80dc4b00417683dd443fbc34c33678f5d91f3bae450f4d",
+    "artifactSha256": "ffa29d39febef483ec80dc4b00417683dd443fbc34c33678f5d91f3bae450f4d"
+  },
+  "source/Assets/HUMAN-006/Editor/Human006Build.cs": {
+    "originalPath": "Assets/HUMAN-006/Editor/Human006Build.cs",
+    "originalBytes": 4658,
+    "originalSha256": "cdaf4f720a670f52d602f0a926082a4310d4d6792b14bddc337c8baecaf9f797",
+    "artifactSha256": "cdaf4f720a670f52d602f0a926082a4310d4d6792b14bddc337c8baecaf9f797"
+  },
+  "source/Assets/HUMAN-006/Editor/Human006Build.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Editor/Human006Build.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "1b2a0c584c36324b4dfabe9fe1ae3f0e986b5e9db9e15eaf9ad9f763441a2350",
+    "artifactSha256": "1b2a0c584c36324b4dfabe9fe1ae3f0e986b5e9db9e15eaf9ad9f763441a2350"
+  },
+  "source/Assets/HUMAN-006/Reference/PR17-passive-reference.json": {
+    "originalPath": "Assets/HUMAN-006/Reference/PR17-passive-reference.json",
+    "originalBytes": 13996,
+    "originalSha256": "5c728dca1ec884dc01573b2de4addad1349ee652d831c4cb0b9c14374ef19afc",
+    "artifactSha256": "5c728dca1ec884dc01573b2de4addad1349ee652d831c4cb0b9c14374ef19afc"
+  },
+  "source/Assets/HUMAN-006/Reference/PR17-passive-reference.json.meta": {
+    "originalPath": "Assets/HUMAN-006/Reference/PR17-passive-reference.json.meta",
+    "originalBytes": 158,
+    "originalSha256": "18021025c2b057786dfb8734930318db66c536c5fc6434c7ab2ea0ef95e231f1",
+    "artifactSha256": "18021025c2b057786dfb8734930318db66c536c5fc6434c7ab2ea0ef95e231f1"
+  },
+  "source/Assets/HUMAN-006/Scenes/Human006ActiveLab.unity": {
+    "originalPath": "Assets/HUMAN-006/Scenes/Human006ActiveLab.unity",
+    "originalBytes": 17361,
+    "originalSha256": "97c708cd2a2496a33e568e22d2cea9cd2dcfbb9c6e27d5d71ad0840e1fef226f",
+    "artifactSha256": "97c708cd2a2496a33e568e22d2cea9cd2dcfbb9c6e27d5d71ad0840e1fef226f"
+  },
+  "source/Assets/HUMAN-006/Scenes/Human006ActiveLab.unity.meta": {
+    "originalPath": "Assets/HUMAN-006/Scenes/Human006ActiveLab.unity.meta",
+    "originalBytes": 155,
+    "originalSha256": "0dc5e83ce1c3dbf5bf11f583eae73aa0b5e334d9ea76428635484310c67f822c",
+    "artifactSha256": "0dc5e83ce1c3dbf5bf11f583eae73aa0b5e334d9ea76428635484310c67f822c"
+  },
+  "source/Assets/HUMAN-006/Scripts/ActivationDynamics.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "source/Assets/HUMAN-006/Scripts/ActivationDynamics.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/ActivationDynamics.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "616868a4e153bb1114e90e4ed9ca5df9c2fc0faeb61aa2317cd93da1f76fe16b",
+    "artifactSha256": "616868a4e153bb1114e90e4ed9ca5df9c2fc0faeb61aa2317cd93da1f76fe16b"
+  },
+  "source/Assets/HUMAN-006/Scripts/ActuationChecks.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "source/Assets/HUMAN-006/Scripts/ActuationChecks.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/ActuationChecks.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "4f977cb53136bcd98e61144566b6117e6a9c634fe87291d404c81c86b3078f7d",
+    "artifactSha256": "4f977cb53136bcd98e61144566b6117e6a9c634fe87291d404c81c86b3078f7d"
+  },
+  "source/Assets/HUMAN-006/Scripts/DelayedSensoryBuffer.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/DelayedSensoryBuffer.cs",
+    "originalBytes": 2818,
+    "originalSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1",
+    "artifactSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1"
+  },
+  "source/Assets/HUMAN-006/Scripts/DelayedSensoryBuffer.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/DelayedSensoryBuffer.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "2e913bff8992b38b74f7ed8598cc625d3479c6fdd6eab20d52a7108658cd640d",
+    "artifactSha256": "2e913bff8992b38b74f7ed8598cc625d3479c6fdd6eab20d52a7108658cd640d"
+  },
+  "source/Assets/HUMAN-006/Scripts/FloorContactChecks.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "source/Assets/HUMAN-006/Scripts/FloorContactChecks.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/FloorContactChecks.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "c1ae0caa80988ab77a54ea8674cfb4d2fc1c0ef0368303f10fdf04781262251f",
+    "artifactSha256": "c1ae0caa80988ab77a54ea8674cfb4d2fc1c0ef0368303f10fdf04781262251f"
+  },
+  "source/Assets/HUMAN-006/Scripts/FloorContactSensor.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "source/Assets/HUMAN-006/Scripts/FloorContactSensor.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/FloorContactSensor.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "29d6eeedc316cf5a5bb9ebf64b7432b78a2d78fc74cbec27e70a263aff17b44f",
+    "artifactSha256": "29d6eeedc316cf5a5bb9ebf64b7432b78a2d78fc74cbec27e70a263aff17b44f"
+  },
+  "source/Assets/HUMAN-006/Scripts/Human006Bootstrap.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/Human006Bootstrap.cs",
+    "originalBytes": 16578,
+    "originalSha256": "b490f6a7c76f0ba4074b6e9f8cb09572b2fdce710b3bf252c1588bf7bb45d802",
+    "artifactSha256": "b490f6a7c76f0ba4074b6e9f8cb09572b2fdce710b3bf252c1588bf7bb45d802"
+  },
+  "source/Assets/HUMAN-006/Scripts/Human006Bootstrap.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/Human006Bootstrap.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "503a780d68ac87577cf1f838a849fc14bda9c44fd0c4b58c25e55c26f8e669c2",
+    "artifactSha256": "503a780d68ac87577cf1f838a849fc14bda9c44fd0c4b58c25e55c26f8e669c2"
+  },
+  "source/Assets/HUMAN-006/Scripts/Human006ContactTap.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "source/Assets/HUMAN-006/Scripts/Human006ContactTap.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/Human006ContactTap.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "1fc070025b38b0bc87e9a5900ce73d4f9e98fa079d5cd675e6c400e67557c18c",
+    "artifactSha256": "1fc070025b38b0bc87e9a5900ce73d4f9e98fa079d5cd675e6c400e67557c18c"
+  },
+  "source/Assets/HUMAN-006/Scripts/Human006TelemetryRecorder.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "source/Assets/HUMAN-006/Scripts/Human006TelemetryRecorder.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/Human006TelemetryRecorder.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "9da9336813f85ace0d143acdda515bd34c5b346f079306a18495706de2e987c5",
+    "artifactSha256": "9da9336813f85ace0d143acdda515bd34c5b346f079306a18495706de2e987c5"
+  },
+  "source/Assets/HUMAN-006/Scripts/ModeTransitionChecks.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/ModeTransitionChecks.cs",
+    "originalBytes": 6635,
+    "originalSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908",
+    "artifactSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908"
+  },
+  "source/Assets/HUMAN-006/Scripts/ModeTransitionChecks.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/ModeTransitionChecks.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "968e42baa8de0ff8a9982221207c6987c80d826375f32a1e511100af0cc09820",
+    "artifactSha256": "968e42baa8de0ff8a9982221207c6987c80d826375f32a1e511100af0cc09820"
+  },
+  "source/Assets/HUMAN-006/Scripts/MuscleActuatorBank.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "source/Assets/HUMAN-006/Scripts/MuscleActuatorBank.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/MuscleActuatorBank.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "d416ca23fb6a8b048f4cf5e8b6ca2c7c0896348f1f4e3431eaf367fdc8bea64a",
+    "artifactSha256": "d416ca23fb6a8b048f4cf5e8b6ca2c7c0896348f1f4e3431eaf367fdc8bea64a"
+  },
+  "source/Assets/HUMAN-006/Scripts/PosturalBalanceController.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/PosturalBalanceController.cs",
+    "originalBytes": 16341,
+    "originalSha256": "7c881be1e234f27c141b05cc8b4890cb426461bd181f630b7c8e46e0bbb52b89",
+    "artifactSha256": "7c881be1e234f27c141b05cc8b4890cb426461bd181f630b7c8e46e0bbb52b89"
+  },
+  "source/Assets/HUMAN-006/Scripts/PosturalBalanceController.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/PosturalBalanceController.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "a7730520e3c6b4b32a7297619e90c2edf51e03c5fc920bc47f6d3824970176ce",
+    "artifactSha256": "a7730520e3c6b4b32a7297619e90c2edf51e03c5fc920bc47f6d3824970176ce"
+  },
+  "source/Assets/HUMAN-006/Scripts/StandingChecks.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/StandingChecks.cs",
+    "originalBytes": 7816,
+    "originalSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955",
+    "artifactSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955"
+  },
+  "source/Assets/HUMAN-006/Scripts/StandingChecks.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/StandingChecks.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "9af818d3f3d340f07613aab8974ef778dd57d2115eb6c42d12349931395c2cad",
+    "artifactSha256": "9af818d3f3d340f07613aab8974ef778dd57d2115eb6c42d12349931395c2cad"
+  },
+  "source/Assets/HUMAN-006/Scripts/WeightTransferChecks.cs": {
+    "originalPath": "Assets/HUMAN-006/Scripts/WeightTransferChecks.cs",
+    "originalBytes": 9281,
+    "originalSha256": "b376711f9f4d0618e07c313d0ded9f09c86c415c2fa4031f423397735e50e801",
+    "artifactSha256": "b376711f9f4d0618e07c313d0ded9f09c86c415c2fa4031f423397735e50e801"
+  },
+  "source/Assets/HUMAN-006/Scripts/WeightTransferChecks.cs.meta": {
+    "originalPath": "Assets/HUMAN-006/Scripts/WeightTransferChecks.cs.meta",
+    "originalBytes": 59,
+    "originalSha256": "316896616e488e299b9fba392ed764e076b444443fb553e42307aed036679136",
+    "artifactSha256": "316896616e488e299b9fba392ed764e076b444443fb553e42307aed036679136"
+  },
+  "source/Tools/HUMAN-006/audit_pr17.py": {
+    "originalPath": "Tools/HUMAN-006/audit_pr17.py",
+    "originalBytes": 1551,
+    "originalSha256": "ef779a7f389125eda5717dfea4a41d13eb06ccf252531783e53737862103b043",
+    "artifactSha256": "ef779a7f389125eda5717dfea4a41d13eb06ccf252531783e53737862103b043"
+  },
+  "source/Tools/HUMAN-006/browser.cjs": {
+    "originalPath": "Tools/HUMAN-006/browser.cjs",
+    "originalBytes": 3764,
+    "originalSha256": "c8371231a459e2441eaa43bc32b2d85790bffe3b7a34a8fd6893e49a8d71f639",
+    "artifactSha256": "c8371231a459e2441eaa43bc32b2d85790bffe3b7a34a8fd6893e49a8d71f639"
+  },
+  "source/Tools/HUMAN-006/browser_controls.cjs": {
+    "originalPath": "Tools/HUMAN-006/browser_controls.cjs",
+    "originalBytes": 3503,
+    "originalSha256": "fd8de16b88307eaacbef4fdcb4cd2dea84af11eabafa37b64f58f1aa8635c14f",
+    "artifactSha256": "fd8de16b88307eaacbef4fdcb4cd2dea84af11eabafa37b64f58f1aa8635c14f"
+  },
+  "source/Tools/HUMAN-006/browser_modes.cjs": {
+    "originalPath": "Tools/HUMAN-006/browser_modes.cjs",
+    "originalBytes": 4441,
+    "originalSha256": "7f70055b84bac9a0bb1116253e054542491c2e4966e0db59b87275c4cda5957f",
+    "artifactSha256": "7f70055b84bac9a0bb1116253e054542491c2e4966e0db59b87275c4cda5957f"
+  },
+  "source/Tools/HUMAN-006/browser_quiet.cjs": {
+    "originalPath": "Tools/HUMAN-006/browser_quiet.cjs",
+    "originalBytes": 2551,
+    "originalSha256": "d3a71605e1ede8d60708b77f10f57eeb99b7567a42c24de9fbf57ea78612df64",
+    "artifactSha256": "d3a71605e1ede8d60708b77f10f57eeb99b7567a42c24de9fbf57ea78612df64"
+  },
+  "source/Tools/HUMAN-006/compare_passive.py": {
+    "originalPath": "Tools/HUMAN-006/compare_passive.py",
+    "originalBytes": 4416,
+    "originalSha256": "6b5fca7621d4cf60c64d847e8eaf82c4b26f9c70705fac6c0e5f72bd12223d67",
+    "artifactSha256": "6b5fca7621d4cf60c64d847e8eaf82c4b26f9c70705fac6c0e5f72bd12223d67"
+  },
+  "source/Tools/HUMAN-006/export.py": {
+    "originalPath": "Tools/HUMAN-006/export.py",
+    "originalBytes": 3942,
+    "originalSha256": "c0a5346e8841a137a8aae8383563cb873581a78cd31bfbe893a65ef2a084f5b2",
+    "artifactSha256": "c0a5346e8841a137a8aae8383563cb873581a78cd31bfbe893a65ef2a084f5b2"
+  },
+  "source/Tools/HUMAN-006/import_package.py": {
+    "originalPath": "Tools/HUMAN-006/import_package.py",
+    "originalBytes": 1651,
+    "originalSha256": "6ccb510ceb1c9300f8082bfaece87894201600793a802a3eb9844d102b046a7a",
+    "artifactSha256": "6ccb510ceb1c9300f8082bfaece87894201600793a802a3eb9844d102b046a7a"
+  },
+  "source/Tools/HUMAN-006/run.ps1": {
+    "originalPath": "Tools/HUMAN-006/run.ps1",
+    "originalBytes": 2692,
+    "originalSha256": "eddf852254e5386936b183ad68fab3e4fb9cbbc045837b44709641e0981be304",
+    "artifactSha256": "eddf852254e5386936b183ad68fab3e4fb9cbbc045837b44709641e0981be304"
+  },
+  "source/Tools/HUMAN-006/test_activation.ps1": {
+    "originalPath": "Tools/HUMAN-006/test_activation.ps1",
+    "originalBytes": 1114,
+    "originalSha256": "e277aed10deac8cfdc573835ff027b3acfce39ae19770c2c224aa2c9940bea40",
+    "artifactSha256": "e277aed10deac8cfdc573835ff027b3acfce39ae19770c2c224aa2c9940bea40"
+  },
+  "source/Tools/HUMAN-006/verify.py": {
+    "originalPath": "Tools/HUMAN-006/verify.py",
+    "originalBytes": 3810,
+    "originalSha256": "1e07a33eb1ea5550e74398f57c1c37ca4b44c686de34fa44710bddb4363f8915",
+    "artifactSha256": "1e07a33eb1ea5550e74398f57c1c37ca4b44c686de34fa44710bddb4363f8915"
+  },
+  "REPORT.md": {
+    "originalPath": "Tools/HUMAN-006/REPORT.md",
+    "originalBytes": 15110,
+    "originalSha256": "d603584e443a018a6583189f521b98a9f1420c45a92b68773a79adac9753f255",
+    "artifactSha256": "d603584e443a018a6583189f521b98a9f1420c45a92b68773a79adac9753f255"
+  },
+  "Research/IMPORT-PROVENANCE.json": {
+    "originalPath": "Tools/HUMAN-006/Research/IMPORT-PROVENANCE.json",
+    "originalBytes": 4627,
+    "originalSha256": "a196eb3b4041e37647124c41fc1846ea61f7abf88ddcf2f8ff1bde2b6c6cd37b",
+    "artifactSha256": "a196eb3b4041e37647124c41fc1846ea61f7abf88ddcf2f8ff1bde2b6c6cd37b"
+  },
+  "Research/research/evidence/HUMAN-005-FINAL/20261230-r1/source/Assets/HUMAN-005/Human005Profile.json": {
+    "originalPath": "Tools/HUMAN-006/Research/research/evidence/HUMAN-005-FINAL/20261230-r1/source/Assets/HUMAN-005/Human005Profile.json",
+    "originalBytes": 2866,
+    "originalSha256": "689f769427096c265c984043f9d30b5e634cb3a32bf670c5ffff23e25728164e",
+    "artifactSha256": "689f769427096c265c984043f9d30b5e634cb3a32bf670c5ffff23e25728164e"
+  },
+  "Research/research/evidence/HUMAN-005-FINAL/20261230-r1/source/Assets/RagdollsV1/Reference/human001_reconciled_1750mm.xml": {
+    "originalPath": "Tools/HUMAN-006/Research/research/evidence/HUMAN-005-FINAL/20261230-r1/source/Assets/RagdollsV1/Reference/human001_reconciled_1750mm.xml",
+    "originalBytes": 9069,
+    "originalSha256": "800572875547d3a69290ef7457a7a5953cdcbd47c87315b24538c50610237033",
+    "artifactSha256": "800572875547d3a69290ef7457a7a5953cdcbd47c87315b24538c50610237033"
+  },
+  "Research/research/EXPERIMENT-EXCHANGE.md": {
+    "originalPath": "Tools/HUMAN-006/Research/research/EXPERIMENT-EXCHANGE.md",
+    "originalBytes": 3657,
+    "originalSha256": "2158487ef6af2742917584947f97ebdca991300edf946fffefddc05afdea8d8e",
+    "artifactSha256": "2158487ef6af2742917584947f97ebdca991300edf946fffefddc05afdea8d8e"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-CONTROL-ARCHITECTURE.md": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-CONTROL-ARCHITECTURE.md",
+    "originalBytes": 10349,
+    "originalSha256": "3d4bd08314e9232e1c5089638864e6e92a2dfbcb29436043108f402456dc175e",
+    "artifactSha256": "3d4bd08314e9232e1c5089638864e6e92a2dfbcb29436043108f402456dc175e"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-EVIDENCE-LEDGER.json": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-EVIDENCE-LEDGER.json",
+    "originalBytes": 4354,
+    "originalSha256": "8bb4222ac522478807375f91f594e2027869fe0ae2132dcaa1848f10a963ee28",
+    "artifactSha256": "8bb4222ac522478807375f91f594e2027869fe0ae2132dcaa1848f10a963ee28"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-EXECUTIVE-REPORT.md": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-EXECUTIVE-REPORT.md",
+    "originalBytes": 4913,
+    "originalSha256": "77cefa40c2d9c352b18ca0bea306f59235acb3d01c3bd3f2ba54409143ee6655",
+    "artifactSha256": "77cefa40c2d9c352b18ca0bea306f59235acb3d01c3bd3f2ba54409143ee6655"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-EXPERIMENTS.json": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-EXPERIMENTS.json",
+    "originalBytes": 11923,
+    "originalSha256": "9862b999f1ad9f421e168e41d491721924cb6485593b3efac32f6d98ddc54c33",
+    "artifactSha256": "9862b999f1ad9f421e168e41d491721924cb6485593b3efac32f6d98ddc54c33"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-PARAMETERS.csv": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-PARAMETERS.csv",
+    "originalBytes": 5764,
+    "originalSha256": "10c1db269d522807af2eb3950c5cac9847a19d329fd43565fd267a43292e0b01",
+    "artifactSha256": "10c1db269d522807af2eb3950c5cac9847a19d329fd43565fd267a43292e0b01"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-REFERENCES.md": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-REFERENCES.md",
+    "originalBytes": 7426,
+    "originalSha256": "650d3dcfff824e273f2a1664f2b8d91dc922460a192620dd2773c168e43ad7b5",
+    "artifactSha256": "650d3dcfff824e273f2a1664f2b8d91dc922460a192620dd2773c168e43ad7b5"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-RESEARCH.md": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-RESEARCH.md",
+    "originalBytes": 12474,
+    "originalSha256": "c29f4c435efcf84493c717c6409b06ddb0fc38b828cd186e4328acf3dc127073",
+    "artifactSha256": "c29f4c435efcf84493c717c6409b06ddb0fc38b828cd186e4328acf3dc127073"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-RUNPOD-FEASIBILITY.md": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-RUNPOD-FEASIBILITY.md",
+    "originalBytes": 4748,
+    "originalSha256": "76e3b0de1b798744b6557f3f9074776936339c83c0afb400fb4c0afacaa504fd",
+    "artifactSha256": "76e3b0de1b798744b6557f3f9074776936339c83c0afb400fb4c0afacaa504fd"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-SPEC.json": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-SPEC.json",
+    "originalBytes": 6778,
+    "originalSha256": "5e79f76ce23a57a5d2b45b06bd934df881e8f5285f28e92c5b9d15d17e4017eb",
+    "artifactSha256": "5e79f76ce23a57a5d2b45b06bd934df881e8f5285f28e92c5b9d15d17e4017eb"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-UNITY-INTEGRATION.md": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-UNITY-INTEGRATION.md",
+    "originalBytes": 4977,
+    "originalSha256": "5a6824f55c882aa7472bb59d03cb02aa90fc1691abd0118a13a32371c234aa94",
+    "artifactSha256": "5a6824f55c882aa7472bb59d03cb02aa90fc1691abd0118a13a32371c234aa94"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-VALIDATION-RESULTS.json": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-VALIDATION-RESULTS.json",
+    "originalBytes": 5106,
+    "originalSha256": "d9ff0ead9df6ed3be9b491b7be92d6581b7da8d522bcb3660d564778538875d8",
+    "artifactSha256": "d9ff0ead9df6ed3be9b491b7be92d6581b7da8d522bcb3660d564778538875d8"
+  },
+  "Research/research/HUMAN-006/HUMAN-006-VALIDATION.py": {
+    "originalPath": "Tools/HUMAN-006/Research/research/HUMAN-006/HUMAN-006-VALIDATION.py",
+    "originalBytes": 16805,
+    "originalSha256": "20043b789d24bb462f877979efe8ad203274c50aceccc2aa1eb986f0bb1c7528",
+    "artifactSha256": "20043b789d24bb462f877979efe8ad203274c50aceccc2aa1eb986f0bb1c7528"
+  },
+  "Research/research/queue/EXPERIMENT-QUEUE.json": {
+    "originalPath": "Tools/HUMAN-006/Research/research/queue/EXPERIMENT-QUEUE.json",
+    "originalBytes": 6730,
+    "originalSha256": "4e5da6034d1008e511ef5815b5e84f724b595a1714533268a435ae240a2c24d6",
+    "artifactSha256": "4e5da6034d1008e511ef5815b5e84f724b595a1714533268a435ae240a2c24d6"
+  },
+  "Research/research/queue/requests/EXP-HUMAN-006-001.json": {
+    "originalPath": "Tools/HUMAN-006/Research/research/queue/requests/EXP-HUMAN-006-001.json",
+    "originalBytes": 2160,
+    "originalSha256": "b248b241342255640e4c055746d87b389954a6cb7b74bd11ac98e8c11cb90da3",
+    "artifactSha256": "b248b241342255640e4c055746d87b389954a6cb7b74bd11ac98e8c11cb90da3"
+  },
+  "Research/research/queue/reviews/PR17-INDEPENDENT-REVIEW.json": {
+    "originalPath": "Tools/HUMAN-006/Research/research/queue/reviews/PR17-INDEPENDENT-REVIEW.json",
+    "originalBytes": 3400,
+    "originalSha256": "35f850af5755c98a54775ca8ee062a55f4429232ab814d10e60d937b41b8e4fc",
+    "artifactSha256": "35f850af5755c98a54775ca8ee062a55f4429232ab814d10e60d937b41b8e4fc"
+  },
+  "Research/research/queue/reviews/PR17-INDEPENDENT-REVIEW.md": {
+    "originalPath": "Tools/HUMAN-006/Research/research/queue/reviews/PR17-INDEPENDENT-REVIEW.md",
+    "originalBytes": 7198,
+    "originalSha256": "c097af7844cd16f5e4c54f4a7b2b3e80810fa6c7320b3ed12c95db2caee7ee94",
+    "artifactSha256": "c097af7844cd16f5e4c54f4a7b2b3e80810fa6c7320b3ed12c95db2caee7ee94"
+  },
+  "Runs/activation-csharp-r1/result.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/activation-csharp-r1/result.json",
+    "originalBytes": 300,
+    "originalSha256": "65df9726aec5b3906b8ddba88ebfd501980bf76d855fc7b8917214a423b068d7",
+    "artifactSha256": "65df9726aec5b3906b8ddba88ebfd501980bf76d855fc7b8917214a423b068d7"
+  },
+  "Runs/chrome-controls-r1/activation-and-telemetry.png": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-controls-r1/activation-and-telemetry.png",
+    "originalBytes": 823400,
+    "originalSha256": "4b13641bf620ab10579f6e649faac4499ea2ffc684ea0bb6beaffd562489ed10",
+    "artifactSha256": "4b13641bf620ab10579f6e649faac4499ea2ffc684ea0bb6beaffd562489ed10"
+  },
+  "Runs/chrome-controls-r1/controls.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-controls-r1/controls.json",
+    "originalBytes": 1102,
+    "originalSha256": "5a38f403795f0e7f688649ee293023de220a46852fe4ebbdd3e3d7e461626e09",
+    "artifactSha256": "5a38f403795f0e7f688649ee293023de220a46852fe4ebbdd3e3d7e461626e09"
+  },
+  "Runs/chrome-modes-r1/mode-interactions.webm": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-modes-r1/mode-interactions.webm",
+    "originalBytes": 1967543,
+    "originalSha256": "5370f318472efc61aef29d46d3d6e300795a94dbeb687f0c3fab67d3c73c5dca",
+    "artifactSha256": "5370f318472efc61aef29d46d3d6e300795a94dbeb687f0c3fab67d3c73c5dca"
+  },
+  "Runs/chrome-modes-r1/modes-after.png": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-modes-r1/modes-after.png",
+    "originalBytes": 907142,
+    "originalSha256": "782059f53e6b5bd7ca1e3a9f312cbc130884146e871831ace8fee6d908c082eb",
+    "artifactSha256": "782059f53e6b5bd7ca1e3a9f312cbc130884146e871831ace8fee6d908c082eb"
+  },
+  "Runs/chrome-modes-r1/modes-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-modes-r1/modes-browser.json",
+    "originalBytes": 85664,
+    "originalSha256": "fc2cd6f6c06fc715ee3bbebe6d4ed8ac049c5d264166cb2e966d96adc6eba4c3",
+    "artifactSha256": "fc2cd6f6c06fc715ee3bbebe6d4ed8ac049c5d264166cb2e966d96adc6eba4c3"
+  },
+  "Runs/chrome-modes-r1/video/page@1991b420cd1307a09307d61b47c9c14c.webm": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-modes-r1/video/page@1991b420cd1307a09307d61b47c9c14c.webm",
+    "originalBytes": 1967543,
+    "originalSha256": "5370f318472efc61aef29d46d3d6e300795a94dbeb687f0c3fab67d3c73c5dca",
+    "artifactSha256": "5370f318472efc61aef29d46d3d6e300795a94dbeb687f0c3fab67d3c73c5dca"
+  },
+  "Runs/chrome-passive-r1/comparison.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/comparison.json",
+    "originalBytes": 5406,
+    "originalSha256": "99fc83a7cabe5c20838b0911fb8eea23bdf2a8469add844bddbea47a569852a0",
+    "artifactSha256": "99fc83a7cabe5c20838b0911fb8eea23bdf2a8469add844bddbea47a569852a0"
+  },
+  "Runs/chrome-passive-r1/h6-passive-ankle-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-ankle-browser.json",
+    "originalBytes": 12894,
+    "originalSha256": "e4a46d0c2855037678430b9069cd89a297b71207108af6dbbeb4a137be1a89dd",
+    "artifactSha256": "e4a46d0c2855037678430b9069cd89a297b71207108af6dbbeb4a137be1a89dd"
+  },
+  "Runs/chrome-passive-r1/h6-passive-ankle-fold-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-ankle-fold-browser.json",
+    "originalBytes": 14050,
+    "originalSha256": "1b5f4c61118df1eb7f5cb49e09674b0afce12471de74f098fcd7e4fcff85e5c1",
+    "artifactSha256": "1b5f4c61118df1eb7f5cb49e09674b0afce12471de74f098fcd7e4fcff85e5c1"
+  },
+  "Runs/chrome-passive-r1/h6-passive-ankle-fold.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-ankle-fold.json",
+    "originalBytes": 5031903,
+    "originalSha256": "064ff98d87e798772ceae2bf14039714ea72d91286fd16496523f8cfc13f8ffb",
+    "artifactSha256": "6eeb475e88e946b7336c4021cd6a987ef954dd6cb4dfda0bb1c51dbca6b102e5"
+  },
+  "Runs/chrome-passive-r1/h6-passive-ankle.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-ankle.json",
+    "originalBytes": 4752819,
+    "originalSha256": "d6193ba516617ba5bcb6b18f21911644d95f84855bd8fd8ddf7c420a6c6c41c0",
+    "artifactSha256": "2ca1a02da229f5ba13f7bbc07a356715c49f8e3d5151e98c5a6cd8f40781a072"
+  },
+  "Runs/chrome-passive-r1/h6-passive-torso-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-torso-browser.json",
+    "originalBytes": 12852,
+    "originalSha256": "fe13439039f2edd492fc1ef2ed8204befc0022d96dc21879ee90010500b08354",
+    "artifactSha256": "fe13439039f2edd492fc1ef2ed8204befc0022d96dc21879ee90010500b08354"
+  },
+  "Runs/chrome-passive-r1/h6-passive-torso.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-torso.json",
+    "originalBytes": 4614119,
+    "originalSha256": "055fdc1c041eb14d20525fbe3937ce1ea678c8d40fd260c9247c819043ac23a1",
+    "artifactSha256": "3747c41db1216c2cdf672e84eec63f6f239c9c7b6c1f39ae469b756dc5349294"
+  },
+  "Runs/chrome-passive-r1/h6-passive-ui-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-ui-browser.json",
+    "originalBytes": 17850,
+    "originalSha256": "0980824f98dd4bbed442eb1a143b981c0ecfb8b34469eb23ee0eb4577cf6d88a",
+    "artifactSha256": "0980824f98dd4bbed442eb1a143b981c0ecfb8b34469eb23ee0eb4577cf6d88a"
+  },
+  "Runs/chrome-passive-r1/h6-passive-ui-foot_R.png": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-ui-foot_R.png",
+    "originalBytes": 908677,
+    "originalSha256": "408ebaf66919005de667a2a1d1b5ef76cbe027868aa03e63aa8a978b71b24d6a",
+    "artifactSha256": "408ebaf66919005de667a2a1d1b5ef76cbe027868aa03e63aa8a978b71b24d6a"
+  },
+  "Runs/chrome-passive-r1/h6-passive-ui-hand_L.png": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-ui-hand_L.png",
+    "originalBytes": 905668,
+    "originalSha256": "8fbaeb89eaba315db47205956b5aabb16d67fc4642d1c354e5135e907945910f",
+    "artifactSha256": "8fbaeb89eaba315db47205956b5aabb16d67fc4642d1c354e5135e907945910f"
+  },
+  "Runs/chrome-passive-r1/h6-passive-ui-upper_trunk.png": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-ui-upper_trunk.png",
+    "originalBytes": 906110,
+    "originalSha256": "209dba9b3882d9a01e1b01e918813ce1b70e1257ce0b790b7e29cef9db8c2eeb",
+    "artifactSha256": "209dba9b3882d9a01e1b01e918813ce1b70e1257ce0b790b7e29cef9db8c2eeb"
+  },
+  "Runs/chrome-passive-r1/h6-passive-wrist-fold-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-wrist-fold-browser.json",
+    "originalBytes": 14173,
+    "originalSha256": "111ed1d55f711382190ea72f182d7c82b25c42402f16c6cc8d3f862379967c69",
+    "artifactSha256": "111ed1d55f711382190ea72f182d7c82b25c42402f16c6cc8d3f862379967c69"
+  },
+  "Runs/chrome-passive-r1/h6-passive-wrist-fold.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-r1/h6-passive-wrist-fold.json",
+    "originalBytes": 5551236,
+    "originalSha256": "4a59616249b5339b1fe6af736a5c011b199682e33ecc708f0938bd707d4369f0",
+    "artifactSha256": "2434cd8ebf6d2aa66349410790553fd97fbefb651f8927d03da648e484eb0b16"
+  },
+  "Runs/chrome-passive-repeats-r1/comparison.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-repeats-r1/comparison.json",
+    "originalBytes": 3518,
+    "originalSha256": "a7bc6eb48a870c7b6af9aecec7e4e0f25adc5367440b6d774eb5bd631a47f155",
+    "artifactSha256": "a7bc6eb48a870c7b6af9aecec7e4e0f25adc5367440b6d774eb5bd631a47f155"
+  },
+  "Runs/chrome-passive-repeats-r1/h6-passive-ankle-repeat-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-repeats-r1/h6-passive-ankle-repeat-browser.json",
+    "originalBytes": 29489,
+    "originalSha256": "429c5d5ac4e71a67e6387cf132868f9f0639e118e6c4521d3b0813c06d6c713c",
+    "artifactSha256": "429c5d5ac4e71a67e6387cf132868f9f0639e118e6c4521d3b0813c06d6c713c"
+  },
+  "Runs/chrome-passive-repeats-r1/h6-passive-ankle-repeat.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-repeats-r1/h6-passive-ankle-repeat.json",
+    "originalBytes": 12067344,
+    "originalSha256": "0e801349167df9baf94b7c7fed22e23d3a7d3c3e9d878abcbbc057db6412aa39",
+    "artifactSha256": "2ca9e3724dfd7cb5fbfda3378db1ae5530a1d51068b1f114ca0b8a9dbe672a43"
+  },
+  "Runs/chrome-passive-repeats-r1/h6-passive-torso-repeat-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-repeats-r1/h6-passive-torso-repeat-browser.json",
+    "originalBytes": 28340,
+    "originalSha256": "a6704eb1083e3c1c07407e9b2467eace89953fa91fa37065547484ed718529c7",
+    "artifactSha256": "a6704eb1083e3c1c07407e9b2467eace89953fa91fa37065547484ed718529c7"
+  },
+  "Runs/chrome-passive-repeats-r1/h6-passive-torso-repeat.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-repeats-r1/h6-passive-torso-repeat.json",
+    "originalBytes": 9805708,
+    "originalSha256": "03fdf99d294579d5e7b2085546e3636feb9888fb4f1982df290e898c105c4c20",
+    "artifactSha256": "f2fd2eb216fbc14c84b4c41cc41fb77797f382f368084d6e2dd6eaba4263f1ca"
+  },
+  "Runs/chrome-passive-repeats-r1/h6-passive-wrist-repeat-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-repeats-r1/h6-passive-wrist-repeat-browser.json",
+    "originalBytes": 28478,
+    "originalSha256": "ef16daa5693b4b2748360d812ca3b04c63837dc3bd5b1914fd0b7123530c208d",
+    "artifactSha256": "ef16daa5693b4b2748360d812ca3b04c63837dc3bd5b1914fd0b7123530c208d"
+  },
+  "Runs/chrome-passive-repeats-r1/h6-passive-wrist-repeat.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-passive-repeats-r1/h6-passive-wrist-repeat.json",
+    "originalBytes": 10458519,
+    "originalSha256": "7754cef98bb3a1dbdf6c4eb92de97bd9eb79ea7e6a72b5055917fbdb2e3f1003",
+    "artifactSha256": "34a3f51593a7688a20bf7cb72b0cd974ce9535dd6563d8aa3ef5d7108b9b0e30"
+  },
+  "Runs/chrome-quiet-r1/quiet-10-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-quiet-r1/quiet-10-browser.json",
+    "originalBytes": 38099,
+    "originalSha256": "fb8bbd03abbca4cc9509d847a6331e6db69f651cd8ea056625227e7b2447516a",
+    "artifactSha256": "fb8bbd03abbca4cc9509d847a6331e6db69f651cd8ea056625227e7b2447516a"
+  },
+  "Runs/chrome-quiet-r1/quiet-10.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-quiet-r1/quiet-10.json",
+    "originalBytes": 2202486,
+    "originalSha256": "ca2f26f6a3ee18940d77f6d23e263c5e8133f9aadc17eaa32830e5985d14174a",
+    "artifactSha256": "3567d938cff8df682e14405d65e2204663e7e83f2798a8a54e06c43fe561f69f"
+  },
+  "Runs/chrome-quiet-r1/quiet-10.png": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-quiet-r1/quiet-10.png",
+    "originalBytes": 906309,
+    "originalSha256": "069c56d11879fe7675bafd01ff6640970cddcbdd4045fc27b3b5771b035a53f1",
+    "artifactSha256": "069c56d11879fe7675bafd01ff6640970cddcbdd4045fc27b3b5771b035a53f1"
+  },
+  "Runs/chrome-quiet-r1/quiet-30-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-quiet-r1/quiet-30-browser.json",
+    "originalBytes": 112725,
+    "originalSha256": "d153d52d334c7005b4f47cee2fb5cd7e829db39ea0cfdd7fc087da16288ec27a",
+    "artifactSha256": "d153d52d334c7005b4f47cee2fb5cd7e829db39ea0cfdd7fc087da16288ec27a"
+  },
+  "Runs/chrome-quiet-r1/quiet-30.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-quiet-r1/quiet-30.json",
+    "originalBytes": 6627373,
+    "originalSha256": "a4141cc0ae5550070386776e09886676c13b563acd7a101094ee261f1b04965f",
+    "artifactSha256": "ffdcff8e82f205f1b088abffc009ca15750ea58e24c32fce2275ac520bb7227e"
+  },
+  "Runs/chrome-quiet-r1/quiet-30.png": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-quiet-r1/quiet-30.png",
+    "originalBytes": 904695,
+    "originalSha256": "9704fda7550187a0288457763a94a871033c9280a4c85d506b3b978fc204f865",
+    "artifactSha256": "9704fda7550187a0288457763a94a871033c9280a4c85d506b3b978fc204f865"
+  },
+  "Runs/chrome-quiet-r1/quiet-60-browser.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-quiet-r1/quiet-60-browser.json",
+    "originalBytes": 223905,
+    "originalSha256": "7143818c6d77e43902ae7b3cf65a9a1f448779286180bed83d098cb0633bfdab",
+    "artifactSha256": "7143818c6d77e43902ae7b3cf65a9a1f448779286180bed83d098cb0633bfdab"
+  },
+  "Runs/chrome-quiet-r1/quiet-60.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-quiet-r1/quiet-60.json",
+    "originalBytes": 13246120,
+    "originalSha256": "46bffd877a80797b635d45c4579321a29e75a3491a831011fec7c396a2bd5d99",
+    "artifactSha256": "4f58b87b8e29c26d660cdb92ba7ab6612abafe2977eaf9be53adbb87d1745cd5"
+  },
+  "Runs/chrome-quiet-r1/quiet-60.png": {
+    "originalPath": "Tools/HUMAN-006/Runs/chrome-quiet-r1/quiet-60.png",
+    "originalBytes": 904673,
+    "originalSha256": "8f282a83207196cb52e3ade4c911acdfc0782703e71c3a2c177e7359cfb4c2d4",
+    "artifactSha256": "8f282a83207196cb52e3ade4c911acdfc0782703e71c3a2c177e7359cfb4c2d4"
+  },
+  "Runs/cpu-prescreen-r1/HUMAN-006-VALIDATION-RESULTS.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/cpu-prescreen-r1/HUMAN-006-VALIDATION-RESULTS.json",
+    "originalBytes": 5279,
+    "originalSha256": "d0801c2490606302cc6abd9c09c72bb71ad1553fc06fdbeb8b926635134c26b1",
+    "artifactSha256": "d0801c2490606302cc6abd9c09c72bb71ad1553fc06fdbeb8b926635134c26b1"
+  },
+  "Runs/editor-actuation-r1/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r1/gate.json",
+    "originalBytes": 450,
+    "originalSha256": "4d3e0ee8a0d913b8804fade330c18a88e4f8a0c8b7bf23889e4307dd4b1b8aca",
+    "artifactSha256": "4d3e0ee8a0d913b8804fade330c18a88e4f8a0c8b7bf23889e4307dd4b1b8aca"
+  },
+  "Runs/editor-actuation-r1/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r1/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-actuation-r1/H6-002-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r1/H6-002-editor.json",
+    "originalBytes": 156,
+    "originalSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b",
+    "artifactSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b"
+  },
+  "Runs/editor-actuation-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-actuation-r2/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r2/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "e090343af4174a4c8ebd4f40f260071a32ea9a2dec3da623810a3fa3aceb5358",
+    "artifactSha256": "e090343af4174a4c8ebd4f40f260071a32ea9a2dec3da623810a3fa3aceb5358"
+  },
+  "Runs/editor-actuation-r2/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r2/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-actuation-r2/H6-002-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r2/H6-002-editor.json",
+    "originalBytes": 156,
+    "originalSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b",
+    "artifactSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b"
+  },
+  "Runs/editor-actuation-r2/H6-003-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r2/H6-003-editor.json",
+    "originalBytes": 23727,
+    "originalSha256": "027215a13f86b193a88fffb6c6cb68a2e1015b2f235fd0c5a2dd5aa3284b04ac",
+    "artifactSha256": "027215a13f86b193a88fffb6c6cb68a2e1015b2f235fd0c5a2dd5aa3284b04ac"
+  },
+  "Runs/editor-actuation-r2/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r2/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-actuation-r3/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r3/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-actuation-r3/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r3/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-actuation-r3/H6-002-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r3/H6-002-editor.json",
+    "originalBytes": 156,
+    "originalSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b",
+    "artifactSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b"
+  },
+  "Runs/editor-actuation-r3/H6-003-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r3/H6-003-editor.json",
+    "originalBytes": 38200,
+    "originalSha256": "765c1257229b01983119b1bb426a451e906cb96f4daf5137db52ee1d08edaa48",
+    "artifactSha256": "765c1257229b01983119b1bb426a451e906cb96f4daf5137db52ee1d08edaa48"
+  },
+  "Runs/editor-actuation-r3/H6-004-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r3/H6-004-editor.json",
+    "originalBytes": 344,
+    "originalSha256": "9e375183efcbfa4653dbb15f9858ab4eed9059a21ea68f45b3175d9418257234",
+    "artifactSha256": "9e375183efcbfa4653dbb15f9858ab4eed9059a21ea68f45b3175d9418257234"
+  },
+  "Runs/editor-actuation-r3/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r3/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-actuation-r4/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-actuation-r4/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-actuation-r4/H6-002-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/H6-002-editor.json",
+    "originalBytes": 156,
+    "originalSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b",
+    "artifactSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b"
+  },
+  "Runs/editor-actuation-r4/H6-003-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/H6-003-editor.json",
+    "originalBytes": 38397,
+    "originalSha256": "e52e117fd48e5ecd866ad308526d98513a6859be76e34cf2f3f1d2a7dccf9a00",
+    "artifactSha256": "e52e117fd48e5ecd866ad308526d98513a6859be76e34cf2f3f1d2a7dccf9a00"
+  },
+  "Runs/editor-actuation-r4/H6-004-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/H6-004-editor.json",
+    "originalBytes": 344,
+    "originalSha256": "9e375183efcbfa4653dbb15f9858ab4eed9059a21ea68f45b3175d9418257234",
+    "artifactSha256": "9e375183efcbfa4653dbb15f9858ab4eed9059a21ea68f45b3175d9418257234"
+  },
+  "Runs/editor-actuation-r4/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-actuation-r4/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-actuation-r4/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-actuation-r4/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-actuation-r4/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-actuation-r4/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-actuation-r4/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/Human006Bootstrap.cs",
+    "originalBytes": 12861,
+    "originalSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50",
+    "artifactSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50"
+  },
+  "Runs/editor-actuation-r4/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-actuation-r4/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-actuation-r4/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8011,
+    "originalSha256": "b0974ce72454ebfbca62e4ab5fabfed68e4da7b0938f16cb862b56eb5a5710fc",
+    "artifactSha256": "b0974ce72454ebfbca62e4ab5fabfed68e4da7b0938f16cb862b56eb5a5710fc"
+  },
+  "Runs/editor-actuation-r4/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/PosturalBalanceController.cs",
+    "originalBytes": 12925,
+    "originalSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21",
+    "artifactSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21"
+  },
+  "Runs/editor-actuation-r4/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r4/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-actuation-r5/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-actuation-r5/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-actuation-r5/H6-002-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/H6-002-editor.json",
+    "originalBytes": 156,
+    "originalSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b",
+    "artifactSha256": "1c64a9cc48b94d916bcc0e20345caabd2f69bba4a9687a1eba7549185c6e0d1b"
+  },
+  "Runs/editor-actuation-r5/H6-003-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/H6-003-editor.json",
+    "originalBytes": 38397,
+    "originalSha256": "e52e117fd48e5ecd866ad308526d98513a6859be76e34cf2f3f1d2a7dccf9a00",
+    "artifactSha256": "e52e117fd48e5ecd866ad308526d98513a6859be76e34cf2f3f1d2a7dccf9a00"
+  },
+  "Runs/editor-actuation-r5/H6-004-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/H6-004-editor.json",
+    "originalBytes": 344,
+    "originalSha256": "9e375183efcbfa4653dbb15f9858ab4eed9059a21ea68f45b3175d9418257234",
+    "artifactSha256": "9e375183efcbfa4653dbb15f9858ab4eed9059a21ea68f45b3175d9418257234"
+  },
+  "Runs/editor-actuation-r5/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-actuation-r5/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-actuation-r5/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-actuation-r5/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-actuation-r5/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-actuation-r5/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-actuation-r5/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/Human006Bootstrap.cs",
+    "originalBytes": 12861,
+    "originalSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50",
+    "artifactSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50"
+  },
+  "Runs/editor-actuation-r5/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-actuation-r5/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-actuation-r5/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-actuation-r5/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/PosturalBalanceController.cs",
+    "originalBytes": 12925,
+    "originalSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21",
+    "artifactSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21"
+  },
+  "Runs/editor-actuation-r5/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-actuation-r5/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-baseline-r1/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-baseline-r1/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-baseline-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-baseline-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-contact-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-contact-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-contact-r2/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-contact-r2/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-contact-r2/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-contact-r2/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-contact-r2/H6-005-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-contact-r2/H6-005-editor.json",
+    "originalBytes": 367203,
+    "originalSha256": "ed937e7053a7829f4221333e7cebe699bdf3b586b6317281373d239390098c94",
+    "artifactSha256": "ed937e7053a7829f4221333e7cebe699bdf3b586b6317281373d239390098c94"
+  },
+  "Runs/editor-contact-r2/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-contact-r2/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-negative-tgs-r1/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-negative-tgs-r1/H6-001-editor.json",
+    "originalBytes": 613,
+    "originalSha256": "3735b92d5cc72ac3fd642ea78151047712f95c8c691b3a8fa4ec0a7c2970b6c0",
+    "artifactSha256": "3735b92d5cc72ac3fd642ea78151047712f95c8c691b3a8fa4ec0a7c2970b6c0"
+  },
+  "Runs/editor-negative-tgs-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-negative-tgs-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "03fb1fdbeefbd287eb4f880e96821b142bd53b542175a35246c3c7e07cb1a439",
+    "artifactSha256": "03fb1fdbeefbd287eb4f880e96821b142bd53b542175a35246c3c7e07cb1a439"
+  },
+  "Runs/editor-quiet10-r1/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r1/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "7f0cd21e39e6bb6a4ef9de8b35aa89079fe17827200b330fb74c4338781d3021",
+    "artifactSha256": "7f0cd21e39e6bb6a4ef9de8b35aa89079fe17827200b330fb74c4338781d3021"
+  },
+  "Runs/editor-quiet10-r1/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r1/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-quiet10-r1/H6-007-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r1/H6-007-editor.json",
+    "originalBytes": 43934,
+    "originalSha256": "add046109fc6f541124b7993545d72d45d7787a08a5a9715984faf7e2bee4a4c",
+    "artifactSha256": "add046109fc6f541124b7993545d72d45d7787a08a5a9715984faf7e2bee4a4c"
+  },
+  "Runs/editor-quiet10-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-quiet10-r2/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "7f0cd21e39e6bb6a4ef9de8b35aa89079fe17827200b330fb74c4338781d3021",
+    "artifactSha256": "7f0cd21e39e6bb6a4ef9de8b35aa89079fe17827200b330fb74c4338781d3021"
+  },
+  "Runs/editor-quiet10-r2/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-quiet10-r2/H6-007-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/H6-007-editor.json",
+    "originalBytes": 4789425,
+    "originalSha256": "efc49dafd4aacba20569f2e66b04c8634d79634a204333ecf13fedaf0ade8d77",
+    "artifactSha256": "f22551b2a2a7b9ca24c548af436c280845a393618112965f446a58146ddc5c12"
+  },
+  "Runs/editor-quiet10-r2/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-quiet10-r2/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-quiet10-r2/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/ActuationChecks.cs",
+    "originalBytes": 9203,
+    "originalSha256": "82349edda38e056ff10890b8f337a8dfa29b6e1b0b89311425848933e55cb419",
+    "artifactSha256": "82349edda38e056ff10890b8f337a8dfa29b6e1b0b89311425848933e55cb419"
+  },
+  "Runs/editor-quiet10-r2/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-quiet10-r2/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-quiet10-r2/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-quiet10-r2/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/Human006Bootstrap.cs",
+    "originalBytes": 12861,
+    "originalSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50",
+    "artifactSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50"
+  },
+  "Runs/editor-quiet10-r2/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-quiet10-r2/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-quiet10-r2/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/MuscleActuatorBank.cs",
+    "originalBytes": 6095,
+    "originalSha256": "4eaeb3e700cbdc38a01ac50c653883572a550fbeafaa77df7d84343e7ade98d0",
+    "artifactSha256": "4eaeb3e700cbdc38a01ac50c653883572a550fbeafaa77df7d84343e7ade98d0"
+  },
+  "Runs/editor-quiet10-r2/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/PosturalBalanceController.cs",
+    "originalBytes": 13337,
+    "originalSha256": "12e5066b61aa75d76ed691db3eb503b94d14fcf79476b02211535a7bbc6cbd95",
+    "artifactSha256": "12e5066b61aa75d76ed691db3eb503b94d14fcf79476b02211535a7bbc6cbd95"
+  },
+  "Runs/editor-quiet10-r2/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r2/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-quiet10-r3/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "7f0cd21e39e6bb6a4ef9de8b35aa89079fe17827200b330fb74c4338781d3021",
+    "artifactSha256": "7f0cd21e39e6bb6a4ef9de8b35aa89079fe17827200b330fb74c4338781d3021"
+  },
+  "Runs/editor-quiet10-r3/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-quiet10-r3/H6-007-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/H6-007-editor.json",
+    "originalBytes": 4300111,
+    "originalSha256": "699a454ef2b63f73ca4aabb46bf13e7f5b70e25cbe5bb614edb2f798e7cb43fc",
+    "artifactSha256": "e38904bc9e764ccfe647c0b9e792624615f9124a7dcd16349a05b86816571097"
+  },
+  "Runs/editor-quiet10-r3/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-quiet10-r3/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-quiet10-r3/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/ActuationChecks.cs",
+    "originalBytes": 9203,
+    "originalSha256": "82349edda38e056ff10890b8f337a8dfa29b6e1b0b89311425848933e55cb419",
+    "artifactSha256": "82349edda38e056ff10890b8f337a8dfa29b6e1b0b89311425848933e55cb419"
+  },
+  "Runs/editor-quiet10-r3/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-quiet10-r3/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-quiet10-r3/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-quiet10-r3/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/Human006Bootstrap.cs",
+    "originalBytes": 12861,
+    "originalSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50",
+    "artifactSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50"
+  },
+  "Runs/editor-quiet10-r3/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-quiet10-r3/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-quiet10-r3/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/MuscleActuatorBank.cs",
+    "originalBytes": 6095,
+    "originalSha256": "4eaeb3e700cbdc38a01ac50c653883572a550fbeafaa77df7d84343e7ade98d0",
+    "artifactSha256": "4eaeb3e700cbdc38a01ac50c653883572a550fbeafaa77df7d84343e7ade98d0"
+  },
+  "Runs/editor-quiet10-r3/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/PosturalBalanceController.cs",
+    "originalBytes": 13337,
+    "originalSha256": "12e5066b61aa75d76ed691db3eb503b94d14fcf79476b02211535a7bbc6cbd95",
+    "artifactSha256": "12e5066b61aa75d76ed691db3eb503b94d14fcf79476b02211535a7bbc6cbd95"
+  },
+  "Runs/editor-quiet10-r3/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r3/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-quiet10-r4/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-quiet10-r4/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-quiet10-r4/H6-007-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/H6-007-editor.json",
+    "originalBytes": 4793342,
+    "originalSha256": "e4497b5242625e49dcd7c615372c686087b13acd6540694a56a36e747c686301",
+    "artifactSha256": "1ce6dc0e37543a9ffd026511238b746f1e425afe96ef2f3f1a68be999b5b649f"
+  },
+  "Runs/editor-quiet10-r4/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-quiet10-r4/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-quiet10-r4/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-quiet10-r4/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-quiet10-r4/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-quiet10-r4/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-quiet10-r4/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/Human006Bootstrap.cs",
+    "originalBytes": 12861,
+    "originalSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50",
+    "artifactSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50"
+  },
+  "Runs/editor-quiet10-r4/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-quiet10-r4/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-quiet10-r4/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-quiet10-r4/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/PosturalBalanceController.cs",
+    "originalBytes": 12925,
+    "originalSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21",
+    "artifactSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21"
+  },
+  "Runs/editor-quiet10-r4/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet10-r4/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-quiet30-r1/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-quiet30-r1/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-quiet30-r1/H6-007-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/H6-007-editor.json",
+    "originalBytes": 14390373,
+    "originalSha256": "bf97c39e0a5b458e94bf5fc764351e075372c8d357a24871c75a7b4e21309be7",
+    "artifactSha256": "19bbf3c9c0d0d1164a5189b95424acf4be9828312bad59b5c13e751f03ce0acb"
+  },
+  "Runs/editor-quiet30-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-quiet30-r1/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-quiet30-r1/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-quiet30-r1/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-quiet30-r1/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-quiet30-r1/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-quiet30-r1/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/Human006Bootstrap.cs",
+    "originalBytes": 15016,
+    "originalSha256": "64e43f48fa9634e19a6afc164f500de264d71821311908884fd3b2d230ce712f",
+    "artifactSha256": "64e43f48fa9634e19a6afc164f500de264d71821311908884fd3b2d230ce712f"
+  },
+  "Runs/editor-quiet30-r1/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-quiet30-r1/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-quiet30-r1/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-quiet30-r1/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/PosturalBalanceController.cs",
+    "originalBytes": 12925,
+    "originalSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21",
+    "artifactSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21"
+  },
+  "Runs/editor-quiet30-r1/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet30-r1/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-quiet60-r1/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-quiet60-r1/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-quiet60-r1/H6-007-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/H6-007-editor.json",
+    "originalBytes": 28765611,
+    "originalSha256": "b82dcaa8ee8656979dc6e60be8b65d2dd34e81a529b0c69b9cdbe12a1c7b78e8",
+    "artifactSha256": "8ec1a9b0230a4bfb35a833f4b1e8e1955833801002caa2a887aaece5a3bc3cc8"
+  },
+  "Runs/editor-quiet60-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-quiet60-r1/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-quiet60-r1/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-quiet60-r1/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-quiet60-r1/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-quiet60-r1/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-quiet60-r1/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/Human006Bootstrap.cs",
+    "originalBytes": 15016,
+    "originalSha256": "64e43f48fa9634e19a6afc164f500de264d71821311908884fd3b2d230ce712f",
+    "artifactSha256": "64e43f48fa9634e19a6afc164f500de264d71821311908884fd3b2d230ce712f"
+  },
+  "Runs/editor-quiet60-r1/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-quiet60-r1/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-quiet60-r1/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-quiet60-r1/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/PosturalBalanceController.cs",
+    "originalBytes": 12925,
+    "originalSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21",
+    "artifactSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21"
+  },
+  "Runs/editor-quiet60-r1/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-quiet60-r1/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-stance-r1/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r1/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af",
+    "artifactSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af"
+  },
+  "Runs/editor-stance-r1/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r1/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r1/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r1/H6-006-editor.json",
+    "originalBytes": 7382164,
+    "originalSha256": "fedec6960021a2bcd291fe99d96e4bc598a4d5cb77f9cb71e04b587ce3049599",
+    "artifactSha256": "e4ca796d112b04a22dc7c5632b77495c712b75c411628ce0efd0c65c889bb4b4"
+  },
+  "Runs/editor-stance-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r10/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-stance-r10/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r10/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/H6-006-editor.json",
+    "originalBytes": 8502059,
+    "originalSha256": "197d4a898d0c5b51cfd8a5424bc2f0c2e997f24364a283e8effbe00622c6dcff",
+    "artifactSha256": "00e26e6dc94226189852115f0ee560fa378cc8ace8ae13e020a2c8cc0d5b0d08"
+  },
+  "Runs/editor-stance-r10/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r10/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-stance-r10/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-stance-r10/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-stance-r10/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-stance-r10/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-stance-r10/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/Human006Bootstrap.cs",
+    "originalBytes": 12861,
+    "originalSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50",
+    "artifactSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50"
+  },
+  "Runs/editor-stance-r10/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-stance-r10/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-stance-r10/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-stance-r10/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/PosturalBalanceController.cs",
+    "originalBytes": 12925,
+    "originalSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21",
+    "artifactSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21"
+  },
+  "Runs/editor-stance-r10/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r10/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-stance-r2/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r2/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af",
+    "artifactSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af"
+  },
+  "Runs/editor-stance-r2/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r2/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r2/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r2/H6-006-editor.json",
+    "originalBytes": 7789769,
+    "originalSha256": "806ee3b763ed1cb461cdede52e99e3d35990fbfc498ec19f773382a7a1f48ee9",
+    "artifactSha256": "53c061ac797f2f430fd5b529b16739a91e657e7b3d6ff63235ca03c97b1bda5d"
+  },
+  "Runs/editor-stance-r2/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r2/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r3/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r3/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af",
+    "artifactSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af"
+  },
+  "Runs/editor-stance-r3/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r3/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r3/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r3/H6-006-editor.json",
+    "originalBytes": 7802093,
+    "originalSha256": "2a338b60b185408e13793d64dcef3a9468082d642f10cf36f72b0f2d838d906b",
+    "artifactSha256": "05835a698e0d26a93a331f4f74d07146a5bd796dc1af8477221b9b2989cc08d5"
+  },
+  "Runs/editor-stance-r3/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r3/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r4/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r4/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af",
+    "artifactSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af"
+  },
+  "Runs/editor-stance-r4/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r4/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r4/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r4/H6-006-editor.json",
+    "originalBytes": 7820979,
+    "originalSha256": "60ee2f31d77a1080406a14c09b3d2c51758a758d9b5f2ae07caade5f8158426f",
+    "artifactSha256": "4f8670208e4822a7289c4b22388327938cd0221cd7f6f3803ea2edd612f8ee5b"
+  },
+  "Runs/editor-stance-r4/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r4/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r5/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r5/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af",
+    "artifactSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af"
+  },
+  "Runs/editor-stance-r5/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r5/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r5/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r5/H6-006-editor.json",
+    "originalBytes": 7821238,
+    "originalSha256": "1f69308b23719e5b3becf3a9e293ec473476af513d3b15f1181c1ba041f35238",
+    "artifactSha256": "e3ce55472690af5fb4452b42155a154860e0018a6b9b865dbae2c03e631f2d59"
+  },
+  "Runs/editor-stance-r5/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r5/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r6/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r6/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-stance-r6/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r6/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r6/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r6/H6-006-editor.json",
+    "originalBytes": 7847110,
+    "originalSha256": "c1eecd371633c9bd437c3f19077fc959986a9975d5f84a7189463cef42cfdf67",
+    "artifactSha256": "df71643a7e32a2b8d9847b5000a4db22b61eba0494a4305d7c405e4322441e97"
+  },
+  "Runs/editor-stance-r6/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r6/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r7/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-stance-r7/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r7/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/H6-006-editor.json",
+    "originalBytes": 8518590,
+    "originalSha256": "5027853e5542b8366a56de05bf1c65cb083eb99d403bae3755e58899943fd757",
+    "artifactSha256": "ef4a6906d039cb7b5bd1604ab586b1ec8fb79f9bccb9bc250adc1fbda794478d"
+  },
+  "Runs/editor-stance-r7/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r7/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-stance-r7/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/ActuationChecks.cs",
+    "originalBytes": 9203,
+    "originalSha256": "82349edda38e056ff10890b8f337a8dfa29b6e1b0b89311425848933e55cb419",
+    "artifactSha256": "82349edda38e056ff10890b8f337a8dfa29b6e1b0b89311425848933e55cb419"
+  },
+  "Runs/editor-stance-r7/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-stance-r7/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-stance-r7/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-stance-r7/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/Human006Bootstrap.cs",
+    "originalBytes": 12861,
+    "originalSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50",
+    "artifactSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50"
+  },
+  "Runs/editor-stance-r7/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-stance-r7/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-stance-r7/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/MuscleActuatorBank.cs",
+    "originalBytes": 6095,
+    "originalSha256": "4eaeb3e700cbdc38a01ac50c653883572a550fbeafaa77df7d84343e7ade98d0",
+    "artifactSha256": "4eaeb3e700cbdc38a01ac50c653883572a550fbeafaa77df7d84343e7ade98d0"
+  },
+  "Runs/editor-stance-r7/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/PosturalBalanceController.cs",
+    "originalBytes": 13337,
+    "originalSha256": "12e5066b61aa75d76ed691db3eb503b94d14fcf79476b02211535a7bbc6cbd95",
+    "artifactSha256": "12e5066b61aa75d76ed691db3eb503b94d14fcf79476b02211535a7bbc6cbd95"
+  },
+  "Runs/editor-stance-r7/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r7/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-stance-r8/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-stance-r8/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r8/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/H6-006-editor.json",
+    "originalBytes": 8487809,
+    "originalSha256": "d1d859d35cbaa7225ff96b56c2b96d1c843c9056d93abe7825d0c62990737bff",
+    "artifactSha256": "afdb3c4e0ddfcdf0a90bdf510b0efc507c8d40a723a4a8fc75cdc0dbb56dd616"
+  },
+  "Runs/editor-stance-r8/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r8/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-stance-r8/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/ActuationChecks.cs",
+    "originalBytes": 9203,
+    "originalSha256": "82349edda38e056ff10890b8f337a8dfa29b6e1b0b89311425848933e55cb419",
+    "artifactSha256": "82349edda38e056ff10890b8f337a8dfa29b6e1b0b89311425848933e55cb419"
+  },
+  "Runs/editor-stance-r8/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-stance-r8/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-stance-r8/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-stance-r8/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/Human006Bootstrap.cs",
+    "originalBytes": 12861,
+    "originalSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50",
+    "artifactSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50"
+  },
+  "Runs/editor-stance-r8/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-stance-r8/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-stance-r8/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/MuscleActuatorBank.cs",
+    "originalBytes": 6095,
+    "originalSha256": "4eaeb3e700cbdc38a01ac50c653883572a550fbeafaa77df7d84343e7ade98d0",
+    "artifactSha256": "4eaeb3e700cbdc38a01ac50c653883572a550fbeafaa77df7d84343e7ade98d0"
+  },
+  "Runs/editor-stance-r8/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/PosturalBalanceController.cs",
+    "originalBytes": 13337,
+    "originalSha256": "12e5066b61aa75d76ed691db3eb503b94d14fcf79476b02211535a7bbc6cbd95",
+    "artifactSha256": "12e5066b61aa75d76ed691db3eb503b94d14fcf79476b02211535a7bbc6cbd95"
+  },
+  "Runs/editor-stance-r8/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r8/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-stance-r9/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af",
+    "artifactSha256": "fc33b28e04f58b7e47154ae4782229e28b8e36c9259103de9b0cace050e729af"
+  },
+  "Runs/editor-stance-r9/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-stance-r9/H6-006-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/H6-006-editor.json",
+    "originalBytes": 8525736,
+    "originalSha256": "f97b3522c63846a0637926ea5b207f69becf97cde3f615bcd6669dd404abab32",
+    "artifactSha256": "0763d4e999bb1312d583502eed96118dc45420273150c1d353a3be459eb769a6"
+  },
+  "Runs/editor-stance-r9/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-stance-r9/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-stance-r9/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-stance-r9/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-stance-r9/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-stance-r9/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-stance-r9/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/Human006Bootstrap.cs",
+    "originalBytes": 12861,
+    "originalSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50",
+    "artifactSha256": "8194a0af7bb6778a2ba27d7724febe2acca2b5f8c2cf3efe67496de06141fe50"
+  },
+  "Runs/editor-stance-r9/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-stance-r9/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-stance-r9/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8011,
+    "originalSha256": "b0974ce72454ebfbca62e4ab5fabfed68e4da7b0938f16cb862b56eb5a5710fc",
+    "artifactSha256": "b0974ce72454ebfbca62e4ab5fabfed68e4da7b0938f16cb862b56eb5a5710fc"
+  },
+  "Runs/editor-stance-r9/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/PosturalBalanceController.cs",
+    "originalBytes": 12925,
+    "originalSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21",
+    "artifactSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21"
+  },
+  "Runs/editor-stance-r9/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-stance-r9/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-transition-r1/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/gate.json",
+    "originalBytes": 6,
+    "originalSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13",
+    "artifactSha256": "284d1e8c4918248233df17642bbb940c001e1fa856c18aab86ba6dbe7813eb13"
+  },
+  "Runs/editor-transition-r1/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-transition-r1/H6-012-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/H6-012-editor.json",
+    "originalBytes": 229271,
+    "originalSha256": "e3fc12a9a0fbe08e644544064f41c527da42f2a0c5f6f0807312f5d79d256301",
+    "artifactSha256": "e3fc12a9a0fbe08e644544064f41c527da42f2a0c5f6f0807312f5d79d256301"
+  },
+  "Runs/editor-transition-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-transition-r1/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-transition-r1/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-transition-r1/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2818,
+    "originalSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1",
+    "artifactSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1"
+  },
+  "Runs/editor-transition-r1/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-transition-r1/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-transition-r1/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/Human006Bootstrap.cs",
+    "originalBytes": 16512,
+    "originalSha256": "5e5f77aeeb558590e35bd364aecc5874ed87363b3c54effe3150116f5edc4c81",
+    "artifactSha256": "5e5f77aeeb558590e35bd364aecc5874ed87363b3c54effe3150116f5edc4c81"
+  },
+  "Runs/editor-transition-r1/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-transition-r1/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-transition-r1/Source/ModeTransitionChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/ModeTransitionChecks.cs",
+    "originalBytes": 6635,
+    "originalSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908",
+    "artifactSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908"
+  },
+  "Runs/editor-transition-r1/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-transition-r1/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/PosturalBalanceController.cs",
+    "originalBytes": 15318,
+    "originalSha256": "4f73453cc25fa545ede125a5b37ca2ae6b289060055ae65392c905513529fd2e",
+    "artifactSha256": "4f73453cc25fa545ede125a5b37ca2ae6b289060055ae65392c905513529fd2e"
+  },
+  "Runs/editor-transition-r1/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/StandingChecks.cs",
+    "originalBytes": 7816,
+    "originalSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955",
+    "artifactSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955"
+  },
+  "Runs/editor-transition-r1/Source/WeightTransferChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-transition-r1/Source/WeightTransferChecks.cs",
+    "originalBytes": 7007,
+    "originalSha256": "a67172d7cdeacf5da8dc3e28e85c764cf05ccf16e452dbfc277a6ee5f2c72411",
+    "artifactSha256": "a67172d7cdeacf5da8dc3e28e85c764cf05ccf16e452dbfc277a6ee5f2c72411"
+  },
+  "Runs/editor-weight-r1/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e",
+    "artifactSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e"
+  },
+  "Runs/editor-weight-r1/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-weight-r1/H6-008-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/H6-008-editor.json",
+    "originalBytes": 2307836,
+    "originalSha256": "df4fbbe58ee0de65c32978d92c8acc1686a1dc25618e2357d3a2028e8b947f47",
+    "artifactSha256": "13b180ad22bed589a4c993948facc85306413e0091a0eb6bad037088058a6a17"
+  },
+  "Runs/editor-weight-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-weight-r1/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-weight-r1/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-weight-r1/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-weight-r1/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-weight-r1/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-weight-r1/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/Human006Bootstrap.cs",
+    "originalBytes": 15382,
+    "originalSha256": "534b573a37ac4482dbc9e329d8cbee104c8aa4c8d5849bc0d304070a5790ac6c",
+    "artifactSha256": "534b573a37ac4482dbc9e329d8cbee104c8aa4c8d5849bc0d304070a5790ac6c"
+  },
+  "Runs/editor-weight-r1/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-weight-r1/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-weight-r1/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-weight-r1/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/PosturalBalanceController.cs",
+    "originalBytes": 12925,
+    "originalSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21",
+    "artifactSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21"
+  },
+  "Runs/editor-weight-r1/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/StandingChecks.cs",
+    "originalBytes": 7373,
+    "originalSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae",
+    "artifactSha256": "dcfbf004f61cfa1102df9949f0b3e15ef23ccb37311bbb15b297ef832fb423ae"
+  },
+  "Runs/editor-weight-r1/Source/WeightTransferChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r1/Source/WeightTransferChecks.cs",
+    "originalBytes": 6334,
+    "originalSha256": "ffdfa0f889fe237906394d173dfe03e717d9c686ad1bfac6e138b71ee237e8a1",
+    "artifactSha256": "ffdfa0f889fe237906394d173dfe03e717d9c686ad1bfac6e138b71ee237e8a1"
+  },
+  "Runs/editor-weight-r2/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e",
+    "artifactSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e"
+  },
+  "Runs/editor-weight-r2/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-weight-r2/H6-008-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/H6-008-editor.json",
+    "originalBytes": 3383403,
+    "originalSha256": "e4af6db6ea4bcdebcf0e162745cc1e31dfe816db3d4b116e0af6b92ceb117bd4",
+    "artifactSha256": "d2d37232b8dc5a910a25d58f05d1d84aabca679bb5594b05374b73aec171e6e7"
+  },
+  "Runs/editor-weight-r2/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-weight-r2/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-weight-r2/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-weight-r2/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2316,
+    "originalSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4",
+    "artifactSha256": "b77864f32a6c22674df2ae3bd354ae02c962b41ffcaff1cd07e679a420a0c0e4"
+  },
+  "Runs/editor-weight-r2/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-weight-r2/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-weight-r2/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/Human006Bootstrap.cs",
+    "originalBytes": 16098,
+    "originalSha256": "7ca35d50ddddfaeef78df5984db0a5e615fc43515804dee9638ff3899498b320",
+    "artifactSha256": "7ca35d50ddddfaeef78df5984db0a5e615fc43515804dee9638ff3899498b320"
+  },
+  "Runs/editor-weight-r2/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-weight-r2/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-weight-r2/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-weight-r2/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/PosturalBalanceController.cs",
+    "originalBytes": 12925,
+    "originalSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21",
+    "artifactSha256": "27fa17972553f0c82ea35522c0d4bc657526d1c1496aa1413bfceff3a864ac21"
+  },
+  "Runs/editor-weight-r2/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/StandingChecks.cs",
+    "originalBytes": 7816,
+    "originalSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955",
+    "artifactSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955"
+  },
+  "Runs/editor-weight-r2/Source/WeightTransferChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r2/Source/WeightTransferChecks.cs",
+    "originalBytes": 6670,
+    "originalSha256": "84c246201ccbb68f32dafb61fa83b69e49a67fdd1506d9449a73798e1015caf8",
+    "artifactSha256": "84c246201ccbb68f32dafb61fa83b69e49a67fdd1506d9449a73798e1015caf8"
+  },
+  "Runs/editor-weight-r3/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e",
+    "artifactSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e"
+  },
+  "Runs/editor-weight-r3/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-weight-r3/H6-008-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/H6-008-editor.json",
+    "originalBytes": 3872513,
+    "originalSha256": "c02318d8b94a3d2488b535b6bc725a80ecebdd145358ecea40123b4141b2f3fa",
+    "artifactSha256": "896aac431c21a460f41efa0d59378ffa8a40903f2eea2fa302022de866b35760"
+  },
+  "Runs/editor-weight-r3/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-weight-r3/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-weight-r3/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-weight-r3/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2818,
+    "originalSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1",
+    "artifactSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1"
+  },
+  "Runs/editor-weight-r3/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-weight-r3/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-weight-r3/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/Human006Bootstrap.cs",
+    "originalBytes": 16121,
+    "originalSha256": "6ef01fe6d0bfccdf969a4d3dc0850bbd082962fb32ca6e08e52b7bd3b505a797",
+    "artifactSha256": "6ef01fe6d0bfccdf969a4d3dc0850bbd082962fb32ca6e08e52b7bd3b505a797"
+  },
+  "Runs/editor-weight-r3/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-weight-r3/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-weight-r3/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-weight-r3/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/PosturalBalanceController.cs",
+    "originalBytes": 14070,
+    "originalSha256": "3e37d0cd629691a89893b297b3602a5cfd0f6485ea87bec78e3657c59215846c",
+    "artifactSha256": "3e37d0cd629691a89893b297b3602a5cfd0f6485ea87bec78e3657c59215846c"
+  },
+  "Runs/editor-weight-r3/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/StandingChecks.cs",
+    "originalBytes": 7816,
+    "originalSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955",
+    "artifactSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955"
+  },
+  "Runs/editor-weight-r3/Source/WeightTransferChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r3/Source/WeightTransferChecks.cs",
+    "originalBytes": 6859,
+    "originalSha256": "83ee0e56ef0516ca6580a2681602f799fe7d3a2bb4816e7a74d886cd94947606",
+    "artifactSha256": "83ee0e56ef0516ca6580a2681602f799fe7d3a2bb4816e7a74d886cd94947606"
+  },
+  "Runs/editor-weight-r4/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e",
+    "artifactSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e"
+  },
+  "Runs/editor-weight-r4/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-weight-r4/H6-008-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/H6-008-editor.json",
+    "originalBytes": 2537132,
+    "originalSha256": "0ac6674ca68618ec6f51ebb96dc0b87b81a494328ddc104073660239fac7c859",
+    "artifactSha256": "e25393cdf2b12e524009ca13fc52d248fe959ff2178e684067662bf94e5e6b26"
+  },
+  "Runs/editor-weight-r4/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-weight-r4/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-weight-r4/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-weight-r4/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2818,
+    "originalSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1",
+    "artifactSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1"
+  },
+  "Runs/editor-weight-r4/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-weight-r4/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-weight-r4/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/Human006Bootstrap.cs",
+    "originalBytes": 16142,
+    "originalSha256": "f18cfc4a054bb17a117c71313dda67b562e57aa2fa3c63e9badf79bcd17f8d99",
+    "artifactSha256": "f18cfc4a054bb17a117c71313dda67b562e57aa2fa3c63e9badf79bcd17f8d99"
+  },
+  "Runs/editor-weight-r4/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-weight-r4/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-weight-r4/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-weight-r4/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/PosturalBalanceController.cs",
+    "originalBytes": 15318,
+    "originalSha256": "4f73453cc25fa545ede125a5b37ca2ae6b289060055ae65392c905513529fd2e",
+    "artifactSha256": "4f73453cc25fa545ede125a5b37ca2ae6b289060055ae65392c905513529fd2e"
+  },
+  "Runs/editor-weight-r4/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/StandingChecks.cs",
+    "originalBytes": 7816,
+    "originalSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955",
+    "artifactSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955"
+  },
+  "Runs/editor-weight-r4/Source/WeightTransferChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r4/Source/WeightTransferChecks.cs",
+    "originalBytes": 7007,
+    "originalSha256": "a67172d7cdeacf5da8dc3e28e85c764cf05ccf16e452dbfc277a6ee5f2c72411",
+    "artifactSha256": "a67172d7cdeacf5da8dc3e28e85c764cf05ccf16e452dbfc277a6ee5f2c72411"
+  },
+  "Runs/editor-weight-r5/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e",
+    "artifactSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e"
+  },
+  "Runs/editor-weight-r5/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-weight-r5/H6-008-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/H6-008-editor.json",
+    "originalBytes": 4613840,
+    "originalSha256": "15639ad0c09aa5f888dd897b65259e043b04ebc1ca587c073b0a58ad1cb23a5b",
+    "artifactSha256": "183a44936e63fc27049f250c84e2d8b3c0114e9031497ec848c2a4a75f64b616"
+  },
+  "Runs/editor-weight-r5/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-weight-r5/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-weight-r5/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-weight-r5/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2818,
+    "originalSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1",
+    "artifactSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1"
+  },
+  "Runs/editor-weight-r5/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-weight-r5/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-weight-r5/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/Human006Bootstrap.cs",
+    "originalBytes": 16534,
+    "originalSha256": "a6becb7b2f0e32322bcb9b1229e2145ffe1a586604163cff928bd0435727df82",
+    "artifactSha256": "a6becb7b2f0e32322bcb9b1229e2145ffe1a586604163cff928bd0435727df82"
+  },
+  "Runs/editor-weight-r5/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-weight-r5/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-weight-r5/Source/ModeTransitionChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/ModeTransitionChecks.cs",
+    "originalBytes": 6635,
+    "originalSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908",
+    "artifactSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908"
+  },
+  "Runs/editor-weight-r5/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-weight-r5/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/PosturalBalanceController.cs",
+    "originalBytes": 15318,
+    "originalSha256": "4f73453cc25fa545ede125a5b37ca2ae6b289060055ae65392c905513529fd2e",
+    "artifactSha256": "4f73453cc25fa545ede125a5b37ca2ae6b289060055ae65392c905513529fd2e"
+  },
+  "Runs/editor-weight-r5/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/StandingChecks.cs",
+    "originalBytes": 7816,
+    "originalSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955",
+    "artifactSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955"
+  },
+  "Runs/editor-weight-r5/Source/WeightTransferChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r5/Source/WeightTransferChecks.cs",
+    "originalBytes": 7205,
+    "originalSha256": "6c9493b464484f530cae72bac951f29ec840411500df9319bbdf959da2d43f83",
+    "artifactSha256": "6c9493b464484f530cae72bac951f29ec840411500df9319bbdf959da2d43f83"
+  },
+  "Runs/editor-weight-r6/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e",
+    "artifactSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e"
+  },
+  "Runs/editor-weight-r6/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-weight-r6/H6-008-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/H6-008-editor.json",
+    "originalBytes": 3232903,
+    "originalSha256": "4ca0fe67bb2d16fb253a7dffd31801d1caf118da4f8e3e6a33b7429e692b03b4",
+    "artifactSha256": "38b1189dae6ddf1bbdcd10e56e1ec42738f4597aef0306fed5bef2a5828d4803"
+  },
+  "Runs/editor-weight-r6/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-weight-r6/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-weight-r6/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-weight-r6/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2818,
+    "originalSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1",
+    "artifactSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1"
+  },
+  "Runs/editor-weight-r6/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-weight-r6/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-weight-r6/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/Human006Bootstrap.cs",
+    "originalBytes": 16556,
+    "originalSha256": "7718c758a08624ecc6ef432d39e8588c5509888549e53900a092cd241af33949",
+    "artifactSha256": "7718c758a08624ecc6ef432d39e8588c5509888549e53900a092cd241af33949"
+  },
+  "Runs/editor-weight-r6/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-weight-r6/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-weight-r6/Source/ModeTransitionChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/ModeTransitionChecks.cs",
+    "originalBytes": 6635,
+    "originalSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908",
+    "artifactSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908"
+  },
+  "Runs/editor-weight-r6/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-weight-r6/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/PosturalBalanceController.cs",
+    "originalBytes": 16193,
+    "originalSha256": "9c59d28f32eee6f8827ac4a46246ffa6b91e8a549d49493fef447cbab44446d1",
+    "artifactSha256": "9c59d28f32eee6f8827ac4a46246ffa6b91e8a549d49493fef447cbab44446d1"
+  },
+  "Runs/editor-weight-r6/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/StandingChecks.cs",
+    "originalBytes": 7816,
+    "originalSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955",
+    "artifactSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955"
+  },
+  "Runs/editor-weight-r6/Source/WeightTransferChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r6/Source/WeightTransferChecks.cs",
+    "originalBytes": 7529,
+    "originalSha256": "b38f27ec217441a6e5c7a827734415bd3b23e0652b37089d3334a3e11dbeb6a0",
+    "artifactSha256": "b38f27ec217441a6e5c7a827734415bd3b23e0652b37089d3334a3e11dbeb6a0"
+  },
+  "Runs/editor-weight-r7/gate.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/gate.json",
+    "originalBytes": 13,
+    "originalSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e",
+    "artifactSha256": "41860f285948a7e820605baccb0ad7be10d1919dfcd55045251915c2314afd8e"
+  },
+  "Runs/editor-weight-r7/H6-001-editor.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/H6-001-editor.json",
+    "originalBytes": 606,
+    "originalSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992",
+    "artifactSha256": "c68d614e218fdaf7401d4fe7562bf0f9c9ff35039dce6d149a1e1c4d92980992"
+  },
+  "Runs/editor-weight-r7/H6-008-editor.json.gz": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/H6-008-editor.json",
+    "originalBytes": 8278437,
+    "originalSha256": "4e41490d5b03bfc43762ac7ad783a5880ad8c410d134fc7f3ff7dc5d638db3ae",
+    "artifactSha256": "d542f0e3e2256a7917e53d87d025e43605da0052ac6f82388536138006bac2e1"
+  },
+  "Runs/editor-weight-r7/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/editor-weight-r7/Source/ActivationDynamics.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/ActivationDynamics.cs",
+    "originalBytes": 608,
+    "originalSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e",
+    "artifactSha256": "004ee755bdf3df7421d540f2a4c7c09774e03e72a6f18ce6a1b4d55c1899e13e"
+  },
+  "Runs/editor-weight-r7/Source/ActuationChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/ActuationChecks.cs",
+    "originalBytes": 10556,
+    "originalSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a",
+    "artifactSha256": "885d302466d6f5fc9b14a4226cb597a1b81252e8e306cac3c4e1bc30f76dd47a"
+  },
+  "Runs/editor-weight-r7/Source/DelayedSensoryBuffer.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/DelayedSensoryBuffer.cs",
+    "originalBytes": 2818,
+    "originalSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1",
+    "artifactSha256": "1702ef3eee50723a16e1bfa7ff24cfeb10a4cd0e950cf91d46acd5c397b1a0b1"
+  },
+  "Runs/editor-weight-r7/Source/FloorContactChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/FloorContactChecks.cs",
+    "originalBytes": 6815,
+    "originalSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542",
+    "artifactSha256": "a785686a77a7478cd245dcfd683573a45f23774b92b7cf0ffd9cdc20319cd542"
+  },
+  "Runs/editor-weight-r7/Source/FloorContactSensor.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/FloorContactSensor.cs",
+    "originalBytes": 3768,
+    "originalSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4",
+    "artifactSha256": "ef4c132695ac67075cbf6c9c3a472f773e03ad7094b535a4533e16dddd7a15f4"
+  },
+  "Runs/editor-weight-r7/Source/Human006Bootstrap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/Human006Bootstrap.cs",
+    "originalBytes": 16578,
+    "originalSha256": "b490f6a7c76f0ba4074b6e9f8cb09572b2fdce710b3bf252c1588bf7bb45d802",
+    "artifactSha256": "b490f6a7c76f0ba4074b6e9f8cb09572b2fdce710b3bf252c1588bf7bb45d802"
+  },
+  "Runs/editor-weight-r7/Source/Human006ContactTap.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/Human006ContactTap.cs",
+    "originalBytes": 454,
+    "originalSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d",
+    "artifactSha256": "e55643bb9e957a571edad263d00c4a3033ef3be6308b3d1eadd8123601104b8d"
+  },
+  "Runs/editor-weight-r7/Source/Human006TelemetryRecorder.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/Human006TelemetryRecorder.cs",
+    "originalBytes": 10098,
+    "originalSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44",
+    "artifactSha256": "d860e658c0e3f14e24a0ea2f038089dde1ecdbe735d7de753a47600d33f8ac44"
+  },
+  "Runs/editor-weight-r7/Source/ModeTransitionChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/ModeTransitionChecks.cs",
+    "originalBytes": 6635,
+    "originalSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908",
+    "artifactSha256": "11e5a7a1ac5e8630d6ec3949522ad7bb474ee26e1e49d34d2e9bbad456b2f908"
+  },
+  "Runs/editor-weight-r7/Source/MuscleActuatorBank.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/MuscleActuatorBank.cs",
+    "originalBytes": 8360,
+    "originalSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3",
+    "artifactSha256": "7e0176b6320d49c1c175f086d3e596df468a85957d21d1c1c3a2e97e964b28b3"
+  },
+  "Runs/editor-weight-r7/Source/PosturalBalanceController.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/PosturalBalanceController.cs",
+    "originalBytes": 16341,
+    "originalSha256": "7c881be1e234f27c141b05cc8b4890cb426461bd181f630b7c8e46e0bbb52b89",
+    "artifactSha256": "7c881be1e234f27c141b05cc8b4890cb426461bd181f630b7c8e46e0bbb52b89"
+  },
+  "Runs/editor-weight-r7/Source/StandingChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/StandingChecks.cs",
+    "originalBytes": 7816,
+    "originalSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955",
+    "artifactSha256": "19883787492babd296dc2f6629487184279a9bc931b4c5a4365493211e78b955"
+  },
+  "Runs/editor-weight-r7/Source/WeightTransferChecks.cs": {
+    "originalPath": "Tools/HUMAN-006/Runs/editor-weight-r7/Source/WeightTransferChecks.cs",
+    "originalBytes": 9281,
+    "originalSha256": "b376711f9f4d0618e07c313d0ded9f09c86c415c2fa4031f423397735e50e801",
+    "artifactSha256": "b376711f9f4d0618e07c313d0ded9f09c86c415c2fa4031f423397735e50e801"
+  },
+  "Runs/pr17-repeat-reanalysis-r1/energy-windows.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/pr17-repeat-reanalysis-r1/energy-windows.json",
+    "originalBytes": 73815,
+    "originalSha256": "33ad606f1b4bcc4f7b74c318ebec876287916a2c3cfdb7343a8bf89ac85f775e",
+    "artifactSha256": "33ad606f1b4bcc4f7b74c318ebec876287916a2c3cfdb7343a8bf89ac85f775e"
+  },
+  "Runs/VERIFICATION.json": {
+    "originalPath": "Tools/HUMAN-006/Runs/VERIFICATION.json",
+    "originalBytes": 18592,
+    "originalSha256": "c372d5598c1eddd18059331bce973778d241e27fdf13e4c7004aa69e7404b02f",
+    "artifactSha256": "c372d5598c1eddd18059331bce973778d241e27fdf13e4c7004aa69e7404b02f"
+  },
+  "Runs/web-baseline-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/web-baseline-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/web-modes-r1/PhysicsManager-at-launch.asset": {
+    "originalPath": "Tools/HUMAN-006/Runs/web-modes-r1/PhysicsManager-at-launch.asset",
+    "originalBytes": 1300,
+    "originalSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2",
+    "artifactSha256": "276bb84b286ec19b3cca8a083a5ee2b1ef47d721d83824c8d7642146782097a2"
+  },
+  "Runs/web-modes-r1/SceneAtBuild.unity": {
+    "originalPath": "Tools/HUMAN-006/Runs/web-modes-r1/SceneAtBuild.unity",
+    "originalBytes": 17360,
+    "originalSha256": "192ce7c2342a478a0d0954d901935a4badab1fc7d35c77640d7240b55d171768",
+    "artifactSha256": "192ce7c2342a478a0d0954d901935a4badab1fc7d35c77640d7240b55d171768"
+  }
+}

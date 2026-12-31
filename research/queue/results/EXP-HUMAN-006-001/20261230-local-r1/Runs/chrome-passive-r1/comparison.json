@@ -1,0 +1,212 @@
+{
+  "cases": {
+    "ankle": {
+      "sameArticulationMetadata": true,
+      "frames": 559,
+      "grip": "foot_R",
+      "sameGrip": true,
+      "sameQFrames": 1,
+      "maxCoMPathDistanceM": 0.25641212698290194,
+      "previousGlobalIterations": [
+        12,
+        4
+      ],
+      "h6GlobalIterations": [
+        24,
+        12
+      ],
+      "previousLinkIterations": [
+        [
+          12,
+          4
+        ]
+      ],
+      "h6LinkIterations": [
+        [
+          24,
+          12
+        ]
+      ],
+      "previous": {
+        "lastForceTick": 258,
+        "maxReleaseKTick": 311,
+        "maxAdditionTick": 268,
+        "max16msMechanicalGainJ": 0.6813810946240437,
+        "max16msResidualAtAdditionTickJ": 0.6796654775001643,
+        "settledCOMSpeedMps": 0.00518013283039907
+      },
+      "h6": {
+        "lastForceTick": 258,
+        "maxReleaseKTick": 309,
+        "maxAdditionTick": 498,
+        "max16msMechanicalGainJ": -0.012249477227641137,
+        "max16msResidualAtAdditionTickJ": 0.013342523257219066,
+        "settledCOMSpeedMps": 0.11678493501172736
+      },
+      "browserErrors": []
+    },
+    "ankle-fold": {
+      "sameArticulationMetadata": true,
+      "frames": 609,
+      "grip": "foot_R",
+      "sameGrip": true,
+      "sameQFrames": 1,
+      "maxCoMPathDistanceM": 0.15115877883125842,
+      "previousGlobalIterations": [
+        12,
+        4
+      ],
+      "h6GlobalIterations": [
+        24,
+        12
+      ],
+      "previousLinkIterations": [
+        [
+          12,
+          4
+        ]
+      ],
+      "h6LinkIterations": [
+        [
+          24,
+          12
+        ]
+      ],
+      "previous": {
+        "lastForceTick": 308,
+        "maxReleaseKTick": 322,
+        "maxAdditionTick": 328,
+        "max16msMechanicalGainJ": 0.1484319593448049,
+        "max16msResidualAtAdditionTickJ": -0.4946963647418689,
+        "settledCOMSpeedMps": 0.006984847485390777
+      },
+      "h6": {
+        "lastForceTick": 308,
+        "maxReleaseKTick": 330,
+        "maxAdditionTick": 433,
+        "max16msMechanicalGainJ": 0.3647229768119189,
+        "max16msResidualAtAdditionTickJ": 0.4501387812246336,
+        "settledCOMSpeedMps": 0.04018484507394766
+      },
+      "browserErrors": []
+    },
+    "wrist-fold": {
+      "sameArticulationMetadata": true,
+      "frames": 609,
+      "grip": "hand_L",
+      "sameGrip": true,
+      "sameQFrames": 1,
+      "maxCoMPathDistanceM": 0.0475946892000485,
+      "previousGlobalIterations": [
+        12,
+        4
+      ],
+      "h6GlobalIterations": [
+        24,
+        12
+      ],
+      "previousLinkIterations": [
+        [
+          12,
+          4
+        ]
+      ],
+      "h6LinkIterations": [
+        [
+          24,
+          12
+        ]
+      ],
+      "previous": {
+        "lastForceTick": 308,
+        "maxReleaseKTick": 349,
+        "maxAdditionTick": 416,
+        "max16msMechanicalGainJ": 0.034006623787206536,
+        "max16msResidualAtAdditionTickJ": 0.16890069393595614,
+        "settledCOMSpeedMps": 0.016614328964366015
+      },
+      "h6": {
+        "lastForceTick": 308,
+        "maxReleaseKTick": 350,
+        "maxAdditionTick": 402,
+        "max16msMechanicalGainJ": 0.0038295056112644943,
+        "max16msResidualAtAdditionTickJ": 0.015896045925323288,
+        "settledCOMSpeedMps": 0.0011833772606532446
+      },
+      "browserErrors": []
+    },
+    "torso": {
+      "sameArticulationMetadata": true,
+      "frames": 559,
+      "grip": "middle_trunk",
+      "sameGrip": true,
+      "sameQFrames": 1,
+      "maxCoMPathDistanceM": 0.05144252744781457,
+      "previousGlobalIterations": [
+        12,
+        4
+      ],
+      "h6GlobalIterations": [
+        24,
+        12
+      ],
+      "previousLinkIterations": [
+        [
+          12,
+          4
+        ]
+      ],
+      "h6LinkIterations": [
+        [
+          24,
+          12
+        ]
+      ],
+      "previous": {
+        "lastForceTick": 258,
+        "maxReleaseKTick": 347,
+        "maxAdditionTick": 402,
+        "max16msMechanicalGainJ": 0.0026881540627243794,
+        "max16msResidualAtAdditionTickJ": 0.009560669103345246,
+        "settledCOMSpeedMps": 0.0009513515047574452
+      },
+      "h6": {
+        "lastForceTick": 258,
+        "maxReleaseKTick": 347,
+        "maxAdditionTick": 407,
+        "max16msMechanicalGainJ": 0.002288549347724711,
+        "max16msResidualAtAdditionTickJ": 0.0063187934316066684,
+        "settledCOMSpeedMps": 0.00030346865078961674
+      },
+      "browserErrors": []
+    }
+  },
+  "ui": {
+    "targets": [
+      {
+        "joint": "hand_L",
+        "held": "hand_L",
+        "feedbackMs": 12.62039999999979
+      },
+      {
+        "joint": "foot_R",
+        "held": "foot_R",
+        "feedbackMs": 8.602999999995518
+      },
+      {
+        "joint": "upper_trunk",
+        "held": "middle_trunk",
+        "feedbackMs": 8.485100000005332
+      }
+    ],
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) 860M Graphics (0x00001114) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "chrome": "159.0.8154.113",
+    "fps": 59.99948608577228,
+    "p95Ms": 16.800000000000182,
+    "drawMedian": 11,
+    "unityAllocated": 27301550,
+    "unityReserved": 74317824,
+    "jsHeap": 47928093,
+    "errors": []
+  }
+}

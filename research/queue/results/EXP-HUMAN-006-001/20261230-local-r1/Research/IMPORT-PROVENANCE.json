@@ -1,0 +1,101 @@
+{
+  "ref": "origin/main",
+  "commit": "4f1b8e57bbda48d7bb1b26e919092155889c2f56",
+  "files": {
+    "research/EXPERIMENT-EXCHANGE.md": {
+      "bytes": 3657,
+      "sha256": "2158487ef6af2742917584947f97ebdca991300edf946fffefddc05afdea8d8e",
+      "gitBlob": "d95e59442739ca06df2ce1997b29456f3c2a39ac"
+    },
+    "research/HUMAN-006/HUMAN-006-CONTROL-ARCHITECTURE.md": {
+      "bytes": 10349,
+      "sha256": "3d4bd08314e9232e1c5089638864e6e92a2dfbcb29436043108f402456dc175e",
+      "gitBlob": "b6a45355e100cf0ba9d857a7993dc522c8321869"
+    },
+    "research/HUMAN-006/HUMAN-006-EVIDENCE-LEDGER.json": {
+      "bytes": 4354,
+      "sha256": "8bb4222ac522478807375f91f594e2027869fe0ae2132dcaa1848f10a963ee28",
+      "gitBlob": "35c55a3b1cc1f72b5098d0488a48fab73932dc38"
+    },
+    "research/HUMAN-006/HUMAN-006-EXECUTIVE-REPORT.md": {
+      "bytes": 4913,
+      "sha256": "77cefa40c2d9c352b18ca0bea306f59235acb3d01c3bd3f2ba54409143ee6655",
+      "gitBlob": "e584375b608e69ec8b621ab5a75c5a7f8f3d7b8f"
+    },
+    "research/HUMAN-006/HUMAN-006-EXPERIMENTS.json": {
+      "bytes": 11923,
+      "sha256": "9862b999f1ad9f421e168e41d491721924cb6485593b3efac32f6d98ddc54c33",
+      "gitBlob": "d9e9f34c027f74363edd291ec82de371504f328a"
+    },
+    "research/HUMAN-006/HUMAN-006-PARAMETERS.csv": {
+      "bytes": 5764,
+      "sha256": "10c1db269d522807af2eb3950c5cac9847a19d329fd43565fd267a43292e0b01",
+      "gitBlob": "a35732754b704806b8dd953e71d7c9a85786e693"
+    },
+    "research/HUMAN-006/HUMAN-006-REFERENCES.md": {
+      "bytes": 7426,
+      "sha256": "650d3dcfff824e273f2a1664f2b8d91dc922460a192620dd2773c168e43ad7b5",
+      "gitBlob": "d6ff6752367cf9737ca52e1edbd9695475749408"
+    },
+    "research/HUMAN-006/HUMAN-006-RESEARCH.md": {
+      "bytes": 12474,
+      "sha256": "c29f4c435efcf84493c717c6409b06ddb0fc38b828cd186e4328acf3dc127073",
+      "gitBlob": "29eb5ddb9493ea72ec212b650b0d9a3b24d2c3bd"
+    },
+    "research/HUMAN-006/HUMAN-006-RUNPOD-FEASIBILITY.md": {
+      "bytes": 4748,
+      "sha256": "76e3b0de1b798744b6557f3f9074776936339c83c0afb400fb4c0afacaa504fd",
+      "gitBlob": "e25426edd9a999ef903fb067685758ebb388c447"
+    },
+    "research/HUMAN-006/HUMAN-006-SPEC.json": {
+      "bytes": 6778,
+      "sha256": "5e79f76ce23a57a5d2b45b06bd934df881e8f5285f28e92c5b9d15d17e4017eb",
+      "gitBlob": "b39015fd3fbb5c336b1e45faa84879009cb4e3c0"
+    },
+    "research/HUMAN-006/HUMAN-006-UNITY-INTEGRATION.md": {
+      "bytes": 4977,
+      "sha256": "5a6824f55c882aa7472bb59d03cb02aa90fc1691abd0118a13a32371c234aa94",
+      "gitBlob": "3f8bbaf68b7b8792971bd3e4802ebbdf750e6f24"
+    },
+    "research/HUMAN-006/HUMAN-006-VALIDATION-RESULTS.json": {
+      "bytes": 5106,
+      "sha256": "d9ff0ead9df6ed3be9b491b7be92d6581b7da8d522bcb3660d564778538875d8",
+      "gitBlob": "8fddd7fff01d38eadee8fa30539c12d90092dad2"
+    },
+    "research/HUMAN-006/HUMAN-006-VALIDATION.py": {
+      "bytes": 16805,
+      "sha256": "20043b789d24bb462f877979efe8ad203274c50aceccc2aa1eb986f0bb1c7528",
+      "gitBlob": "4f72bc1012938db44753d622d14cb555d138e9c8"
+    },
+    "research/evidence/HUMAN-005-FINAL/20261230-r1/source/Assets/HUMAN-005/Human005Profile.json": {
+      "bytes": 2866,
+      "sha256": "689f769427096c265c984043f9d30b5e634cb3a32bf670c5ffff23e25728164e",
+      "gitBlob": "a5ed62858586d4e3e261d1b968b9cf03be3f9645"
+    },
+    "research/evidence/HUMAN-005-FINAL/20261230-r1/source/Assets/RagdollsV1/Reference/human001_reconciled_1750mm.xml": {
+      "bytes": 9069,
+      "sha256": "800572875547d3a69290ef7457a7a5953cdcbd47c87315b24538c50610237033",
+      "gitBlob": "a77d2d9aae6574ad7cac659b62cf7e54cea58943"
+    },
+    "research/queue/EXPERIMENT-QUEUE.json": {
+      "bytes": 6730,
+      "sha256": "4e5da6034d1008e511ef5815b5e84f724b595a1714533268a435ae240a2c24d6",
+      "gitBlob": "d254e486ff10457f4483ff35483e7828007f0bf2"
+    },
+    "research/queue/requests/EXP-HUMAN-006-001.json": {
+      "bytes": 2160,
+      "sha256": "b248b241342255640e4c055746d87b389954a6cb7b74bd11ac98e8c11cb90da3",
+      "gitBlob": "38b490bbd17549b53ca8c7f6029ba6a2e9b61c78"
+    },
+    "research/queue/reviews/PR17-INDEPENDENT-REVIEW.json": {
+      "bytes": 3400,
+      "sha256": "35f850af5755c98a54775ca8ee062a55f4429232ab814d10e60d937b41b8e4fc",
+      "gitBlob": "51ca98e25b165ae452e6e68477bba951a4fcc956"
+    },
+    "research/queue/reviews/PR17-INDEPENDENT-REVIEW.md": {
+      "bytes": 7198,
+      "sha256": "c097af7844cd16f5e4c54f4a7b2b3e80810fa6c7320b3ed12c95db2caee7ee94",
+      "gitBlob": "72229f1914cb0dd011f25e4e5aff0cb11e67b953"
+    }
+  }
+}

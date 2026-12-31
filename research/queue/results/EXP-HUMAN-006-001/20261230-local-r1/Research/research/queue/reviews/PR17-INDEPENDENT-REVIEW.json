@@ -1,0 +1,66 @@
+{
+  "schema": "genesis.pr_independent_review.v1",
+  "pr": 17,
+  "program": "HUMAN-005-FINAL",
+  "review_date": "2026-12-30",
+  "repository": "https://github.com/tc615guy/Genesis-Physics-Research",
+  "pinned_commit": "a56d4e7a09fe1bf1db4aa80c29b46207762fbab5",
+  "cloud_spend_usd": 0.0,
+  "archived_builds_untouched": true,
+  "original_thresholds_preserved": true,
+  "evidence_integrity": {
+    "local_dir": "research/evidence/HUMAN-005-FINAL/20261230-r1",
+    "total_blobs_in_pr": 354,
+    "core_files_retrieved": 190,
+    "manifest_entries": 353,
+    "manifest_verified": 189,
+    "mismatches": 0,
+    "excluded_large_media_or_gz": 164
+  },
+  "verdict": "CONDITIONAL_GO_FOR_HUMAN006_DESIGN_AND_CPU_PROTOTYPING",
+  "baseline_fully_validated": false,
+  "selected_baseline": {
+    "variant": "PGS F @ 120 Hz",
+    "stature_m": 1.750,
+    "mass_kg": 75.0,
+    "segments": 16,
+    "rotational_coordinates": 37,
+    "solver": "Projected Gauss-Seidel (PGS, m_SolverType=0)",
+    "dynamics_manager_default_solver": "TGS (m_SolverType=1, overridden by build script)",
+    "solver_iterations": 24,
+    "solver_velocity_iterations": 12,
+    "per_link_max_depenetration_m_s": 1.0,
+    "collision_mode": "Discrete",
+    "grab_integrator": "Backward Euler implicit (kp=3600, kd=155, cap=1500 N)",
+    "self_contact_enabled": true,
+    "chrome_webgl_120hz": {"mean_fps": 59.91, "p95_frame_ms": 16.8, "draw_calls": 11, "unity_alloc_mb": 27.3, "unity_reserved_mb": 74.3, "js_heap_mb": 47.5, "median_hold_ms": 17.5, "median_reset_ms": 82.0, "console_errors": 0}
+  },
+  "key_metrics": {
+    "pgs_f_120hz_single_E16_J": {"ankle": 0.68, "ankle_fold": 0.15, "torso": 0.00, "wrist_fold": 0.03},
+    "pgs_f_120hz_repeat_E16_J": {"ankle": 9.57, "torso": 10.12, "wrist": 3.96},
+    "pgs_f_120hz_repeat_max_dK_unassigned_J": {"ankle": -0.53, "torso": -0.39, "wrist": -0.39},
+    "pgs_f_higher_rate_regressions_unassigned_J": {"F-torso-240": 187.37, "F-torso-480": 165.01, "F-wrist-repeat-480": 399.52},
+    "pgs_d_ccd_480hz_ankle_fold_E16_J": 2039.91,
+    "tgs_baseline_wrist_fold_120hz_E16_J": 7097.27,
+    "tgs_max_penetration_mm": 74.5,
+    "isolated_grab_1d_120hz": {"explicit_max_J": 338.12, "implicit_max_J": 0.72, "implicit_final_J": 0.0}
+  },
+  "blocker_classification": {
+    "blocking_gates_for_human006_runtime": [
+      "Active-impact PGS @ 120 Hz energy-residual envelope (240/480 Hz regressions prove PGS is not unconditionally stable)",
+      "Verified floor-only foot contact, 4-corner sole clearance, GRF, and COP sensors separated from self-contact",
+      "Explicit PGS solver assertion (m_SolverType=0) in HUMAN-006 Unity build script"
+    ],
+    "conditional_instrumentation": [
+      "Log maxAdditionTick separately from maxPostReleaseStep(dK) to audit the 9.57-10.12 J 16.7 ms repeat windows",
+      "Substep or midpoint-evaluate passive elastic torques during rapid active joint motion"
+    ],
+    "non_blocking_separate_tracks": [
+      "Full-body wrist suspension (unverified at 120 Hz; non-blocking for balance/stepping)",
+      "H3Lab.SpringPatch deformation-range exception (cosmetic one-way mesh; clamp defensively)",
+      "Raycast pick ambiguity between adjacent links (forearm_L/hand_L, upper_trunk/middle_trunk)",
+      "kneeDamping=1.0 empirical cohort validation and Silder 2007 extrapolation beyond hip=45 deg",
+      "Unity 6 native per-stop joint-limit impulse API omission"
+    ]
+  }
+}

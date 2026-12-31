@@ -1,0 +1,21 @@
+{
+    "id": "H6-001",
+    "failure": "",
+    "platform": "WindowsEditor",
+    "unity": "6000.7.1f1",
+    "solverEvidence": "Live Editor PhysicsManager serialized m_SolverType",
+    "baselineTrace": "17e7b195f188a500e44070df123a0085aa21d562977c40cc54297f5f225cb97a",
+    "passed": true,
+    "selfContactEnabled": true,
+    "directParentContactsFiltered": true,
+    "solver": 0,
+    "segments": 16,
+    "coordinates": 37,
+    "motors": 37,
+    "positionIterations": 24,
+    "velocityIterations": 12,
+    "dt": 0.008333333767950535,
+    "massKg": 75.0,
+    "statureM": 1.75,
+    "maxDepenetrationSpeed": 1.0
+}

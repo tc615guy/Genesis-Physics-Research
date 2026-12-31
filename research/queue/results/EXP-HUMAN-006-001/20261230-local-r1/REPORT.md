@@ -1,0 +1,75 @@
+# EXP-HUMAN-006-001 execution
+
+## Original inputs and isolated launch
+
+The import is pinned to `4f1b8e57bbda48d7bb1b26e919092155889c2f56` from Genesis Physics Research. It contains 19 original blobs covering HUMAN-006, the PR #17 independent review, queue, experiment request, exchange protocol and the PR #17 baseline XML/profile. [Import provenance](Research/IMPORT-PROVENANCE.json) records the Git blob, byte count and SHA-256 of each file. The source anatomy and passive profile in Unity match the PR #17 blobs byte-for-byte. The imported CPU validation script was rerun to a separate output path. Its 60-second result is a sagittal 1D computation.
+
+[HUMAN-006 Unity scene](../../Assets/HUMAN-006/Scenes/Human006ActiveLab.unity) is separate from PR #17. The launch wrapper sets `m_SolverType: 0` before starting Unity, captures the effective launch asset, and restores the shared project files after the Unity process exits. Unity 6000.7 exposes the solver selection in PhysicsManager. The Editor reads the serialized setting directly and blocks simulation on a mismatch. The player verifies a build stamp written only after the builder checks PhysicsManager. Its runtime checks cover the live 120 Hz timestep, 24/12 iterations, 1 m/s per-link penetration recovery limit, discrete collision detection, and self-contact arrangement. The player API does not expose the solver type for a second runtime read. [Unity Physics settings and solver controls](https://docs.unity.com/en-us/engine/6000.7/manual/unity-editor/editor-settings-reference/comp-manager-group/class-physics-manager) · [Unity Physics runtime API](https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/physics)
+
+[H6-001 PGS startup](Runs/editor-baseline-r1/H6-001-editor.json) passed with 16 segments, 37 coordinates, 37 XML motors, 75 kg and 1.750 m stature. All corrected axes, inertia tensors, drives and anatomical limits matched the reference. A separate [TGS negative launch](Runs/editor-negative-tgs-r1/H6-001-editor.json) rejected physics before body verification.
+
+## Passive equivalence and Chrome
+
+The four matched hardware Chrome gestures used the old implicit grab and captured the same pick, timestep, frame count and physical link metadata. The raw PR #17 captures exposed a configuration discrepancy. They record 12 position and 4 velocity iterations for both the project defaults and each link. HUMAN-006 explicitly requires and uses 24/12 in both places. The maximum measured paired COM-path difference was 0.256 m in the single gestures and 1.390 m in the repeated series. Anatomy equivalence passed. Exact passive motion equivalence and the H6-015 passive-regression criterion remain unverified. The experiment kept the original archive and the new 24/12 requirement.
+
+The passive preview averaged **60.00 FPS** at **16.8 ms p95**, 11 median draw calls and 74.3 MB Unity reserved on hardware Chrome 159, ANGLE D3D11 and AMD Radeon 860M. Wrist, ankle and torso picks released and reset normally. The torso pick selected the nearer waist. The passive UI and the four single-gesture runs logged zero browser errors. [Chrome comparison](Runs/chrome-passive-r1/comparison.json) · [repeat comparison](Runs/chrome-passive-repeats-r1/comparison.json)
+
+Exact ticks were recovered for the three PR #17 repeat windows. The archived 10.12 J torso window at tick 778 is separate from its maximum single-step kinetic rise at tick 1116. It had zero measured grab work and a +16.74 J residual after the available contact-work estimates. The H6 24/12 comparison gave 11.43 J in the corresponding largest torso window with +10.48 J estimated residual, and 8.63 J in the largest wrist window with +10.12 J residual. These are passive impacts and do not pass the active-impact H6-011 test. [PR #17 exact-window reanalysis](Runs/pr17-repeat-reanalysis-r1/energy-windows.json)
+
+## Actuation and contact gates
+
+- **H6-002 passed in Unity Editor.** With the imported asymmetric equations, bounded activation reached 90% in 25.0 ms and decayed to 10% in 91.7 ms. The ratio was 3.667. The same C# source passed separately in a standalone model test.
+- **H6-003 isolated fixture passed.** The XML mapping enumerated all 37 anatomical torque caps, and the native hinge fixture tested both signed extremes per cap for 74 pulses. The eccentric shape peaked at 1.4, the concentric multiplier reached zero at −1, and maximum displacement-based work error was 0.01982 J. The initial two attempts exposed the extra base coordinates in Unity's native force cache and a bad fixed-base fixture buffer. Both failures are preserved. All six floating-base force slots are kept at zero in the body controller. This test does not imply independent certification of the coupled 37-axis standing body.
+- **H6-004 isolated fixture passed.** Equal agonist/antagonist excitation generated zero static torque at nominal angle. The measured bilateral ankle stiffness equivalents tracked 0, 116 and 290 N·m/rad at the pre-registered activation levels. These are the protocol's numerical settings rather than healthy-cohort measurements.
+- **H6-005 sensor fixtures passed.** Foot/foot and foot/shin proxy collisions each generated 110 same-body callbacks and zero floor points, zero floor flags, zero GRF and no valid COP. A known 75 kg bilateral load measured 735.4992 N vertically. The fixture verifies sensor isolation and known load. The live anatomical body's sustained standing GRF still depends on the standing gate.
+
+## Stance milestones
+
+The native mode experiments reset by constructing a fresh actor in the requested initial 2° lean and then letting it move only through contact, gravity, preserved passive mechanics and bounded internal torques. Mode changes preserve the current pose, velocity and activation; the fixture resets are separate initial conditions. The delayed sensory path uses 18 completed 120 Hz intervals. The controller measures the actual support polygon, XCoM, margin, per-side GRF and COP. The ledger records kinetic, gravitational and passive elastic storage, active and grab work, damping and elastic time-discretization terms, and contact work estimates and residual. Unity does not expose individual native stop work or all tangential work. The residual therefore remains explicit.
+
+Editor stance revisions changed one control mechanism at a time after the initial trial. The sequence added step-aware joint feedback (r2), upper-body tilt feedback (r3), restored static moment with a timestep/inertia stability bound (r4), distributed a hip roll response by measured foot load (r5), then fed COP error back into the ankle response (r6). Active fall time progressed from 1.62 s to 1.03, 1.96, 4.68 and 4.73 s in r1–r5. In r6 Passive collapsed at 0.433 s with zero actuator torque, Relaxed yielded at 3.258 s, and Active remained upright for the complete six-second differentiation trial. The peak Active torque in that test was 63.40 N·m and the largest penetration was 1.67 mm. H6-006 behavioral differentiation passed. Its separate energy diagnostic still recorded large residuals.
+
+The first independent H6-007 10-second attempt triggered the unassigned-work abort after 12 recorded ticks. The largest absolute two-tick residual was 10.57 J. The 30- and 60-second trials are conditional on the 10-second gate. No historic threshold was changed.
+
+[Actuation fixture results](Runs/editor-actuation-r3/) · [Floor fixture results](Runs/editor-contact-r2/) · [Mode differentiation](Runs/editor-stance-r6/) · [First quiet-standing failure](Runs/editor-quiet10-r1/)
+
+## Quiet-standing corrections and independent results
+
+The later variants averaged the contact-pressure input over the existing 150 ms sensory window and started the 2° body lean with both soles level at actor creation. Earlier tilted-sole trials are retained. One variant maintained a positive margin for 8.98 s before the work guard stopped it. At the abort, the left wrist's native velocity alternated between roughly −44 and +40 rad/s in successive 8.33 ms steps. Displacement-based wrist work grew to 4.86 J in a single step. The separate trapezoidal estimate stayed much smaller and is retained alongside the original ledger.
+
+An implicit force–velocity evaluation cured that low-inertia oscillation in the isolated wrist model. The first full-velocity implicit variant also weakened static load support in Unity and failed mode differentiation, so it was retained as a failed experiment. The selected variant treats the isometric moment separately and predicts only the velocity change from the force–velocity correction. It preserves the existing 10/40 ms activation model, the cap, the calibrated passive curve, inertia, anatomical geometry and joint limits. At the measured wrist inertia, the isolated explicit model amplified 0.000667 J to 0.40147 J. The corrected iteration kept its maximum at 0.000667 J. [Wrist and signed torque fixture](Runs/editor-actuation-r5/H6-003-editor.json)
+
+All three independent Unity H6-007 trials passed with PGS at 120 Hz. The actuator never applies root-slot force. Net floor reactions support the body.
+
+| Independent quiet stance | Completed samples | Minimum MoS | Maximum absolute two-tick residual | Maximum penetration | Mean GRF after 2 s |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 10 s | 1,202 | 0.10032 m | 0.49901 J | 1.106 mm | 736.99 N |
+| 30 s | 3,602 | 0.10032 m | 0.49901 J | 1.106 mm | 736.19 N |
+| 60 s | 7,202 | 0.10032 m | 0.49901 J | 1.106 mm | 736.26 N |
+
+The trials reached about 17.6° maximum trunk tilt and a 62.71 N·m maximum active joint torque. The positive support margin, energy and penetration gates passed. The visible tilt is a remaining posture-quality limitation. [10-second Editor run](Runs/editor-quiet10-r4/) · [30-second Editor run](Runs/editor-quiet30-r1/) · [60-second Editor run](Runs/editor-quiet60-r1/)
+
+## Weight transfer safety gate
+
+The first four-direction Unity run used a smooth three-second ramp, a three-second hold and an independent initial stance for each direction. Each trial was stopped by the energy guard. Maximum foot movement was 90–128 mm across the four trajectories, above the registered 20 mm limit. Maximum absolute work residuals were 11.81–27.49 J. The tests did not establish controlled 75% loading and a bilateral return. The subsequent higher-risk push and stepping stages remain gated on a validated transfer. [First weight-transfer evidence](Runs/editor-weight-r1/)
+
+The six-second ramp reached 78.4% left loading during its plateau and aborted during the return. A measured load-limited ankle-wrench variant and a hip/ankle angle-target variant also failed. The exact nominal 75% target reached 67.5% actual left loading and returned to 47.7% on the left in that direction. Changing the input target did not change the 75% acceptance requirement. All traces and applied commands are retained, including incomplete load and return windows.
+
+The measured-load hip variant reached 66.6% left loading with 12.4 mm of foot travel. The later closed-loop foot-load and COP target completed the left and posterior trajectories with 4.86 mm and 0.66 mm of maximum foot travel and 0.21 J and 0.43 J of peak work residual. Left loading reached 63.1% and returned to 57.7%. The right and anterior trajectories still hit energy aborts at 17.30 J and 20.94 J. None of the seven configurations satisfied the four-direction gate. This identifies an asymmetric contact and loading problem for the next controller revision. [Closed-loop follow-up](Runs/editor-weight-r7/)
+
+## State transitions and hardware WebGL
+
+The independent Unity transition fixture measured zero position, root orientation, joint angle, linear velocity, angular velocity and activation discontinuities at a mode switch. After 150 ms of deactivation the maximum remaining activation was 0.02924, exactly matching the analytical update from the body’s measured activation at the switch. The subject collapsed naturally after 0.708 s. A separate fresh supported pose reactivated through bounded torque after a state-preserving mode change. This does not establish a recovery from the floor. [H6-012 transition trace](Runs/editor-transition-r1/)
+
+Hardware Chrome reproduced the independently measured 10-, 30- and 60-second quiet-standing gates. The 60-second run measured a 0.10032 m minimum margin, 0.49901 J maximum two-tick residual and 1.106 mm maximum penetration. Mean rendering rates were 58.25, 58.82 and 59.19 FPS with 16.8 ms p95 at each duration. Exporting the long, full-resolution traces increased measured Unity reservation to 199.6 MB at 30 s and 367.5 MB at 60 s. This exceeds the 120 MB performance target for those instrumented captures and is reported separately from normal playback. [WebGL quiet traces](Runs/chrome-quiet-r1/)
+
+Normal three-mode playback measured **60.00 FPS**, **16.8 ms p95**, about **27.7 MB allocated** and **74.3 MB Unity reserved**. The nine continuous Chrome pointer interactions produced nine grabs and releases without a reset between them. Five picked the exact requested link. Two right-foot targets picked the left foot, the left-hand target picked the left forearm once, and the upper-trunk target picked the left upper arm once. Browser telemetry in this test was sampled and does not establish the per-tick H6-013 energy gate. The 1.00, 0.50, 0.25 and 0.00 activation controls produced mean agonist activation of 0.1220, 0.0637, 0.0332 and 0.0058 in successive samples. Camera orbit and zoom, pause, all three transport rates, replay and reset were exercised. The measured reset acknowledged in 71 ms. These tests logged zero Chrome errors. The full voluntary-arm and weight-transfer criterion of H6-014 is still open. [Three-mode capture](Runs/chrome-modes-r1/) · [Controls verification](Runs/chrome-controls-r1/controls.json)
+
+## Preview and gated work
+
+- [Open the isolated three-mode preview on the Unity workstation](http://127.0.0.1:8107/). Select **Active**, then **Reset** for an unsupported standing spawn. The normal mode buttons preserve the live pose.
+- H6-008 remains a blocking failure for the transfer, gentle perturbation and stepping sequence. H6-009 and H6-010 were left gated. The active high-torque push, drop and stomp audit in H6-011 was left gated as well. The actuator and floor-sensor work does not substitute for those trials.
+- H6-013 has real input data with four alternate picks and no continuously verified work envelope. H6-014 has a verified slider and an outstanding task-level motion check. H6-015 has normal hardware playback measurements and an outstanding passive trajectory-equivalence gate.
+- Invoke `Tools/HUMAN-006/run.ps1` for isolated Editor stages or `-Action Web -Interactive -BuildDir Builds/HUMAN006Modes` for the Chrome candidate. The launch wrapper restores the project setting bytes, and the configured WebGL scene at build time is recorded separately. Raw JSON is retained locally and archived losslessly for independent review.
+
+The new modes remain experimental. No production build or historical threshold was promoted. Cloud spend was $0.00.

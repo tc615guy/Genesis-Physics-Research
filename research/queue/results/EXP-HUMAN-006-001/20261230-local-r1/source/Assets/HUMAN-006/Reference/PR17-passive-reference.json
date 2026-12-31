@@ -1,0 +1,616 @@
+{
+  "trial": "PR #17 PGS F-ankle-120",
+  "rawTraceSha256": "17e7b195f188a500e44070df123a0085aa21d562977c40cc54297f5f225cb97a",
+  "anatomySha256": "800572875547d3a69290ef7457a7a5953cdcbd47c87315b24538c50610237033",
+  "profileSha256": "689f769427096c265c984043f9d30b5e634cb3a32bf670c5ffff23e25728164e",
+  "links": [
+    {
+      "name": "pelvis",
+      "start": 0,
+      "dofs": 0,
+      "mass": 8.3774995803833,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0.7071067690849304,
+        "w": 0.7071067690849304
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0.7071067690849304,
+        "w": 0.7071067690849304
+      },
+      "inertia": {
+        "x": 0.08111564069986343,
+        "y": 0.07389764487743378,
+        "z": 0.06511147320270538
+      },
+      "lowerRad": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "upperRad": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "name": "middle_trunk",
+      "start": 0,
+      "dofs": 3,
+      "mass": 12.2475004196167,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.12788312137126923,
+        "y": 0.1205621063709259,
+        "z": 0.08074519783258438
+      },
+      "lowerRad": {
+        "x": -0.9599310755729675,
+        "y": -0.5235987901687622,
+        "z": -0.7853981852531433
+      },
+      "upperRad": {
+        "x": 0.9599310755729675,
+        "y": 0.5235987901687622,
+        "z": 0.7853981852531433
+      }
+    },
+    {
+      "name": "upper_trunk",
+      "start": 3,
+      "dofs": 3,
+      "mass": 11.970000267028809,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.15868891775608063,
+        "y": 0.13454566895961761,
+        "z": 0.06371823698282242
+      },
+      "lowerRad": {
+        "x": -0.9599310755729675,
+        "y": -0.5235987901687622,
+        "z": -0.7853981852531433
+      },
+      "upperRad": {
+        "x": 0.9599310755729675,
+        "y": 0.5235987901687622,
+        "z": 0.7853981852531433
+      }
+    },
+    {
+      "name": "head_neck",
+      "start": 6,
+      "dofs": 3,
+      "mass": 5.204999923706055,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.027068233117461205,
+        "y": 0.020084252581000328,
+        "z": 0.02925470657646656
+      },
+      "lowerRad": {
+        "x": -0.9599310755729675,
+        "y": -0.5235987901687622,
+        "z": -0.7853981852531433
+      },
+      "upperRad": {
+        "x": 0.9599310755729675,
+        "y": 0.5235987901687622,
+        "z": 0.7853981852531433
+      }
+    },
+    {
+      "name": "upper_arm_L",
+      "start": 9,
+      "dofs": 3,
+      "mass": 2.0325000286102295,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.011681094765663147,
+        "y": 0.003590111853554845,
+        "z": 0.01040634885430336
+      },
+      "lowerRad": {
+        "x": -3.1415927410125732,
+        "y": -0.5235987901687622,
+        "z": -0.7853981852531433
+      },
+      "upperRad": {
+        "x": 1.0471975803375244,
+        "y": 0.5235987901687622,
+        "z": 0.7853981852531433
+      }
+    },
+    {
+      "name": "forearm_L",
+      "start": 12,
+      "dofs": 1,
+      "mass": 1.215000033378601,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.005971204023808241,
+        "y": 0.0011476632207632065,
+        "z": 0.005504722706973553
+      },
+      "lowerRad": {
+        "x": -2.5307273864746094,
+        "y": 0,
+        "z": 0
+      },
+      "upperRad": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "name": "hand_L",
+      "start": 13,
+      "dofs": 3,
+      "mass": 0.45750001072883606,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.001334465341642499,
+        "y": 0.0005440975073724985,
+        "z": 0.0008904771530069411
+      },
+      "lowerRad": {
+        "x": -0.9599310755729675,
+        "y": -0.5235987901687622,
+        "z": -0.7853981852531433
+      },
+      "upperRad": {
+        "x": 0.9599310755729675,
+        "y": 0.5235987901687622,
+        "z": 0.7853981852531433
+      }
+    },
+    {
+      "name": "upper_arm_R",
+      "start": 16,
+      "dofs": 3,
+      "mass": 2.0325000286102295,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.011681094765663147,
+        "y": 0.003590111853554845,
+        "z": 0.01040634885430336
+      },
+      "lowerRad": {
+        "x": -3.1415927410125732,
+        "y": -0.5235987901687622,
+        "z": -0.7853981852531433
+      },
+      "upperRad": {
+        "x": 1.0471975803375244,
+        "y": 0.5235987901687622,
+        "z": 0.7853981852531433
+      }
+    },
+    {
+      "name": "forearm_R",
+      "start": 19,
+      "dofs": 1,
+      "mass": 1.215000033378601,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.005971204023808241,
+        "y": 0.0011476632207632065,
+        "z": 0.005504722706973553
+      },
+      "lowerRad": {
+        "x": -2.5307273864746094,
+        "y": 0,
+        "z": 0
+      },
+      "upperRad": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "name": "hand_R",
+      "start": 20,
+      "dofs": 3,
+      "mass": 0.45750001072883606,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.001334465341642499,
+        "y": 0.0005440975073724985,
+        "z": 0.0008904771530069411
+      },
+      "lowerRad": {
+        "x": -0.9599310755729675,
+        "y": -0.5235987901687622,
+        "z": -0.7853981852531433
+      },
+      "upperRad": {
+        "x": 0.9599310755729675,
+        "y": 0.5235987901687622,
+        "z": 0.7853981852531433
+      }
+    },
+    {
+      "name": "thigh_L",
+      "start": 23,
+      "dofs": 3,
+      "mass": 10.619999885559082,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.1979759931564331,
+        "y": 0.04060627892613411,
+        "z": 0.1979759931564331
+      },
+      "lowerRad": {
+        "x": -2.094395160675049,
+        "y": -0.7853981852531433,
+        "z": -0.7853981852531433
+      },
+      "upperRad": {
+        "x": 0.5235987901687622,
+        "y": 0.7853981852531433,
+        "z": 0.5235987901687622
+      }
+    },
+    {
+      "name": "shank_L",
+      "start": 26,
+      "dofs": 1,
+      "mass": 3.247499942779541,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.03730373457074165,
+        "y": 0.006160347256809473,
+        "z": 0.03583233803510666
+      },
+      "lowerRad": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "upperRad": {
+        "x": 2.356194496154785,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "name": "foot_L",
+      "start": 27,
+      "dofs": 3,
+      "mass": 1.027500033378601,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.004241584334522486,
+        "y": 0.00385473039932549,
+        "z": 0.000987427425570786
+      },
+      "lowerRad": {
+        "x": -0.3490658402442932,
+        "y": -0.3490658402442932,
+        "z": -0.2617993950843811
+      },
+      "upperRad": {
+        "x": 0.8726646304130554,
+        "y": 0.3490658402442932,
+        "z": 0.4363323152065277
+      }
+    },
+    {
+      "name": "thigh_R",
+      "start": 30,
+      "dofs": 3,
+      "mass": 10.619999885559082,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.1979759931564331,
+        "y": 0.04060627892613411,
+        "z": 0.1979759931564331
+      },
+      "lowerRad": {
+        "x": -2.094395160675049,
+        "y": -0.7853981852531433,
+        "z": -0.5235987901687622
+      },
+      "upperRad": {
+        "x": 0.5235987901687622,
+        "y": 0.7853981852531433,
+        "z": 0.7853981852531433
+      }
+    },
+    {
+      "name": "shank_R",
+      "start": 33,
+      "dofs": 1,
+      "mass": 3.247499942779541,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.03730373457074165,
+        "y": 0.006160347256809473,
+        "z": 0.03583233803510666
+      },
+      "lowerRad": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "upperRad": {
+        "x": 2.356194496154785,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "name": "foot_R",
+      "start": 34,
+      "dofs": 3,
+      "mass": 1.027500033378601,
+      "angularDamping": 0.09000000357627869,
+      "linearDamping": 0,
+      "iterations": 12,
+      "velocityIterations": 4,
+      "maxDepenetrationSpeed": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "parentAnchor": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "inertia": {
+        "x": 0.004241584334522486,
+        "y": 0.00385473039932549,
+        "z": 0.000987427425570786
+      },
+      "lowerRad": {
+        "x": -0.3490658402442932,
+        "y": -0.3490658402442932,
+        "z": -0.4363323152065277
+      },
+      "upperRad": {
+        "x": 0.8726646304130554,
+        "y": 0.3490658402442932,
+        "z": 0.2617993950843811
+      }
+    }
+  ]
+}

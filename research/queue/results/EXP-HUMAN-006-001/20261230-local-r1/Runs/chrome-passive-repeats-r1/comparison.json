@@ -1,0 +1,139 @@
+{
+  "cases": {
+    "ankle-repeat": {
+      "sameArticulationMetadata": true,
+      "frames": 1327,
+      "grip": "foot_R",
+      "sameGrip": true,
+      "sameQFrames": 1,
+      "maxCoMPathDistanceM": 1.3901220418026201,
+      "previousGlobalIterations": [
+        12,
+        4
+      ],
+      "h6GlobalIterations": [
+        24,
+        12
+      ],
+      "previousLinkIterations": [
+        [
+          12,
+          4
+        ]
+      ],
+      "h6LinkIterations": [
+        [
+          24,
+          12
+        ]
+      ],
+      "previous": {
+        "lastForceTick": 1026,
+        "maxReleaseKTick": 1059,
+        "maxAdditionTick": 1072,
+        "max16msMechanicalGainJ": 9.571403651299988,
+        "max16msResidualAtAdditionTickJ": -3.5126289585015398,
+        "settledCOMSpeedMps": 0.006309569674864893
+      },
+      "h6": {
+        "lastForceTick": 1026,
+        "maxReleaseKTick": 309,
+        "maxAdditionTick": 1065,
+        "max16msMechanicalGainJ": 0.2755545020158081,
+        "max16msResidualAtAdditionTickJ": 0.5180103845387914,
+        "settledCOMSpeedMps": 0.0022722414328582713
+      },
+      "browserErrors": []
+    },
+    "wrist-repeat": {
+      "sameArticulationMetadata": true,
+      "frames": 1327,
+      "grip": "hand_L",
+      "sameGrip": true,
+      "sameQFrames": 1,
+      "maxCoMPathDistanceM": 0.2990793160708343,
+      "previousGlobalIterations": [
+        12,
+        4
+      ],
+      "h6GlobalIterations": [
+        24,
+        12
+      ],
+      "previousLinkIterations": [
+        [
+          12,
+          4
+        ]
+      ],
+      "h6LinkIterations": [
+        [
+          24,
+          12
+        ]
+      ],
+      "previous": {
+        "lastForceTick": 1026,
+        "maxReleaseKTick": 1084,
+        "maxAdditionTick": 1123,
+        "max16msMechanicalGainJ": 3.958194999372324,
+        "max16msResidualAtAdditionTickJ": 4.393899460313025,
+        "settledCOMSpeedMps": 0.005047439820281929
+      },
+      "h6": {
+        "lastForceTick": 1026,
+        "maxReleaseKTick": 1086,
+        "maxAdditionTick": 1087,
+        "max16msMechanicalGainJ": 8.627358532234211,
+        "max16msResidualAtAdditionTickJ": 10.117490878492472,
+        "settledCOMSpeedMps": 0.019626479519058947
+      },
+      "browserErrors": []
+    },
+    "torso-repeat": {
+      "sameArticulationMetadata": true,
+      "frames": 1327,
+      "grip": "middle_trunk",
+      "sameGrip": true,
+      "sameQFrames": 1,
+      "maxCoMPathDistanceM": 0.6273831013047663,
+      "previousGlobalIterations": [
+        12,
+        4
+      ],
+      "h6GlobalIterations": [
+        24,
+        12
+      ],
+      "previousLinkIterations": [
+        [
+          12,
+          4
+        ]
+      ],
+      "h6LinkIterations": [
+        [
+          24,
+          12
+        ]
+      ],
+      "previous": {
+        "lastForceTick": 1026,
+        "maxReleaseKTick": 1116,
+        "maxAdditionTick": 778,
+        "max16msMechanicalGainJ": 10.121272930983281,
+        "max16msResidualAtAdditionTickJ": 16.74378724674126,
+        "settledCOMSpeedMps": 0.011690061119516613
+      },
+      "h6": {
+        "lastForceTick": 1026,
+        "maxReleaseKTick": 1115,
+        "maxAdditionTick": 1160,
+        "max16msMechanicalGainJ": 11.431428123369813,
+        "max16msResidualAtAdditionTickJ": 10.483141144595093,
+        "settledCOMSpeedMps": 0.0512067989274734
+      },
+      "browserErrors": []
+    }
+  }
+}

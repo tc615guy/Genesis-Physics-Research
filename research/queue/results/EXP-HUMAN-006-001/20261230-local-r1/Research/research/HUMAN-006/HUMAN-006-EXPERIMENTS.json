@@ -1,0 +1,164 @@
+{
+  "schema": "genesis.human006_experiments.v1",
+  "program": "HUMAN-006",
+  "date": "2026-12-30",
+  "policy": {
+    "pre_registered": true,
+    "preserve_failed_runs_permanently": true,
+    "no_threshold_relaxation_after_failure": true,
+    "separate_literature_criteria_from_engineering_milestones": true,
+    "cloud_spend_authorized_usd": 0.0
+  },
+  "experiments": [
+    {
+      "id": "H6-001",
+      "title": "Baseline Anatomical & Inertial Equivalence",
+      "criterion_type": "VERIFIED_BASELINE_EXACTNESS",
+      "environment": "CPU XML parser + Unity Editor startup check",
+      "current_status": "PASS_CPU_PRESCREEN_PENDING_UNITY_CHECK",
+      "metrics": ["segments", "rotational_coordinates", "motors", "total_mass_kg", "stature_m", "com_height_m", "I_ankle_kg_m2", "m_SolverType", "maxDepenetrationVelocity"],
+      "pass_criteria": "16 segments, 37 rotational coords, 37 motors, 75.000 +/- 0.001 kg, 1.750 +/- 0.001 m; Unity asserts m_SolverType=0 (PGS), 120 Hz, 24/12 iters, 1.0 m/s cap, self-contact ON.",
+      "abort_conditions": "Any segment/mass mismatch or active scene running TGS (1) instead of PGS (0)."
+    },
+    {
+      "id": "H6-002",
+      "title": "Thelen (2003) Activation & Deactivation Dynamics",
+      "criterion_type": "LITERATURE_DERIVED_MODEL_VERIFICATION",
+      "environment": "CPU + Unity C# unit test",
+      "current_status": "PASS_CPU_PRESCREEN_PENDING_UNITY_CSHARP",
+      "metrics": ["rise_0_to_90pct_s", "fall_100_to_10pct_s", "asymmetry_ratio", "min_a", "max_a"],
+      "pass_criteria": "Exact exponential integration bounded strictly in [0, 1]; rise 0->90% ~0.025 s (tau_act=10 ms), fall 100->10% ~0.092 s (tau_deact=40 ms), deact/act > 3.0.",
+      "abort_conditions": "Activation outside [0, 1], NaN, or overshoot under step excitation."
+    },
+    {
+      "id": "H6-003",
+      "title": "Bounded Torque Actuation & Hill Force-Velocity Scaling",
+      "criterion_type": "ENGINEERING_BOUND_AND_LITERATURE_SHAPE",
+      "environment": "CPU + Unity isolated joint test",
+      "current_status": "PARTIAL_CPU_PENDING_UNITY_37DOF",
+      "metrics": ["max_active_torque_Nm", "saturated_steps", "eccentric_multiplier", "concentric_zero_crossing", "energy_residual_J"],
+      "pass_criteria": "Torque strictly within XML caps (hip/knee 220, ankle 100, trunk 150, arm/neck 35 Nm); eccentric F-V <= 1.4x; concentric drops to 0 at v_norm=-1; |energy_residual_J| < 0.05 J in isolated joint sweep.",
+      "abort_conditions": "Torque exceeds XML cap or unexplained work > 0.5 J on isolated joint."
+    },
+    {
+      "id": "H6-004",
+      "title": "Antagonistic Muscle Coordination & Co-activation Stiffness",
+      "criterion_type": "ANALYTICAL_MODEL_VERIFICATION",
+      "environment": "CPU + Unity single-joint perturbation test",
+      "current_status": "PASS_CPU_PRESCREEN_PENDING_UNITY_CSHARP",
+      "metrics": ["net_torque_Nm", "effective_stiffness_Nm_rad", "co_activation_level"],
+      "pass_criteria": "Equal agonist/antagonist activation (0.0, 0.10, 0.25) yields 0.0 Nm net static torque while effective stiffness increases monotonically with co-activation.",
+      "abort_conditions": "Co-activation introduces non-zero net static torque bias or hidden energy injection."
+    },
+    {
+      "id": "H6-005",
+      "title": "Floor-Only Foot Contact, 4-Corner Sole Clearance, GRF & COP Isolation",
+      "criterion_type": "PR4_AND_PR17_BLOCKING_GATE",
+      "environment": "Unity Editor (PGS @ 120 Hz)",
+      "current_status": "BLOCKED_NOT_YET_IMPLEMENTED_IN_UNITY",
+      "metrics": ["floor_only_contact_flags_L_R", "sole_corner_clearance_m_4x2", "floor_GRF_N_L_R", "floor_COP_m", "self_contact_events"],
+      "pass_criteria": "Deliberate foot-to-foot and foot-to-shin self-contacts produce ZERO floor contact flags, ZERO floor GRF, ZERO COP shift, and keep self-contact physics active; standing static sum(GRF_y) = 735.5 N +/- 2%.",
+      "abort_conditions": "Any self-contact contaminates support polygon or GRF."
+    },
+    {
+      "id": "H6-006",
+      "title": "Mode Differentiation: PASSIVE vs. RELAXED Unsupported Standing",
+      "criterion_type": "ENGINEERING_MILESTONE",
+      "environment": "CPU 1D screen + Unity Editor 37-DOF",
+      "current_status": "PASS_CPU_PRESCREEN_NOTE_RELAXED_TUNING",
+      "metrics": ["fell", "fall_time_s", "max_abs_theta_deg", "cop_rms_mm", "cop_mean_vel_mm_s", "energy_residual_J"],
+      "pass_criteria": "PASSIVE mode collapses under gravity from 2 deg lean with zero active torque; RELAXED mode produces clearly more compliant sway/yield than ACTIVE (retune RELAXED kp < 1.0*mgh in 37-DOF if unsupported slump is targeted).",
+      "abort_conditions": "PASSIVE stays upright due to hidden forces or damping cheat."
+    },
+    {
+      "id": "H6-007",
+      "title": "Sustained Unsupported ACTIVE Quiet Standing (10 / 30 / 60 s)",
+      "criterion_type": "ENGINEERING_MILESTONE_WITH_UNPINNED_EMPIRICAL_CHECK",
+      "environment": "CPU 1D screen + Unity Editor 37-DOF",
+      "current_status": "PASS_CPU_1D_60S_PENDING_UNITY_37DOF",
+      "metrics": ["fell", "max_abs_theta_deg", "cop_rms_mm", "cop_mean_vel_mm_s", "min_mos_m", "max_active_torque_Nm", "saturated_steps", "unassigned_solver_work_J", "post_step_max_penetration_mm"],
+      "pass_criteria": "No fall across 10/30/60 s with zero hidden forces; MoS > 0 throughout; |unassigned_solver_work_J| <= 1.0 J/window and max penetration <= 10 mm in Unity PGS; compare COP mean velocity qualitatively against Prieto (1996) once primary PDF tables are pinned.",
+      "abort_conditions": "Fall, solver blow-up, unexplained work spike > 10 J, or penetration > 25 mm."
+    },
+    {
+      "id": "H6-008",
+      "title": "Controlled Weight Transfer (Left / Right / Anterior / Posterior)",
+      "criterion_type": "ENGINEERING_MILESTONE",
+      "environment": "Unity Editor 37-DOF (PGS @ 120 Hz)",
+      "current_status": "NOT_STARTED",
+      "metrics": ["floor_GRF_L_N", "floor_GRF_R_N", "floor_COP_m", "CoM_m", "MoS_m", "active_torque_Nm", "unassigned_solver_work_J"],
+      "pass_criteria": "Smooth voluntary CoM/COP shift loading >= 75% weight onto target foot and returning to 50/50 bilateral stance without loss of balance, sole-corner interpenetration > 10 mm, or foot-sliding drift > 20 mm.",
+      "abort_conditions": "Tipping, unexpected self-contact launch, or energy spike."
+    },
+    {
+      "id": "H6-009",
+      "title": "Gentle Perturbation Recovery (Ankle Strategy vs. Capture-Point Threshold)",
+      "criterion_type": "LITERATURE_CRITERION_HOF2005_PRATT2006",
+      "environment": "CPU 1D screen + Unity Editor 37-DOF",
+      "current_status": "PASS_CPU_1D_12NS_AND_30NS_SIGNAL_PENDING_UNITY",
+      "metrics": ["impulse_Ns", "min_mos_m", "max_abs_theta_deg", "max_active_torque_Nm", "saturated_steps", "recovered", "unassigned_solver_work_J"],
+      "pass_criteria": "12 N*s sagittal push recovers upright via ankle/hip strategy with min MoS > 0 (CPU screen: +0.0333 m, 73.57 Nm); 30 N*s push triggers MoS <= 0 capture-point breach (CPU screen: -0.0200 m, 176.84 Nm) signaling mandatory step.",
+      "abort_conditions": "Hidden restoring impulse, unphysical stiffness bypass, or solver instability."
+    },
+    {
+      "id": "H6-010",
+      "title": "Large Perturbation & Multi-Step Recovery (Hip + Stepping Strategy)",
+      "criterion_type": "ENGINEERING_MILESTONE",
+      "environment": "Unity Editor 37-DOF (PGS @ 120 Hz)",
+      "current_status": "NOT_STARTED",
+      "metrics": ["step_initiated", "floor_sole_clearance_m", "touchdown_MoS_m", "post_impact_unassigned_work_J", "post_step_penetration_mm", "recovered_upright"],
+      "pass_criteria": "When MoS <= 0, swings foot with verified floor-only positive sole clearance (PR #4 criterion), plants foot without PGS spike, restores MoS > 0 within 1-2 corrective steps across 3 seeds.",
+      "abort_conditions": "Foot-to-foot collision counted as touchdown, energy spike > 15 J, or sustained penetration > 25 mm."
+    },
+    {
+      "id": "H6-011",
+      "title": "Active-Impact PGS @ 120 Hz Energy & Repeat-Window Audit (PR #17 Blocker)",
+      "criterion_type": "PR17_BLOCKING_GATE",
+      "environment": "Unity Editor 37-DOF (PGS @ 120 Hz)",
+      "current_status": "NOT_STARTED",
+      "metrics": ["E16_J", "W_act_J", "W_pass_diss_J", "W_ext_J", "unassigned_solver_work_J", "max_addition_tick", "max_post_release_dK_tick", "post_step_max_penetration_mm"],
+      "pass_criteria": "Logs maxAdditionTick separately from maxPostReleaseStep(dK) across repeated high-torque pushes, drops, and active stomps (3 repeats each, no reset); confirms PR #17's 9.57-10.12 J window anomaly is either bounded external work or traced and fixed; zero crashes.",
+      "abort_conditions": "Reproduction of PR #17's 240/480 Hz-class unassigned spike (> 50 J) at 120 Hz."
+    },
+    {
+      "id": "H6-012",
+      "title": "Smooth State-Preserving Mode Transitions (ACTIVE <-> RELAXED <-> PASSIVE)",
+      "criterion_type": "ENGINEERING_MILESTONE",
+      "environment": "CPU 1D screen + Unity Editor 37-DOF",
+      "current_status": "PASS_CPU_1D_ACTIVE_TO_PASSIVE_PENDING_UNITY",
+      "metrics": ["position_jump_m", "velocity_jump_m_s", "activation_0_15s_after_switch", "fell_after_passive_switch", "fall_time_s", "energy_residual_J"],
+      "pass_criteria": "Zero position/velocity discontinuity on mode toggle; ACTIVE->PASSIVE decays via Thelen tau_deact=40 ms (CPU screen: a=0.01455 at +0.15 s, fell at 5.25 s, resid=0.0 J) and falls naturally without popping; PASSIVE->ACTIVE initiates bounded recovery only if torque/contact allows (no teleport).",
+      "abort_conditions": "Any frame-to-frame pose pop, reset, or instant zeroing of activation."
+    },
+    {
+      "id": "H6-013",
+      "title": "Interactive Implicit Grab, Drag, Shake & Release Under Active Control",
+      "criterion_type": "ENGINEERING_MILESTONE",
+      "environment": "Unity Editor + WebGL (PGS @ 120 Hz)",
+      "current_status": "NOT_STARTED",
+      "metrics": ["grab_integrator", "grab_force_N", "max_unassigned_work_J", "picked_link_accuracy", "post_release_stability", "console_errors"],
+      "pass_criteria": "9 repeated grabs (ankle, torso, wrist) across PASSIVE/RELAXED/ACTIVE without reset; zero NaN/explosion; backward-Euler implicit spring <= 1500 N; zero SpringPatch exceptions; reports adjacent-link pick rate honestly.",
+      "abort_conditions": "Explosive spring rebound, SpringPatch crash, or > 15 J unassigned work."
+    },
+    {
+      "id": "H6-014",
+      "title": "Muscle Activation Slider Sweep & Voluntary Limb Movement",
+      "criterion_type": "ENGINEERING_MILESTONE",
+      "environment": "Unity Editor 37-DOF",
+      "current_status": "NOT_STARTED",
+      "metrics": ["slider_scale_0_to_1", "joint_ROM_deg", "active_torque_Nm", "self_contact_events", "energy_residual_J"],
+      "pass_criteria": "Scaling global activation 0.0 -> 0.25 -> 0.50 -> 1.00 smoothly scales response stiffness and torque authority without violating joint limits or introducing solver chatter; basic voluntary arm raise & weight shift stay balanced in ACTIVE mode.",
+      "abort_conditions": "High-frequency limit chatter or torque scaling discontinuity."
+    },
+    {
+      "id": "H6-015",
+      "title": "Hardware Chrome WebGL Performance & Side-by-Side Regression Gate",
+      "criterion_type": "PERFORMANCE_AND_NON_REGRESSION_GATE",
+      "environment": "Hardware Chrome (ANGLE D3D11 / AMD Radeon 860M or equivalent)",
+      "current_status": "NOT_STARTED",
+      "metrics": ["mean_fps", "p95_frame_ms", "draw_calls", "unity_alloc_mb", "js_heap_mb", "median_hold_ms", "median_reset_ms", "console_errors"],
+      "pass_criteria": "Maintains ~60 FPS (target >= 55 mean, p95 <= 18.5 ms), <= 120 MB Unity reserved, 0 console errors, and PASSIVE mode reproduces HUMAN-005-FINAL PR #17 reference behavior within noise.",
+      "abort_conditions": "Sustained < 45 FPS, WebGL memory leak, or regression in frozen PASSIVE baseline."
+    }
+  ]
+}

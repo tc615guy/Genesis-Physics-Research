@@ -1,0 +1,21 @@
+{
+    "id": "H6-001",
+    "failure": "The live Editor PhysicsManager must specify PGS (0). Launch via run.ps1.",
+    "platform": "WindowsEditor",
+    "unity": "6000.7.1f1",
+    "solverEvidence": "Live Editor PhysicsManager serialized m_SolverType",
+    "baselineTrace": "",
+    "passed": false,
+    "selfContactEnabled": false,
+    "directParentContactsFiltered": false,
+    "solver": -1,
+    "segments": 0,
+    "coordinates": 0,
+    "motors": 0,
+    "positionIterations": 24,
+    "velocityIterations": 12,
+    "dt": 0.008333333767950535,
+    "massKg": 0.0,
+    "statureM": 0.0,
+    "maxDepenetrationSpeed": 0.0
+}

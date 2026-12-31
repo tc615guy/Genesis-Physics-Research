@@ -1,0 +1,232 @@
+{
+  "Runs/editor-actuation-r1/unity.log": {
+    "sha256": "236dbd0ccd6714fc6a564fb5bb46fdd4f860a2130c3b2688852c675d3221b939",
+    "bytes": 51604,
+    "markers": [
+      "IndexOutOfRangeException: Index was outside the bounds of the array."
+    ],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-actuation-r2/unity.log": {
+    "sha256": "33bc9cbf61e04e9ee3e32af88c161397a3f30c5de74e1a119e0c4f684dc2e1e3",
+    "bytes": 118894,
+    "markers": [
+      "Articulation cache size (7) does not match supplied list size (1). Articulation cache size is calculated as a sum of all joints' degrees of freedom increased by 6 if the root body is not immovable"
+    ],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-actuation-r3/unity.log": {
+    "sha256": "7b84fec659389c631feed6edf55c7637896f683e68b919226b71c348f90a7437",
+    "bytes": 48561,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-actuation-r4/unity.log": {
+    "sha256": "a55d2e424370299cb50415f6a67d43e2194d573f0716292f909a025d36f8b600",
+    "bytes": 48676,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-actuation-r5/unity.log": {
+    "sha256": "3ab18ac01809ab07ff5b494ed83d41b350915e8accd4be0cd242a17fa2d33831",
+    "bytes": 48521,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-baseline-r1/unity.log": {
+    "sha256": "8f8eb07291c1b54256652107bc2574f60e60f976c800d06b4d90097075bd22a5",
+    "bytes": 64210,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-contact-r1/unity.log": {
+    "sha256": "324d9a3b981a12dae9d29633ba357ee9df3b529cd4bd4f405054c47d83ab94de",
+    "bytes": 75217,
+    "markers": [
+      "Assets\\HUMAN-006\\Scripts\\FloorContactSensor.cs(36,21): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'",
+      "Assets\\HUMAN-006\\Scripts\\FloorContactSensor.cs(48,16): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'",
+      "Assets\\HUMAN-006\\Scripts\\FloorContactSensor.cs(50,42): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'",
+      "Assets\\HUMAN-006\\Scripts\\FloorContactSensor.cs(56,20): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'",
+      "Assets\\HUMAN-006\\Scripts\\FloorContactChecks.cs(63,38): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'",
+      "Assets\\HUMAN-006\\Scripts\\FloorContactChecks.cs(63,59): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'",
+      "Assets\\HUMAN-006\\Scripts\\FloorContactChecks.cs(87,38): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'",
+      "Assets\\HUMAN-006\\Scripts\\FloorContactChecks.cs(87,59): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'",
+      "Scripts have compiler errors."
+    ],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-contact-r2/unity.log": {
+    "sha256": "6a43ee54176bfac67776003b146bb5bee00ba057fbe5f5ac26fc9eed6facac57",
+    "bytes": 48448,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-negative-tgs-r1/unity.log": {
+    "sha256": "d17f9107504c44a54febb66c291acd1baafafad39f9acad118ac886b2dcddfa7",
+    "bytes": 28977,
+    "markers": [
+      "H6-001 The live Editor PhysicsManager must specify PGS (0). Launch via run.ps1."
+    ],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-quiet10-r1/unity.log": {
+    "sha256": "64912bf4135a2046bb2521965d4451c2ffbe93ccc6aa5aa6e76a513eecc2a309",
+    "bytes": 25781,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-quiet10-r2/unity.log": {
+    "sha256": "5608fb6af5fd18b4ebc1b6bdd3f657e80f1d3d283ccfeb6f319451afee5c91e3",
+    "bytes": 25836,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-quiet10-r3/unity.log": {
+    "sha256": "caa9b209f9b42707f7b92d1d708c7d2872e9f6a61c353d0ebc38d8b374974711",
+    "bytes": 25779,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-quiet10-r4/unity.log": {
+    "sha256": "9b52b348ee28fcf480b158796c790a679e5cdbe8de5b44c773ae7db49250fa12",
+    "bytes": 25915,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-quiet30-r1/unity.log": {
+    "sha256": "a6337d2392a0ad42f4b909c36bbf10c73df7c6f8a7585082e34366249a83e5b9",
+    "bytes": 49005,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-quiet60-r1/unity.log": {
+    "sha256": "fba380f8ee6c20c8ace45f789e0cf1e179dc961d6b4350976e65c06ca865eceb",
+    "bytes": 27667,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r1/unity.log": {
+    "sha256": "8be27f30f7df1f350d841bab07a82cba37ccb6e4a88f4de7ef1415677a93e408",
+    "bytes": 50027,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r10/unity.log": {
+    "sha256": "2eb281f8cdac6c6dc4b2d87c41a4ce07af06bcef745c77a1adba0f8ca1eed68a",
+    "bytes": 25950,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r2/unity.log": {
+    "sha256": "45c5fae881a1c0f2618e83e8fb978ac6e236977210b6251bbfcb07171f8e665c",
+    "bytes": 48618,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r3/unity.log": {
+    "sha256": "997cc5bb088d677e97d0a525bc628cab06471b506556674125bb5b72a089bdd2",
+    "bytes": 48697,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r4/unity.log": {
+    "sha256": "ab67d07a827975d09f9dfa4efab714fef36002436e256829fa7f2e11d9f1a002",
+    "bytes": 38813,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r5/unity.log": {
+    "sha256": "efff7f2b0fe71d112174300cc556eb0db580a30b824039d955d7057cb16cc77e",
+    "bytes": 48692,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r6/unity.log": {
+    "sha256": "67b084bfbfc95e20122629d6d62401b52661eaca64d681cfd59ea6e7c3422045",
+    "bytes": 48620,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r7/unity.log": {
+    "sha256": "0c71501ea9d22fda7faadf8b7e3582322bb73c806262145095db87b011a8b797",
+    "bytes": 48611,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r8/unity.log": {
+    "sha256": "cb5694a59b6b7163ddd718a27fc228037649df172597b40e15d54741177e8a0b",
+    "bytes": 38893,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-stance-r9/unity.log": {
+    "sha256": "360e75df0b0ad901572e55e7d4204757a92ea959547474c4718e1d7390056f75",
+    "bytes": 25941,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-transition-r1/unity.log": {
+    "sha256": "1367f7579d07471c293d13795c92174910cf885304a49c1b66f896d6a7f0c9ea",
+    "bytes": 49844,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-weight-r1/unity.log": {
+    "sha256": "affd52f71fa0c400d34fe0cfb6afb5d44b475021f3b0dab2beb077d02f75ce55",
+    "bytes": 49939,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-weight-r2/unity.log": {
+    "sha256": "c60552f5e6bae2e843242ab079e0051a3228a8b99ba355c63081d6ba9bf2a9c0",
+    "bytes": 49188,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-weight-r3/unity.log": {
+    "sha256": "3ed8ef2769126fb3d8cadc0bf2decf4760a95ad92fdbe9b7bf91a5879a174f55",
+    "bytes": 48761,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-weight-r4/unity.log": {
+    "sha256": "cb8e7287666a70252a7aea23731d73eb358502446b257a756a333f89aa5132f0",
+    "bytes": 48614,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-weight-r5/unity.log": {
+    "sha256": "5db4b3f43814e4cfd327a311f45c3a2b92f1d7f48f4b2edab5d21b91ea2aa533",
+    "bytes": 48665,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-weight-r6/unity.log": {
+    "sha256": "91b07168c32dc1ae8c4ee22c25114f751731a804e8d04be90cf37455135b6140",
+    "bytes": 48694,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/editor-weight-r7/unity.log": {
+    "sha256": "9e3b46e70554d9a05e1a794b97946085549f1e78f5de6e88ce4346c852f5858f",
+    "bytes": 50341,
+    "markers": [],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/web-baseline-r1/unity.log": {
+    "sha256": "06c350a1a5be4d0b439e53835c650097e1345ed9332e65ec02d7738b4dbb32f8",
+    "bytes": 127149,
+    "markers": [
+      "HUMAN-006 WEB Succeeded PhysicsManager=0"
+    ],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  },
+  "Runs/web-modes-r1/unity.log": {
+    "sha256": "a84033c1dc0c39526c0af4ae88e91072d6e0cdaeb44ff8385f6671bb5d37f394",
+    "bytes": 149864,
+    "markers": [
+      "HUMAN-006 WEB Succeeded PhysicsManager=0"
+    ],
+    "note": "Raw Editor log retained locally. Export excludes license-client and workstation diagnostics."
+  }
+}

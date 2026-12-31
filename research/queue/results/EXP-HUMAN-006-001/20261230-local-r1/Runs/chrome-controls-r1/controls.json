@@ -1,0 +1,50 @@
+{
+  "slider": [
+    {
+      "scale": 1,
+      "averageAgonist": 0.12203808451021039,
+      "averageAntagonist": 0.1289246940129512,
+      "peakTorque": 11.077499389648438,
+      "floorForce": 735.5456237792969
+    },
+    {
+      "scale": 0.5,
+      "averageAgonist": 0.06371408620396175,
+      "averageAntagonist": 0.07022638790108063,
+      "peakTorque": 10.154342651367188,
+      "floorForce": 736.1712951660156
+    },
+    {
+      "scale": 0.25,
+      "averageAgonist": 0.03319080808275455,
+      "averageAntagonist": 0.04060194148002444,
+      "peakTorque": 10.800094604492188,
+      "floorForce": 734.1434326171875
+    },
+    {
+      "scale": 0,
+      "averageAgonist": 0.0057620298922867385,
+      "averageAntagonist": 0.006752612698521163,
+      "peakTorque": 2.5672149658203125,
+      "floorForce": 484.3570251464844
+    }
+  ],
+  "speed": [
+    0.5,
+    0.25,
+    1
+  ],
+  "camera": {
+    "before": [
+      0.5388321876525879,
+      0.4451245963573456
+    ],
+    "after": [
+      0.5582402944564819,
+      0.4799387454986572
+    ]
+  },
+  "replayToggled": true,
+  "resetMs": 71,
+  "errors": []
+}
