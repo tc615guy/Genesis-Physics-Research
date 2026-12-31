@@ -187,6 +187,13 @@
       "review_path": "research/queue/reviews/PR17-INDEPENDENT-REVIEW.json",
       "pinned_commit": "a56d4e7a09fe1bf1db4aa80c29b46207762fbab5",
       "verdict": "CONDITIONAL_GO_FOR_HUMAN006_DESIGN_AND_CPU_PROTOTYPING"
+    },
+    {
+      "program": "HUMAN-007-FORWARD30-GENESIS",
+      "review_path": "research/HUMAN-007/HUMAN-007-FORWARD30-ADVERSARIAL-REVIEW.md",
+      "evidence_ledger_path": "research/HUMAN-007/HUMAN-007-FORWARD30-EVIDENCE-LEDGER.json",
+      "frozen_baseline_ref": "h7-stepdir-baseline-1of10 (4e3f080, HTTP 422 on remote API)",
+      "verdict": "HOLD_PROMOTION_EXECUTE_LOCAL_ZERO_SPEND_EXP_H7_FWD30_01_TO_06"
     }
   ]
 }

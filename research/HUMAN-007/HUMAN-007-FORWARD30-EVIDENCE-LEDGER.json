@@ -1,0 +1,134 @@
+{
+  "schema": "genesis.human007.forward30.evidence_ledger.v1",
+  "date": "2026-12-31",
+  "status": "LOCAL_ONLY_PENDING_APPROVAL_FOR_PUBLIC_RELEASE",
+  "frozen_baseline_preserved": "h7-stepdir-baseline-1of10 (4e3f080)",
+  "remote_ref_check": {
+    "4e3f080": "HTTP 422 (not resolvable remotely)",
+    "h7-stepdir-baseline-1of10": "HTTP 422 (not resolvable remotely)",
+    "grok-bot": "f034850befac (used strictly for read-only structural cross-check; no private source copied)"
+  },
+  "cloud_spend_usd": 0.0,
+  "documented_expected_input_count": 13,
+  "received_input_count": 11,
+  "missing_documented_inputs": [
+    "SHA256SUMS",
+    "inc1c-to-inc3.diff"
+  ],
+  "missing_additional_raw_traces": [
+    "Corr 1-5 per-tick traces",
+    "Cand A/A2/B per-tick traces",
+    "ForwardLeft30 full joints/energy trace",
+    "H7-STEP-DIR trials 1-9 summaries"
+  ],
+  "input_artifacts": [
+    {
+      "filename": "ANALYSIS_5e0fd68f.md",
+      "path": "public/assets/aistudio/ANALYSIS_5e0fd68f.md",
+      "bytes": 5243,
+      "sha256": "5e0fd68f8e3564ae7e57fd6c01992255c73832f05f12a9c3a8a6c78a71f43489",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "DIRECTIONAL_DIVERGENCE_ANALYSIS_27d9190e.md",
+      "path": "public/assets/aistudio/DIRECTIONAL_DIVERGENCE_ANALYSIS_27d9190e.md",
+      "bytes": 8980,
+      "sha256": "27d9190e6921d2051bdfcf0e24ef655ec695618f6bb06b5a8c30854d0f16d982",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "GENESIS_REVIEW_REQUEST_16235d14.md",
+      "path": "public/assets/aistudio/GENESIS_REVIEW_REQUEST_16235d14.md",
+      "bytes": 4825,
+      "sha256": "16235d14d875b102e10b38205fbe0ecc1f554b3e7764dc2c458031bb31a130d7",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "REPRODUCE_99650623.md",
+      "path": "public/assets/aistudio/REPRODUCE_99650623.md",
+      "bytes": 3155,
+      "sha256": "9965062319aa4481acaafc91b89ee7ec53014a2a10e7ca51551180aea8c3e2fd",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "directional-pipeline-baseline_3c229249.csv",
+      "path": "public/assets/aistudio/directional-pipeline-baseline_3c229249.csv",
+      "bytes": 412960,
+      "sha256": "3c229249e48e656dfd2d21d548e450ebf9ec742d2e6d9be919990e84599b2243",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "forward30-inc1c-recovered-joints_13bbeff4.csv",
+      "path": "public/assets/aistudio/forward30-inc1c-recovered-joints_13bbeff4.csv",
+      "bytes": 79505,
+      "sha256": "13bbeff4740f1d514538a75aae62b2d4118d4cbf4c4e0c4c3783a0b470a1c5b3",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "forward30-inc1c-recovered-summary_1eda1f6b.json",
+      "path": "public/assets/aistudio/forward30-inc1c-recovered-summary_1eda1f6b.json",
+      "bytes": 2860,
+      "sha256": "1eda1f6b31aeb1164116d8341781fabbaf5e55a1c4c239d76e39ea34ebf8e1b4",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "forward30-inc1c-recovered-trace_abf9bb90.csv",
+      "path": "public/assets/aistudio/forward30-inc1c-recovered-trace_abf9bb90.csv",
+      "bytes": 162093,
+      "sha256": "abf9bb90f202e7c85581db739b1a25a95a935596c5703dd96ebbf4bc729a5f5b",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "forward30-inc3-fell-joints_f4626385.csv",
+      "path": "public/assets/aistudio/forward30-inc3-fell-joints_f4626385.csv",
+      "bytes": 79206,
+      "sha256": "f46263851c22053da0446fb602317badb710c3002aec89106c68374de8ca7daf",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "forward30-inc3-fell-summary_0282bfd6.json",
+      "path": "public/assets/aistudio/forward30-inc3-fell-summary_0282bfd6.json",
+      "bytes": 2860,
+      "sha256": "0282bfd653fa15e380a8d64ee2e9d2dff5051fecc3d18006dd8b2dc941288e12",
+      "filename_prefix_match": true
+    },
+    {
+      "filename": "forward30-inc3-fell-trace_06eee369.csv",
+      "path": "public/assets/aistudio/forward30-inc3-fell-trace_06eee369.csv",
+      "bytes": 103659,
+      "sha256": "06eee36987016d55113c9ced79eea33ca56746104b1e3024caf35e2a245800a2",
+      "filename_prefix_match": true
+    }
+  ],
+  "output_deliverables": [
+    {
+      "path": "research/HUMAN-007/HUMAN-007-FORWARD30-ADVERSARIAL-CHECK.py",
+      "bytes": 35090,
+      "sha256": "cacd099fa4048348917d03768010f8291c83e7c70d42565e69b3eb90c4031c4d"
+    },
+    {
+      "path": "research/HUMAN-007/HUMAN-007-FORWARD30-ADVERSARIAL-RESULTS.json",
+      "bytes": 119510,
+      "sha256": "2538febafebf9d037586cd86616d5177a028231aa0d205266698b3c012a58f62"
+    },
+    {
+      "path": "research/HUMAN-007/HUMAN-007-FORWARD30-ADVERSARIAL-REVIEW.md",
+      "bytes": 28480,
+      "sha256": "b74e984642b13b6eb48db584480208eb8f7cc194c09e3e96e38fba2d6c0f608f"
+    },
+    {
+      "path": "research/queue/EXPERIMENT-QUEUE.json",
+      "bytes": 8413,
+      "sha256": "04e55512c3d996def37e3086c89d160994d6a51772ae4fabf8c5edb0074ab7e4"
+    }
+  ],
+  "key_verdicts": {
+    "inc1c_vs_inc3_H1_premature_edge_catch": "SUPPORTED_PLUS_UNMENTIONED_12.38J_ROLL_SLAM",
+    "inc1c_vs_inc3_H2_uncompensated_hip_roll": "PARTIALLY_SUPPORTED_80_TO_83_PCT_IP_ACCEL",
+    "inc1c_vs_inc3_H3_pre330_roll_coupling": "SUPPORTED",
+    "new_finding_F_NEW_1": "SINGLE_SUPPORT_VERTICAL_MOMENTUM_RESIDUAL_-25.1_TO_-25.7_NS",
+    "hypothesis_A_ForwardLeft30": "RECOMMEND_STRATEGY_3_MULTISTEP_SAFE_CATCH_FIX_0.9N_PHANTOM_TRIGGER",
+    "hypothesis_B_Forward30": "REAL_GRAZING_MICRO_SKID_PLUS_BINARY_HULL_SNAP_DUAL_METRIC_REQUIRED",
+    "runpod_justified": false
+  }
+}
