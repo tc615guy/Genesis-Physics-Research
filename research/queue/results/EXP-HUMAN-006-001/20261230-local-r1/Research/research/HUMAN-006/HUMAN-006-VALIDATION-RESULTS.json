@@ -1,0 +1,189 @@
+{
+  "schema": "genesis.human006_validation_results.v1",
+  "scope": "REDUCED_ORDER_CPU_PRESCREENING_ONLY_NOT_37DOF_UNITY_RUNTIME",
+  "baseline_H6_001": {
+    "segments": 16,
+    "joints_rotational": 37,
+    "motors": 37,
+    "total_mass_kg": 75.00000000000001,
+    "stature_m": 1.75,
+    "com_height_m": 0.9852835879999997,
+    "I_ankle_kg_m2": 84.81667481076605,
+    "mgh_Nm_per_rad": 724.6748473695149,
+    "foot_bos_y_m": [
+      -0.07,
+      0.18
+    ],
+    "torque_caps": {
+      "hip_Nm": 220.0,
+      "knee_Nm": 220.0,
+      "ankle_Nm": 100.0,
+      "trunk_Nm": 150.0,
+      "arm_neck_Nm": 35.0
+    }
+  },
+  "H6_002_003_activation_deactivation": {
+    "tau_act_s": 0.01,
+    "tau_deact_s": 0.04,
+    "rise_0_to_90pct_s": 0.025,
+    "fall_100_to_10pct_s": 0.0917,
+    "asymmetry_deact_over_act": 3.667,
+    "bounded_0_1": true,
+    "pass": true
+  },
+  "H6_004_antagonist_coactivation": {
+    "bilateral_ankle_cap_Nm": 200.0,
+    "sweep": [
+      {
+        "co_activation": 0.0,
+        "net_torque_Nm": 0.0,
+        "effective_stiffness_Nm_rad": 0.0
+      },
+      {
+        "co_activation": 0.1,
+        "net_torque_Nm": 0.0,
+        "effective_stiffness_Nm_rad": 116.0
+      },
+      {
+        "co_activation": 0.25,
+        "net_torque_Nm": 0.0,
+        "effective_stiffness_Nm_rad": 290.0
+      }
+    ],
+    "pass": true
+  },
+  "H6_006_passive_falls": {
+    "mode": "PASSIVE",
+    "duration_s": 10.0,
+    "fell": true,
+    "fall_time_s": 1.35,
+    "final_theta_deg": 35.179,
+    "max_abs_theta_deg": 35.179,
+    "cop_rms_mm": 23.165,
+    "cop_mean_vel_mm_s": 63.395,
+    "min_mos_m": -0.7906,
+    "max_active_torque_Nm": 0.0,
+    "saturated_steps": 0,
+    "energy_residual_J": -0.0,
+    "activation_0_15s_after_switch": null
+  },
+  "H6_006_relaxed_mode": {
+    "mode": "RELAXED",
+    "duration_s": 10.0,
+    "fell": false,
+    "fall_time_s": null,
+    "final_theta_deg": 0.0233,
+    "max_abs_theta_deg": 2.0008,
+    "cop_rms_mm": 12.103,
+    "cop_mean_vel_mm_s": 5.282,
+    "min_mos_m": 0.0659,
+    "max_active_torque_Nm": 22.85,
+    "saturated_steps": 0,
+    "energy_residual_J": 0.0,
+    "activation_0_15s_after_switch": null
+  },
+  "H6_007_sustained_active": {
+    "10s": {
+      "mode": "ACTIVE",
+      "duration_s": 10.0,
+      "fell": false,
+      "fall_time_s": null,
+      "final_theta_deg": 0.0014,
+      "max_abs_theta_deg": 2.0,
+      "cop_rms_mm": 13.479,
+      "cop_mean_vel_mm_s": 20.145,
+      "min_mos_m": 0.0473,
+      "max_active_torque_Nm": 37.038,
+      "saturated_steps": 0,
+      "energy_residual_J": -0.0,
+      "activation_0_15s_after_switch": null
+    },
+    "30s": {
+      "mode": "ACTIVE",
+      "duration_s": 30.0,
+      "fell": false,
+      "fall_time_s": null,
+      "final_theta_deg": -0.0,
+      "max_abs_theta_deg": 2.0,
+      "cop_rms_mm": 7.795,
+      "cop_mean_vel_mm_s": 6.722,
+      "min_mos_m": 0.0473,
+      "max_active_torque_Nm": 37.038,
+      "saturated_steps": 0,
+      "energy_residual_J": -0.0,
+      "activation_0_15s_after_switch": null
+    },
+    "60s": {
+      "mode": "ACTIVE",
+      "duration_s": 60.0,
+      "fell": false,
+      "fall_time_s": null,
+      "final_theta_deg": 0.0,
+      "max_abs_theta_deg": 2.0,
+      "cop_rms_mm": 5.514,
+      "cop_mean_vel_mm_s": 3.361,
+      "min_mos_m": 0.0473,
+      "max_active_torque_Nm": 37.038,
+      "saturated_steps": 0,
+      "energy_residual_J": -0.0,
+      "activation_0_15s_after_switch": null
+    }
+  },
+  "H6_009_perturbation": {
+    "gentle_12Ns_ankle_recovery": {
+      "mode": "ACTIVE",
+      "duration_s": 10.0,
+      "fell": false,
+      "fall_time_s": null,
+      "final_theta_deg": 0.0081,
+      "max_abs_theta_deg": 2.9751,
+      "cop_rms_mm": 27.062,
+      "cop_mean_vel_mm_s": 46.305,
+      "min_mos_m": 0.0333,
+      "max_active_torque_Nm": 73.571,
+      "saturated_steps": 0,
+      "energy_residual_J": -0.0,
+      "activation_0_15s_after_switch": null
+    },
+    "larger_30Ns_capture_point_breach": {
+      "mode": "ACTIVE",
+      "duration_s": 10.0,
+      "fell": false,
+      "fall_time_s": null,
+      "final_theta_deg": -0.0021,
+      "max_abs_theta_deg": 8.0211,
+      "cop_rms_mm": 68.446,
+      "cop_mean_vel_mm_s": 106.083,
+      "min_mos_m": -0.02,
+      "max_active_torque_Nm": 176.836,
+      "saturated_steps": 0,
+      "energy_residual_J": -0.0,
+      "activation_0_15s_after_switch": null
+    }
+  },
+  "H6_012_active_to_passive": {
+    "mode": "ACTIVE",
+    "duration_s": 6.0,
+    "fell": true,
+    "fall_time_s": 5.25,
+    "final_theta_deg": -35.4243,
+    "max_abs_theta_deg": 35.4243,
+    "cop_rms_mm": 25.137,
+    "cop_mean_vel_mm_s": 52.171,
+    "min_mos_m": -0.9061,
+    "max_active_torque_Nm": 37.038,
+    "saturated_steps": 0,
+    "energy_residual_J": -0.0,
+    "activation_0_15s_after_switch": 0.01455
+  },
+  "summary_pass": {
+    "H6_001_baseline_exact": true,
+    "H6_002_003_activation": true,
+    "H6_004_antagonist": true,
+    "H6_006_passive_falls_as_expected": true,
+    "H6_007_active_60s_standing": true,
+    "H6_009_gentle_12Ns_recovered": true,
+    "H6_009_30Ns_signals_step_needed": true,
+    "H6_012_active_to_passive_falls_smoothly": true
+  }
+}

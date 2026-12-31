@@ -1,0 +1,162 @@
+{
+  "schema": "genesis.experiment_queue_index.v1",
+  "repository": "Genesis Physics Research",
+  "updated_at": "2026-12-30",
+  "github_sync_status": "PENDING_USER_GITHUB_CONNECTION",
+  "total_credits_spent_usd": 0.0,
+  "experiments": [
+    {
+      "experiment_id": "EXP-HUMAN-002C-001",
+      "program": "HUMAN-002C",
+      "title": "Instrumented 25 N*s Corrective-Step Diagnosis (3 Repeats, Unity Editor)",
+      "status": "REQUESTED",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "request_path": "research/queue/requests/EXP-HUMAN-002C-001.json",
+      "expected_results_dir": "research/queue/results/EXP-HUMAN-002C-001/",
+      "review_output_path": "research/queue/reviews/EXP-HUMAN-002C-001.review.json",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-001-WEBGL-001",
+      "program": "HUMAN-001",
+      "title": "Zero-Asset 14-Link ArticulationBody WebGL Baseline (Chrome/Firefox/Safari)",
+      "status": "PREPARED_NOT_CLAIMED",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "spec_path": "research/HUMAN-001/HUMAN-001-UNITY-BUILD-RUN.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-001-B0-001",
+      "program": "HUMAN-001",
+      "title": "RunPod Benchmark B0 (Warp 3D Forearm Patch, 3 Grid Densities)",
+      "status": "BLOCKED_AWAITING_SPEND_APPROVAL",
+      "owner": "RUNPOD_GPU",
+      "spec_path": "research/HUMAN-001/HUMAN-001-RUNPOD-B0-LAUNCH-v0.3.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 2.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-001-REP-001",
+      "program": "HUMAN-001",
+      "title": "Replicate Single-Human Pilot + Mandatory Blender QA Gate",
+      "status": "BLOCKED_AWAITING_SPEND_APPROVAL",
+      "owner": "REPLICATE_AND_BLENDER",
+      "spec_path": "research/HUMAN-001/HUMAN-001-REPLICATE-SINGLE-HUMAN-v0.3.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 5.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-003-B0-001",
+      "program": "HUMAN-003",
+      "title": "H3-B0 Layered Soft-Tissue Block Benchmark (Warp Damped Implicit FEM Primary vs XPBD Diagnostic)",
+      "status": "NO_GO_HOLD_PENDING_CANDIDATE_R7_CPU",
+      "owner": "RUNPOD_GPU",
+      "request_path": "research/queue/requests/EXP-HUMAN-003-B0-001.json",
+      "spec_path": "research/HUMAN-003/HUMAN-003-CANDIDATE-R7-SPEC.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 2.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-003-MESH-001",
+      "program": "HUMAN-003",
+      "title": "Single Realistic Replicate-Generated Human Mesh (HUMAN-001/003/004 Conforming)",
+      "status": "FINALIZED_HOLD_PENDING_OWNER_APPROVAL_AND_LICENSE_SIGN",
+      "owner": "REPLICATE_AND_BLENDER",
+      "request_path": "research/queue/requests/EXP-HUMAN-003-MESH-001.json",
+      "spec_path": "research/HUMAN-003/HUMAN-003-REPLICATE-MESH-SPEC.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 5.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-002E-STUDY-001",
+      "program": "HUMAN-002E",
+      "title": "GPU-Trained Locomotion Feasibility Study (Non-Blocking Track)",
+      "status": "NO_GO_PAID_TRAINING",
+      "owner": "GPU_RL_TRACK",
+      "request_path": "research/queue/requests/EXP-HUMAN-002E-STUDY-001.json",
+      "spec_path": "research/HUMAN-002E/HUMAN-002E-FEASIBILITY.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-004-INT-001",
+      "program": "HUMAN-004",
+      "title": "Playable Ragdolls V1 — Reconciled 1.750 m Rig + One-Way 8-Region Deformation (Unity WebGL)",
+      "status": "GO_PLAYABLE_V1_LOCAL_ZERO_SPEND",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "request_path": "research/queue/requests/EXP-HUMAN-004-INT-001.json",
+      "spec_path": "research/HUMAN-004/RAGDOLLS-V1-READINESS-PLAN.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-005-001",
+      "program": "HUMAN-005",
+      "title": "Empirical Passive Human Biomechanics Validation & Isolated Upgrade Branch",
+      "status": "REVIEWED_PR14_HOLD_PROMOTION_ZERO_SPEND",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "request_path": "research/queue/requests/EXP-HUMAN-005-001.json",
+      "spec_path": "research/HUMAN-005/HUMAN-005-REPORT.md",
+      "review_output_path": "research/queue/reviews/PR14-INDEPENDENT-REVIEW.json",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-006-001",
+      "program": "HUMAN-006",
+      "title": "Active Musculoskeletal Control Prototype (Isolated Unity PGS @ 120 Hz + H6-001..H6-015)",
+      "status": "REQUESTED_ZERO_SPEND",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "request_path": "research/queue/requests/EXP-HUMAN-006-001.json",
+      "spec_path": "research/HUMAN-006/HUMAN-006-EXECUTIVE-REPORT.md",
+      "expected_results_dir": "research/queue/results/EXP-HUMAN-006-001/",
+      "review_output_path": "research/queue/reviews/EXP-HUMAN-006-001.review.json",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    }
+  ],
+  "completed_independent_reviews": [
+    {
+      "pr": 4,
+      "program": "HUMAN-002C",
+      "review_path": "research/queue/reviews/PR4-INDEPENDENT-REVIEW.json",
+      "verdict": "A_BEFORE_SWING_LIFTOFF_OVERTURNED"
+    },
+    {
+      "pr": 6,
+      "program": "HUMAN-002D",
+      "review_path": "research/queue/reviews/PR6-INDEPENDENT-REVIEW.json",
+      "verdict": "DO_NOT_PROMOTE_PHASE5_PRESERVE_PHASE4_V5"
+    },
+    {
+      "pr": 10,
+      "program": "HUMAN-003",
+      "review_path": "research/queue/reviews/PR10-INDEPENDENT-REVIEW.json",
+      "pinned_commit": "973bd500d05e2d4fd1aeda984707b280aaaf765f",
+      "verdict": "GO_CPU_AND_HUMAN004_CONDITIONAL_GO_B0_AND_MESH_NO_GO_002E_PAID"
+    },
+    {
+      "pr": 11,
+      "program": "HUMAN-004",
+      "review_path": "research/queue/reviews/PR11-INDEPENDENT-REVIEW.json",
+      "pinned_commit": "452b4f1a4719daedeac8331a6d8b05ccd3d6c056",
+      "verdict": "GO_R7_CPU_AND_V1_HOLD_RUNPOD_CONDITIONAL_GO_MESH_NO_GO_002E_PAID"
+    },
+    {
+      "pr": 14,
+      "program": "HUMAN-005",
+      "review_path": "research/queue/reviews/PR14-INDEPENDENT-REVIEW.json",
+      "pinned_commit": "f46bccbfe68cf5b680763ffb9d0157ed7972f961",
+      "verdict": "HOLD_PROMOTION_DIAGNOSED_NO_THRESHOLD_CHANGES"
+    },
+    {
+      "pr": 17,
+      "program": "HUMAN-005-FINAL",
+      "review_path": "research/queue/reviews/PR17-INDEPENDENT-REVIEW.json",
+      "pinned_commit": "a56d4e7a09fe1bf1db4aa80c29b46207762fbab5",
+      "verdict": "CONDITIONAL_GO_FOR_HUMAN006_DESIGN_AND_CPU_PROTOTYPING"
+    }
+  ]
+}

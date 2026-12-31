@@ -1,0 +1,3 @@
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+  at Human006.MuscleActuatorBank..ctor (UnityEngine.ArticulationBody[] links, UnityEngine.TextAsset baseline) [0x00109] in C:\Users\joshl\Desktop\ragdolls-lol-unity\Assets\HUMAN-006\Scripts\MuscleActuatorBank.cs:55 
+  at Human006.ActuationChecks+<Start>d__7.MoveNext () [0x00069] in C:\Users\joshl\Desktop\ragdolls-lol-unity\Assets\HUMAN-006\Scripts\ActuationChecks.cs:53 

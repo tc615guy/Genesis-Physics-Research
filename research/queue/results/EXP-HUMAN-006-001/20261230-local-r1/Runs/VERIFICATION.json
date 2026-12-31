@@ -1,0 +1,411 @@
+{
+  "originalResearchBlobs": 19,
+  "frozenFileHashesMatched": 54,
+  "restoredPhysicsManagerSha256": "03fb1fdbeefbd287eb4f880e96821b142bd53b542175a35246c3c7e07cb1a439",
+  "frozenBuilds": {
+    "RagdollsV1Passive": {
+      "Build/40edb153c876c1062484a5b9ceefabc6.loader.js": "2491b42b2a52aafba52e2f90f79c49e41de061f78fdf12620f9f20738530e4af",
+      "Build/97d1b852daef3bf7d96998163c860442.wasm": "bbca55c45c11ea6435a549041f5287b562e4a7175a1a7bb6412a94c9d37ae428",
+      "Build/a4607653e213389a36b746c667a1e08e.framework.js": "208905f9c8a317f3a093855cc4c488357f0f983ad9292e2d2e967312ba992dd2",
+      "Build/e386bb241817ad1807dfc383655e42a3.data": "b8802c4bd2271564ab0410e3b4c81f66887441cd02d8619c8f023d78f5efc278",
+      "index.html": "5f8fa5467412d898cb973c94c1e3771e857bd56207f774429a84c1705551c53f",
+      "Playtest/after.webm": "f8fff6317e1fa9d72f47515b2c981d1c30d5fea7ba04fdc5cd646e7efef864f9",
+      "Playtest/before.webm": "95d038ef8410c341d8493a71127570a305e6086b72f72b2e5ba402353d8ed8ca",
+      "Playtest/touch-wrist.png": "c414cd4093c23bcdd4b731e2aa1e44e4fab24452c21c72d5c9e4ff7828583276"
+    },
+    "HUMAN005": {
+      "Build/4d150aad14a8909f22bef08b264f1058.loader.js": "63a5e6bd636f7e3eb79f8b637052035a6376e13b0120b37dfe68270c7974ae1c",
+      "Build/bbde3419dcf3a5f4ec7e09918f470671.data": "e3b2d278ee6f2d36c170c6e074cdf9daec4533f688cca8a4f18cf28c195cc9e6",
+      "Build/cde1ab28afa3f840f542ae8c3c4e6a6c.wasm": "8405927861e4c0ccb4c743442ba1a3a76124502a8ea7aacd5e799db505e0f13d",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "df366dee0a00d862709b1a05b01865994dd566ee463ed676e4108bda05c22a65"
+    },
+    "HUMAN005Followup": {
+      "Build/0c13609151e1f0405d88da644780b9c0.data": "4ec756a29a79309ce4bf3cdb01673fb13cca5b4060bce5a1d7cd626910176638",
+      "Build/3c0b9ad07f48bea462e7645befdd688d.loader.js": "750ab9f875e957c1a9fd97aa5f868585e949e3e2d39b930672bfdf66fbb6c32e",
+      "Build/82f50aab8b15b942a247a1f2762b5755.wasm": "ccd8254406f26f301dfd63b21e616d3e855db3ddb118cfad3c001c1966726d3b",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "32b09038bd42f2146d8182f51c046c4d14a7bdde58c79b5ab038f38fb1f6be90"
+    },
+    "HUMAN005Final": {
+      "Build/10f72e6922c0bcc054c6af413dbb6e4a.data": "dfef84c6f9c9b41193b2e5da9343f6d1086ef9192f4abfbca3ed6ea0b35f2995",
+      "Build/33a6222285334b858b7df7400b4e2f45.wasm": "4a4cff8f64db32745c072cb12869c40f3f2e374112e8f5e49f0b2b7ea04661fa",
+      "Build/f26a73fa0ae44bb02173c6a603f82d27.loader.js": "59d8502edb547266e56aaf148fc72eba23f23a1bdc30e48d1a34d9b428a21701",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "c2dee5ca2fc45cd051c45247e2e3fcd247a2b9efe9141cb65c34bb71a84c3e1c",
+      "stability-rate.js": "46329b3b240c57986abf587fc9e11308c7d39796b9b9aacb66f9a64f73763b9b"
+    },
+    "HUMAN005Final-PGS": {
+      "Build/2a761b3c9797ffef7bce282f066f46a1.data": "d6ec8fdc3b8196960cae2fb6670012049bbc1634dd23f56b6fae092c76ab6130",
+      "Build/7a986c5c8d39e42eaa72d5436295e219.wasm": "7340fa65eee72defb6f15634426670e40abaec2f7ac90218ce9b23632b012957",
+      "Build/c3a9eec6d0e377a09eb94ae622abb0c4.loader.js": "6ddbb43225693b6c89207b3827902df9c0710b7e525bea0497fe09238569094e",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "05511f1e44b68213c50c7eb5f0e625b858bfeb9a8f420f5f8893197ea32e0a57",
+      "stability-rate.js": "e81fff8c5653b4f3eb6e7cfd36bf6c984e1b3cfa022b7e044ed2a1f94076cd20"
+    },
+    "HUMAN005Final-CCD": {
+      "Build/2e3ac0d0656ce72769c039b4aa17924f.data": "9523c6c507d5c4ee39b1c04eb86e238d64d4557c5b27099121b1cc50c368e655",
+      "Build/7a986c5c8d39e42eaa72d5436295e219.wasm": "7340fa65eee72defb6f15634426670e40abaec2f7ac90218ce9b23632b012957",
+      "Build/c3a9eec6d0e377a09eb94ae622abb0c4.loader.js": "6ddbb43225693b6c89207b3827902df9c0710b7e525bea0497fe09238569094e",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "1ee3bb0473d89ec43e1f46012689da6b1173c28f8f7a1a85467e6fc4dc38ef5c",
+      "stability-rate.js": "e81fff8c5653b4f3eb6e7cfd36bf6c984e1b3cfa022b7e044ed2a1f94076cd20"
+    },
+    "HUMAN005FinalPlayable": {
+      "Build/2a761b3c9797ffef7bce282f066f46a1.data": "d6ec8fdc3b8196960cae2fb6670012049bbc1634dd23f56b6fae092c76ab6130",
+      "Build/7a986c5c8d39e42eaa72d5436295e219.wasm": "7340fa65eee72defb6f15634426670e40abaec2f7ac90218ce9b23632b012957",
+      "Build/c3a9eec6d0e377a09eb94ae622abb0c4.loader.js": "6ddbb43225693b6c89207b3827902df9c0710b7e525bea0497fe09238569094e",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "dd2647473d49552cde7fdcb5f8aabd4bec40834258d73e87110e9ce6f7e9b8a8",
+      "stability-rate.js": "e3d335f91c05344f8422623a5b989df49d3cd45f7e8b274adaab5a16e64e610b"
+    },
+    "HUMAN005FinalPlayable-r2": {
+      "Build/2a761b3c9797ffef7bce282f066f46a1.data": "d6ec8fdc3b8196960cae2fb6670012049bbc1634dd23f56b6fae092c76ab6130",
+      "Build/7a986c5c8d39e42eaa72d5436295e219.wasm": "7340fa65eee72defb6f15634426670e40abaec2f7ac90218ce9b23632b012957",
+      "Build/c3a9eec6d0e377a09eb94ae622abb0c4.loader.js": "6ddbb43225693b6c89207b3827902df9c0710b7e525bea0497fe09238569094e",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "c08149c0fb89a09c402c7f62569e8a3fcb283e7849a169730dc1428c6d410882",
+      "stability-rate.js": "e3d335f91c05344f8422623a5b989df49d3cd45f7e8b274adaab5a16e64e610b"
+    },
+    "HUMAN005Final-ContactAudit": {
+      "Build/66e3759a97ac8d63ba99d60ca9781325.data": "2cceea7eee08574456c30c29814e575fdf55f2d76317d5a7b96c2470a3eadbcc",
+      "Build/8ba824dc561146b739ed79a34dad228c.wasm": "bad45bc0495aa2931f370359ae3f223a8c8a55d4e13edaf0a872d17d6c7722fd",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "Build/fdd3853c2dcca3af93d6e8c7e103bc82.loader.js": "3d9d212a008855878d7d371bcda61654bd4a61c7e38c01b4ad6f965395b93e08",
+      "index.html": "99feec21a8cb6f870f0d731afec2496133c20f132acaaebb1e19b72b499160ab",
+      "stability-rate.js": "46329b3b240c57986abf587fc9e11308c7d39796b9b9aacb66f9a64f73763b9b"
+    }
+  },
+  "newBuilds": {
+    "HUMAN006Passive": {
+      "Build/48084c3aea2e6fdb4bc11dc56e6bd3a7.wasm": "94d9a7b7e035f2df5dd8ced7c8a6f546e49a4f28831a90285fb98247c124fa2a",
+      "Build/624594f638378b7130b081db7a889ee8.data": "2354ae4514c5e2b362f0ebc86543e27caf84249490282ef2f8e11e16cb30caba",
+      "Build/9823b2ebedb859ad90f1aa2636c7e280.loader.js": "abd411d72345b1c449fcdf09d9c9feaa299905e49504b9c0713308d4cb993b35",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "37a31d6cefca6d1f3e060068d2c6cf754fcc3adaae970496f597f04c203ad75f"
+    },
+    "HUMAN006Modes": {
+      "Build/1bf20b6fd900948595845d2449db6a81.wasm": "af92ca489187f8d69872fbed620b2bd2e58c2cd54c4674905f91d459990db592",
+      "Build/51737a95ecf2f44270b4b11fde831d0d.data": "92b81bdfe0aba844ba135e73e216bf009e2d901237f95641e0f3e75843aec3d4",
+      "Build/a86dd0a3e724a18b1b96989076b48e2f.loader.js": "40aa331f2f9b6321cde57d927357e01fcbcdb6d2b8fbd706826d513ae5893823",
+      "Build/fb4f9539173ea3792131f8f81f65db0e.framework.js": "66b28e687e309f98d6ab794b2eb1e82979061fa2d03c1df736f3c1721d567d30",
+      "index.html": "f4bf7217bb6da1224ac2f6868d1f6739ee2d80e96fae70c3e301f97d6b31d2a7"
+    }
+  },
+  "quietStanding": {
+    "Editor-10s": {
+      "source": "editor-quiet10-r4/H6-007-editor.json",
+      "samples": 1202,
+      "minimumMarginM": 0.10032321512699127,
+      "maximumResidualJ": 0.4990067780017853,
+      "maximumPenetrationM": 0.0011058934032917023
+    },
+    "Chrome-10s": {
+      "source": "chrome-quiet-r1/quiet-10.json",
+      "samples": 1202,
+      "minimumMarginM": 0.10032311081886292,
+      "maximumResidualJ": 0.4990130066871643,
+      "maximumPenetrationM": 0.0011060386896133423
+    },
+    "Editor-30s": {
+      "source": "editor-quiet30-r1/H6-007-editor.json",
+      "samples": 3602,
+      "minimumMarginM": 0.10032321512699127,
+      "maximumResidualJ": 0.4990067780017853,
+      "maximumPenetrationM": 0.0011058934032917023
+    },
+    "Chrome-30s": {
+      "source": "chrome-quiet-r1/quiet-30.json",
+      "samples": 3602,
+      "minimumMarginM": 0.10032311081886292,
+      "maximumResidualJ": 0.4990130066871643,
+      "maximumPenetrationM": 0.0011060386896133423
+    },
+    "Editor-60s": {
+      "source": "editor-quiet60-r1/H6-007-editor.json",
+      "samples": 7202,
+      "minimumMarginM": 0.10032321512699127,
+      "maximumResidualJ": 0.4990067780017853,
+      "maximumPenetrationM": 0.0011058934032917023
+    },
+    "Chrome-60s": {
+      "source": "chrome-quiet-r1/quiet-60.json",
+      "samples": 7202,
+      "minimumMarginM": 0.10032311081886292,
+      "maximumResidualJ": 0.4990130066871643,
+      "maximumPenetrationM": 0.0011060386896133423
+    }
+  },
+  "weightTransfer": {
+    "editor-weight-r1": {
+      "fullGatePassed": false,
+      "directions": [
+        {
+          "direction": "Left",
+          "passed": false,
+          "maxFootTravelM": 0.12760382890701294,
+          "maxWorkResidualJ": 27.48786163330078,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Right",
+          "passed": false,
+          "maxFootTravelM": 0.09017102420330048,
+          "maxWorkResidualJ": 13.43276596069336,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Anterior",
+          "passed": false,
+          "maxFootTravelM": 0.1207364872097969,
+          "maxWorkResidualJ": 11.806238174438477,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Posterior",
+          "passed": false,
+          "maxFootTravelM": 0.12197032570838928,
+          "maxWorkResidualJ": 13.227746963500977,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        }
+      ]
+    },
+    "editor-weight-r2": {
+      "fullGatePassed": false,
+      "directions": [
+        {
+          "direction": "Left",
+          "passed": false,
+          "maxFootTravelM": 0.1127791479229927,
+          "maxWorkResidualJ": 18.66720199584961,
+          "leftLoad": 0.7844017148017883,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Right",
+          "passed": false,
+          "maxFootTravelM": 0.07531138509511948,
+          "maxWorkResidualJ": 10.874529838562012,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Anterior",
+          "passed": false,
+          "maxFootTravelM": 0.06104644760489464,
+          "maxWorkResidualJ": 17.519790649414062,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Posterior",
+          "passed": false,
+          "maxFootTravelM": 0.11227306723594666,
+          "maxWorkResidualJ": 18.139570236206055,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        }
+      ]
+    },
+    "editor-weight-r3": {
+      "fullGatePassed": false,
+      "directions": [
+        {
+          "direction": "Left",
+          "passed": false,
+          "maxFootTravelM": 0.17588362097740173,
+          "maxWorkResidualJ": 19.161420822143555,
+          "leftLoad": 0.14706489443778992,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Right",
+          "passed": false,
+          "maxFootTravelM": 0.1726536601781845,
+          "maxWorkResidualJ": 46.877830505371094,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Anterior",
+          "passed": false,
+          "maxFootTravelM": 0.16367439925670624,
+          "maxWorkResidualJ": 15.042577743530273,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Posterior",
+          "passed": false,
+          "maxFootTravelM": 0.04427185282111168,
+          "maxWorkResidualJ": 11.694404602050781,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        }
+      ]
+    },
+    "editor-weight-r4": {
+      "fullGatePassed": false,
+      "directions": [
+        {
+          "direction": "Left",
+          "passed": false,
+          "maxFootTravelM": 0.0926571935415268,
+          "maxWorkResidualJ": 14.225748062133789,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Right",
+          "passed": false,
+          "maxFootTravelM": 0.05093272775411606,
+          "maxWorkResidualJ": 11.350765228271484,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Anterior",
+          "passed": false,
+          "maxFootTravelM": 0.06138958781957626,
+          "maxWorkResidualJ": 11.514912605285645,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Posterior",
+          "passed": false,
+          "maxFootTravelM": 0.12460333853960037,
+          "maxWorkResidualJ": 12.862251281738281,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        }
+      ]
+    },
+    "editor-weight-r5": {
+      "fullGatePassed": false,
+      "directions": [
+        {
+          "direction": "Left",
+          "passed": false,
+          "maxFootTravelM": 0.005767179187387228,
+          "maxWorkResidualJ": 0.3653167486190796,
+          "leftLoad": 0.6749885082244873,
+          "leftReturn": 0.4766687750816345,
+          "abort": ""
+        },
+        {
+          "direction": "Right",
+          "passed": false,
+          "maxFootTravelM": 0.1312832087278366,
+          "maxWorkResidualJ": 25.79845428466797,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Anterior",
+          "passed": false,
+          "maxFootTravelM": 0.06104644760489464,
+          "maxWorkResidualJ": 17.519790649414062,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Posterior",
+          "passed": false,
+          "maxFootTravelM": 0.11227306723594666,
+          "maxWorkResidualJ": 18.139570236206055,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        }
+      ]
+    },
+    "editor-weight-r6": {
+      "fullGatePassed": false,
+      "directions": [
+        {
+          "direction": "Left",
+          "passed": false,
+          "maxFootTravelM": 0.012364303693175316,
+          "maxWorkResidualJ": 0.35314685106277466,
+          "leftLoad": 0.6663859486579895,
+          "leftReturn": 0.4782234728336334,
+          "abort": ""
+        },
+        {
+          "direction": "Right",
+          "passed": false,
+          "maxFootTravelM": 0.13949818909168243,
+          "maxWorkResidualJ": 30.817996978759766,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        }
+      ]
+    },
+    "editor-weight-r7": {
+      "fullGatePassed": false,
+      "directions": [
+        {
+          "direction": "Left",
+          "passed": false,
+          "maxFootTravelM": 0.004858618136495352,
+          "maxWorkResidualJ": 0.2101866602897644,
+          "leftLoad": 0.6310492753982544,
+          "leftReturn": 0.5770408511161804,
+          "abort": ""
+        },
+        {
+          "direction": "Right",
+          "passed": false,
+          "maxFootTravelM": 0.10601835697889328,
+          "maxWorkResidualJ": 17.3040828704834,
+          "leftLoad": 0.37310630083084106,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Anterior",
+          "passed": false,
+          "maxFootTravelM": 0.07812183350324631,
+          "maxWorkResidualJ": 20.937910079956055,
+          "leftLoad": 0.0,
+          "leftReturn": 0.0,
+          "abort": "Penetration, unassigned work or loss of upright posture."
+        },
+        {
+          "direction": "Posterior",
+          "passed": false,
+          "maxFootTravelM": 0.0006642672815360129,
+          "maxWorkResidualJ": 0.42992693185806274,
+          "leftLoad": 0.47977274656295776,
+          "leftReturn": 0.43565553426742554,
+          "abort": ""
+        }
+      ]
+    }
+  },
+  "cloudUSD": 0.0
+}

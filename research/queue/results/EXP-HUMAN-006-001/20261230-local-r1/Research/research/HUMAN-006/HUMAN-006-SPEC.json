@@ -1,0 +1,149 @@
+{
+  "schema": "genesis.human006_spec.v1",
+  "program": "HUMAN-006",
+  "title": "Active Musculoskeletal Control Specification (Ragdolls.lol)",
+  "date": "2026-12-30",
+  "status": "DESIGN_AND_CPU_PRESCREENED_PENDING_UNITY_37DOF_IMPLEMENTATION",
+  "cloud_spend_usd": 0.0,
+  "baseline": {
+    "source_program": "HUMAN-005-FINAL",
+    "source_pr": 17,
+    "pinned_commit": "a56d4e7a09fe1bf1db4aa80c29b46207762fbab5",
+    "xml_path": "research/evidence/HUMAN-005-FINAL/20261230-r1/source/Assets/RagdollsV1/Reference/human001_reconciled_1750mm.xml",
+    "profile_path": "research/evidence/HUMAN-005-FINAL/20261230-r1/source/Assets/HUMAN-005/Human005Profile.json",
+    "stature_m": 1.750,
+    "total_mass_kg": 75.0,
+    "segments": 16,
+    "rotational_coordinates": 37,
+    "motors": 37,
+    "com_height_m": 0.985284,
+    "I_ankle_kg_m2": 84.816675,
+    "mgh_Nm_per_rad": 724.674847,
+    "sagittal_foot_bos_y_m": [-0.070, 0.180],
+    "fully_validated": false
+  },
+  "runtime_solver_locks": {
+    "engine": "Unity 6 ArticulationBody (PhysX)",
+    "solver_type": "PGS",
+    "solver_type_id": 0,
+    "assert_override_dynamics_manager_default": true,
+    "physics_hz": 120,
+    "fixed_delta_time_s": 0.008333333333333333,
+    "solver_iterations": 24,
+    "solver_velocity_iterations": 12,
+    "collision_detection": "Discrete",
+    "per_link_max_depenetration_m_s": 1.0,
+    "self_contact_enabled": true,
+    "grab_integrator": "BackwardEulerImplicit",
+    "grab_kp_N_m": 3600.0,
+    "grab_kd_N_s_m": 155.0,
+    "grab_force_cap_N": 1500.0,
+    "webgl_target_fps": 60,
+    "reference_hardware": "Chrome 159 / ANGLE D3D11 / AMD Radeon 860M"
+  },
+  "torque_bounds_xml_engineering": {
+    "provenance": "ENGINEERING_BOUND_XML",
+    "note": "Caps extracted from human001_reconciled_1750mm.xml ctrlrange; raw adult MVIC tables (Anderson 2007, Danneskiold-Samsoe 2009) remain unpinned.",
+    "hip_Nm": 220.0,
+    "knee_Nm": 220.0,
+    "ankle_Nm_unilateral": 100.0,
+    "ankle_Nm_bilateral": 200.0,
+    "trunk_Nm": 150.0,
+    "upper_arm_forearm_hand_head_neck_Nm": 35.0
+  },
+  "control_layers": [
+    {
+      "id": "L1",
+      "name": "Passive Biomechanics Foundation",
+      "responsibilities": ["16-segment inertia tensors", "Silder 2007 passive joint moments", "Anatomical limits", "Self-contact", "Always-on regardless of mode"]
+    },
+    {
+      "id": "L2",
+      "name": "Muscle Actuation & Activation Dynamics",
+      "responsibilities": ["Agonist/antagonist activation pairs a in [0,1]", "Thelen 2003 asymmetric exponential integration (tau_act=10 ms, tau_deact=40 ms)", "Hill-type F-V and optional F-L scaling", "Torque saturation strictly within XML/anatomical caps"]
+    },
+    {
+      "id": "L3",
+      "name": "Sensory Feedback & State Estimation",
+      "responsibilities": ["Proprioceptive joint angles/velocities", "Vestibular trunk orientation/angular rate", "Floor-only 4-corner sole clearance, GRF, and COP (strictly separated from self-contact)", "150 ms ring-buffer sensorimotor delay (18 ticks @ 120 Hz)"]
+    },
+    {
+      "id": "L4",
+      "name": "Spinal Reflex & Co-activation Layer",
+      "responsibilities": ["Antagonist baseline tone & short-range stiffness modulation", "Local stretch damping and load-sharing reflexes", "Protective saturation and rate limiting"]
+    },
+    {
+      "id": "L5",
+      "name": "Postural Balance & Weight-Transfer Controller",
+      "responsibilities": ["CoM, XcoM, and Margin of Stability (Hof 2005)", "Capture point estimation (Pratt 2006)", "Ankle strategy (MoS > 0), hip strategy, and corrective step trigger (MoS <= 0)", "Mode-conditioned gains"]
+    },
+    {
+      "id": "L6",
+      "name": "Voluntary Task & Interaction Arbitration",
+      "responsibilities": ["PASSIVE / RELAXED / ACTIVE mode state machine", "User grab yield/recovery handling via implicit grab tension telemetry", "Task-level posture targets (quiet standing, weight shift, voluntary reach/step)", "Zero hidden external forces"]
+    }
+  ],
+  "body_modes": {
+    "PASSIVE": {
+      "excitation_u": 0.0,
+      "postural_kp_mgh": 0.0,
+      "postural_kd_mgh": 0.0,
+      "co_activation_baseline": 0.0,
+      "expected_behavior": "Zero active muscle excitation; behaves as HUMAN-005-FINAL passive body and falls under gravity from unsupported standing."
+    },
+    "RELAXED": {
+      "excitation_u_baseline": 0.05,
+      "postural_kp_mgh": 0.90,
+      "postural_kd_mgh": 0.25,
+      "co_activation_baseline": 0.05,
+      "expected_behavior": "Low-tone compliant human; larger sway and yields readily to grabs/pushes. Note: in 1D screen k_p(0.90)+k_int(0.15)=1.05*mgh was marginally supra-critical; retune below 1.0*mgh in 37-DOF Unity if unsupported slump is required."
+    },
+    "ACTIVE": {
+      "excitation_u_baseline": 0.12,
+      "postural_kp_mgh": 1.45,
+      "postural_kd_mgh": 0.42,
+      "co_activation_baseline": 0.12,
+      "expected_behavior": "Delayed neural postural control maintaining upright standing, resisting gentle pushes via ankle/hip strategy, and triggering corrective steps when MoS <= 0."
+    }
+  },
+  "transition_invariants": {
+    "preserve_positions_and_velocities": true,
+    "preserve_muscle_activation_state": true,
+    "no_instantaneous_torque_teleport": true,
+    "deactivation_decay_via_thelen_tau_deact_40ms": true,
+    "zero_world_position_reset_on_mode_switch": true
+  },
+  "forbidden_mechanisms": [
+    "Hidden world-space pinning or invisible spring tethers to upright pose",
+    "Invisible stabilizing forces or gravity cancellation",
+    "Root teleportation or direct transform pose correction during simulation",
+    "Bypassing torque limits or activation dynamics",
+    "Mixing self-contact collisions into floor GRF, COP, or support-polygon sensors",
+    "Disabling self-contact to hide solver spikes",
+    "Promoting models without passing pre-registered HUMAN-006 telemetry and independent review"
+  ],
+  "mandatory_telemetry": [
+    "E16_total_mechanical_energy_J",
+    "unassigned_solver_work_J",
+    "max_addition_tick",
+    "max_post_release_dK_tick",
+    "post_step_max_penetration_mm",
+    "floor_only_foot_contact_flags_4_corner_L_R",
+    "sole_min_corner_clearance_m_L_R",
+    "floor_GRF_N_vec3_L_R",
+    "floor_COP_m_vec2",
+    "CoM_m_vec3",
+    "XcoM_m_vec2",
+    "MoS_m",
+    "per_joint_passive_torque_Nm",
+    "per_joint_active_torque_Nm",
+    "per_muscle_excitation_u_and_activation_a",
+    "torque_saturation_step_count",
+    "frame_time_ms_and_fps"
+  ],
+  "blocking_gates_from_pr17": [
+    "Verify PGS @ 120 Hz energy-residual envelope under active 100-220 Nm torques and foot impacts",
+    "Verify floor-only foot contact, 4-corner sole clearance, GRF, and COP isolation from self-contact",
+    "Assert m_SolverType=0 (PGS) and 1.0 m/s per-link depenetration cap in active Unity build script"
+  ]
+}

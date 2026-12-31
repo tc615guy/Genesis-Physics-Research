@@ -1,0 +1,11 @@
+{
+    "bounded":  true,
+    "milestone":  "H6-002",
+    "fallTicks":  11,
+    "fallSeconds":  0.091666671447455883,
+    "passed":  true,
+    "riseSeconds":  0.025000001303851604,
+    "runtime":  "Production C# model via Add-Type",
+    "riseTicks":  3,
+    "asymmetry":  3.6666666666666665
+}
