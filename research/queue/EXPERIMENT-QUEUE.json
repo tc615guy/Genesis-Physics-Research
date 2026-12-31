@@ -1,7 +1,7 @@
 {
   "schema": "genesis.experiment_queue_index.v1",
   "repository": "Genesis Physics Research",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "github_sync_status": "PENDING_USER_GITHUB_CONNECTION",
   "total_credits_spent_usd": 0.0,
   "experiments": [
@@ -113,6 +113,36 @@
       "spec_path": "research/HUMAN-006/HUMAN-006-EXECUTIVE-REPORT.md",
       "expected_results_dir": "research/queue/results/EXP-HUMAN-006-001/",
       "review_output_path": "research/queue/reviews/EXP-HUMAN-006-001.review.json",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-007-AUDIT-001",
+      "program": "HUMAN-007",
+      "title": "Independent Multidirectional Stepping & MPFB v2 Alignment Audit (grok-bot@f034850)",
+      "status": "AUDITED_P0_P1_ACTION_ITEMS_OPEN",
+      "owner": "GENESIS_INDEPENDENT_RESEARCH",
+      "spec_path": "research/HUMAN-007/HUMAN-007-COMMIT-REPORT-f034850.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-HUMAN-008-001",
+      "program": "HUMAN-008",
+      "title": "Staged Natural Intentional Locomotion Architecture (H8-001..H8-012)",
+      "status": "DESIGNED_BLOCKED_ON_HUMAN007_P0_P1",
+      "owner": "LOCAL_RAGDOLLS_UNITY_AGENT",
+      "spec_path": "research/HUMAN-008/HUMAN-008-LOCOMOTION-ARCHITECTURE.md",
+      "cloud_spend_authorized": false,
+      "max_cost_usd": 0.0
+    },
+    {
+      "experiment_id": "EXP-ENV-TILT-001",
+      "program": "ENV-MINIGAMES",
+      "title": "Tilting-Platform Survival Minigame & Variable-Friction Suite (ENV-001..ENV-007)",
+      "status": "DESIGNED_READY_FOR_CPU_PRESCREEN",
+      "owner": "GENESIS_AND_UNITY_AGENT",
+      "spec_path": "research/ENVIRONMENT/ENV-PHYSICS-AND-MINIGAME-SPEC.md",
       "cloud_spend_authorized": false,
       "max_cost_usd": 0.0
     }

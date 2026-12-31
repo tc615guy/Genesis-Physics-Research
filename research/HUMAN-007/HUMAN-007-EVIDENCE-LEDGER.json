@@ -1,0 +1,49 @@
+{
+  "schema": "genesis.human007_evidence_ledger.v1",
+  "date": "2026-12-31",
+  "repository_audited": "tc615guy/ragdolls-lol-unity",
+  "access_mode": "READ_ONLY_HTTP_GET_NO_BRANCH_MODIFICATIONS",
+  "cloud_spend_usd": 0.0,
+  "paid_gpu_authorized": false,
+  "private_source_copied_to_research": false,
+  "branches": {
+    "grok-bot": "f034850bef",
+    "main": "531a9c304b"
+  },
+  "verified_commits": [
+    {"short": "531a9c3", "branch": "main", "role": "HUMAN-006 validated baseline"},
+    {"short": "beddca0", "branch": "grok-bot", "role": "H6-010 3/3 forward stepping recovery"},
+    {"short": "aa0878d", "branch": "grok-bot", "role": "HUMAN-007 hardening & full traces"},
+    {"short": "3da4a6b", "branch": "grok-bot", "role": "Reverted lateral/backward/arm/landing exps"},
+    {"short": "6190596", "branch": "grok-bot", "role": "MPFB v2 refit & suit03"},
+    {"short": "16624f7", "branch": "grok-bot", "role": "Backward root cause, multidirectional arch, H7-STEP-DIR"},
+    {"short": "f034850", "branch": "grok-bot", "role": "MPFB v2 character + FaceRig integration"}
+  ],
+  "deliverables_sha256": {
+    "research/HUMAN-007/HUMAN-007-INDEPENDENT-AUDIT.md": "ac20f75832d664ad6fd438201025e438ae904ec30034a1ee6347d1bddb0456c3",
+    "research/HUMAN-007/HUMAN-007-ALIGNMENT-VALIDATION-SPEC.md": "342a1b4fb13d52b490127c25bb8234bb8de48d4c3ea574f2911e5bdbfd678ac9",
+    "research/HUMAN-007/HUMAN-007-CPU-CHECKS.py": "aa5e40c7d32cceff43c595fde8e5ae5c35841a5b861aa9a0154222be4866ae01",
+    "research/HUMAN-007/HUMAN-007-CPU-CHECKS-RESULTS.json": "9e8b32c76a2cf2e88a0dedc16630238e3ef1a9fa27ac045b2cb352659e47f7fd",
+    "research/HUMAN-008/HUMAN-008-LOCOMOTION-ARCHITECTURE.md": "25012b051484c400e9756a0f8fb9f5aa47b273aab0f73073206e944716ba838b",
+    "research/ENVIRONMENT/ENV-PHYSICS-AND-MINIGAME-SPEC.md": "00b3b7ec10dd64045daba9d352d5d8ea5ffb4f56dc99167f104af1905f84c5f6"
+  },
+  "key_defects_identified": [
+    "P0: H7_Male_Runtime.prefab leaves 6 baked MPFB macro/valgus blendshapes active (32.7-100%) on Human_h7, copied by Exterior.cs:102 — primary cause of 1.8596 m (+108.1 mm) stature excess and -17.05 mm foot X shift",
+    "P0: Exterior.cs unused originOffset, world-to-local rotation copy, and broken EXT_MAX_BIND_ERR_M=2.135716 m",
+    "P0: H7CharacterAudit.LogDrift() is circular (0.0000 mm guaranteed by parenting)",
+    "P0: DirectionalStepChecks.cs H7-STEP-DIR loopholes (permissive sector Contains match, stepCount<=1 escape hatch on landingMarginNextTickM, missing committed H7-STEP-DIR-editor.json)",
+    "P1: CaptureStep.cs:482 hardcoded backward airTilt=+0.16 rad (toes down -28.7 mm)",
+    "P1: CaptureStep.cs:491 +/-10 N*m ankle roll clamp during backward/lateral swing (8/13 trials >10 deg roll)",
+    "P1: CaptureStep.cs:535 inverted backward/lateral stance-hip pitch damping sign (-0.15 vs +0.38)",
+    "P1: Non-exclusive DOF ownership (middle_trunk -149.2 N*m braking spike in Accepted)",
+    "P2: Headless SwiftShader only (13.92 FPS); hardware Chrome GPU FPS unverified for MPFB v2"
+  ],
+  "missing_datasets_and_telemetry": [
+    "Raw H7-STEP-DIR-editor.json not committed at grok-bot@f034850",
+    "foot_R bounds omitted from editor-audit.txt",
+    "Offending link pair omitted in non-abort maxDepthM and Forward60 abort",
+    "Tangential contact impulse / slip speed absent from FloorContactSensor",
+    "Per-tick DOF owner ID absent from telemetry",
+    "Hardware GPU Chrome WebGL profile absent for MPFB v2 character"
+  ]
+}
